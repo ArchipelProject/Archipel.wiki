@@ -50,7 +50,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ## growlcappucino
 
 * get the source
-** hg clone https://bitbucket.org/primalmotion/growlcappuccino
+** git clone https://github.com/primalmotion/growlcappuccino
 * build it as root
 ** cd //your_growlcappuccino_directory//
 ** export CONFIG=Release
@@ -63,7 +63,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ## strophecappuccino
 
 * get the source
-** hg clone https://bitbucket.org/primalmotion/strophecappuccino
+** git clone https://github.com/primalmotion/strophecappuccino
 * build it as root
 ** cd //your_strophecappuccino_directory//
 ** export CONFIG=Release
@@ -76,7 +76,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ## vnccappuccino
 
 * get the source
-** hg clone https://bitbucket.org/primalmotion/vnccappuccino
+** git clone https://github.com/primalmotion/vnccappuccino
 * build it as root
 ** cd //your_vnccappuccino_directory//
 ** export CONFIG=Release
@@ -89,7 +89,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ## archipel gui side
 
 * get the source
-** hg clone https://bitbucket.org/primalmotion/archipel
+** git clone https://github.com/primalmotion/archipel
 * build it
 ** cd //your_archipel_directory//
 ** export PATH=/usr/local/narwhal/bin:$PATH

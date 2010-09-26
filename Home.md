@@ -38,7 +38,7 @@ This part explain what do you need to start quickly.
 
 
 ## Transversal Components
-
+github.com
 * An XMPP server that allows online registration and BOSH protocol ;
 * Some real HTML5 capable browser (Apple Safari 5+, Google Chrome, Firefox Dev, SeaMonkey Dev) ;
 
@@ -60,6 +60,6 @@ you can find sample at [[Example Configurations of Ejabbed and HTTPD]]
 * Cappuccino Framework (no more included in sources);
 * A webbroswer (Safari, Chrome, Firefox (bugged at this time) or even IE7 or 8 if you're crazy)
 * An internet connection
-* StropheCappuccino, that is a subrepo of ArchipelClient directory (http://bitbucket.org/primalmotion/strophecappuccino/) 
-* GrowlCappuccino, that is a subrepo of ArchipelClient directory (http://bitbucket.org/primalmotion/growlcappuccino/)
-* VNCCappuccino, that is a subrepo of ArchipelClient directory (http://bitbucket.org/primalmotion/vnccappuccino/) 
+* StropheCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/strophecappuccino/) 
+* GrowlCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/growlcappuccino/)
+* VNCCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/vnccappuccino/) 
