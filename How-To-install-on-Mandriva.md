@@ -1,9 +1,11 @@
+# Installation on Mandriva Linux
+
 **WARNING: This page is outdated and needs updates**
 
 The purpose of this page is to present how to install **Archipel on Mandriva 2010.0**. This current installation provides you an localhost based solution. If you want more, think about fqdn everywhere is needed.
 
 
-# rpm prerequisite
+## rpm prerequisite
 
 you must have these rpms install on your machine :
 
@@ -14,13 +16,13 @@ to install them, execute the command as root user and answer yes to the dependen
 * urpmi qemu libvirt-utils python-libvirt python-setuptools mercurial git java-1.6.0-sun apache-mpm-prefork
 
 
-# xmpppy python extension
+## xmpppy python extension
 you have to add xmpppy egg to your python environment, execute the following command as root :
 
 * easy_install xmpppy
 
 
-## configuration
+### configuration
 
 * ejabberd (warning : currently ejabberd-2.1.2-2mdv2010.0 is a little bit broken more info https://qa.mandriva.com/process_bug.cgi)
 ** modify the max_stanza_size for the ejabberd_c2s listening port. By default, the value is 65536. New value is 65536000
@@ -36,7 +38,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ***/etc/init.d/libvirtd start
 
 
-## cappucino
+### cappucino
 
 * get the source
 ** git clone git://github.com/280north/cappuccino.git
@@ -47,7 +49,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ** jake install
 
 
-## growlcappucino
+### growlcappucino
 
 * get the source
 ** git clone https://github.com/primalmotion/growlcappuccino
@@ -60,7 +62,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ** cp -a GrowlCappuccino /usr/local/narwhal/packages/cappuccino/Frameworks/
 
 
-## strophecappuccino
+### strophecappuccino
 
 * get the source
 ** git clone https://github.com/primalmotion/strophecappuccino
@@ -73,7 +75,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ** cp -a StropheCappuccino /usr/local/narwhal/packages/cappuccino/Frameworks/
 
 
-## vnccappuccino
+### vnccappuccino
 
 * get the source
 ** git clone https://github.com/primalmotion/vnccappuccino
@@ -86,7 +88,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 ** cp -a VNCCappuccino /usr/local/narwhal/packages/cappuccino/Frameworks/
 
 
-## archipel gui side
+### archipel gui side
 
 * get the source
 ** git clone https://github.com/primalmotion/archipel
@@ -112,7 +114,7 @@ you have to add xmpppy egg to your python environment, execute the following com
 *** bosh service : http://your_virtualhost:5280/http-bind
 
 
-## archipel server side
+### archipel server side
 
 * As root user do all these :
 * create the needed directories for VM 

@@ -1,11 +1,13 @@
-# Logical Architecture
+# Architecture
+
+## Logical Architecture
 
 Here is a schema represening how Archipel works :
 
 [[http://img268.imageshack.us/img268/1416/trinityarchitecturelogi.png|archi_logique]]
 
 
-# Physical Architecture
+## Physical Architecture
 
 Here is a schema representing how Archipel is physically implemented :
 
