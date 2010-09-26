@@ -28,7 +28,7 @@ Thanks to Archipel you will be able to :
 
 # Documentation
 
-* [[architecture|General architecture of Archipel]]
+* [[General architecture of Archipel]]
 * [[How-To Install on Mandriva]]
 
 
@@ -42,7 +42,7 @@ This part explain what do you need to start quickly.
 * An XMPP server that allows online registration and BOSH protocol ;
 * Some real HTML5 capable browser (Apple Safari 5+, Google Chrome, Firefox Dev, SeaMonkey Dev) ;
 
-you can find [[ejabberdconf | example configurations of ejabbed and httpd here]]
+you can find sample at [[Example Configurations of Ejabbed and HTTPD]]
 
 
 ## Hypervisor components
