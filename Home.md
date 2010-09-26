@@ -29,7 +29,7 @@ Thanks to Archipel you will be able to :
 # Documentation
 
 * [[architecture|General architecture of Archipel]]
-* [[MandrivaInstall | Howto install on Mandriva]]
+* [[How-To Install on Mandriva]]
 
 
 # Needs
