@@ -1,4 +1,4 @@
-# XMPP Server configuration
+# Example configurations of ejabbed and httpd
 
 This example assumes that you have a valid installation of ejabberd.
 
