@@ -1,3 +1,4 @@
+**WARNING: This page is outdated and needs updates**
 
 The purpose of this page is to present how to install **Archipel on Mandriva 2010.0**. This current installation provides you an localhost based solution. If you want more, think about fqdn everywhere is needed.
 
