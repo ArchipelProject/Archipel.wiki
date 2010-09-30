@@ -29,6 +29,7 @@ Thanks to Archipel you will be able to :
 # Documentation
 
 * [[General architecture of Archipel]]
+* [[How-To Install using bootstrap]]
 * [[How-To Install on Mandriva]]
 
 
