@@ -2,14 +2,9 @@
 Archipel comes with a powerfull script named ```bootstrap```. This script is able to build and install both side
 of Archipel (server and client). It is an interactive script that will ask you some question.
 
+## General tasks
 
-## Install Archipel Client
-
-### Prerequisites
-The only prerequisite for building Archipel Client is to have the Cappuccino Web Framework installed.
-
-
-### User installation
+### Clone repository
 
 Then you can clone the repo and run the ```bootstrap```.
 
@@ -17,8 +12,7 @@ Then you can clone the repo and run the ```bootstrap```.
     cd Archipel
     ./bootstrap
 
-
-#### Initialization of submodules
+### Initialization of submodules
 
 The bootstrap will first checks if all Archipel's submodules are initialized. While you just cloned the
 repository, they aren't. So it will start to run ```git submodule update --init```.
@@ -47,10 +41,11 @@ repository, they aren't. So it will start to run ```git submodule update --init`
 
 When this is ok, ```bootstrap``` won't ask you to update submodules as it will have touched a
 file named ```.submodules_initialized```. If you want to retry sync, just remove this file and run
-```bootstrap``` again.
+```bootstrap``` again
 
 
-#### Selection of components
+### Selection of components
+
 Now ```bootstrap``` will ask you what components you want to build.
 
     ##############################################################################
@@ -79,11 +74,23 @@ Now ```bootstrap``` will ask you what components you want to build.
 
      * Do you confirm ? [y/n] :
 
-select ```no``` for Archipel Server and ```yes``` for Archipel Client and confirm.
+select the component you want to install and confirm. Then go to chapter **Install Archipel Client** or
+**Install Archipel Server** according to your choices.
+
+
+## Install Archipel Client
+
+### Prerequisites
+The only prerequisites for building Archipel Client are:
+
+ * to have the Cappuccino Web Framework installed.
+ * a real WebBrowser (forgot IE it forgot us).
+
 
 
 #### Configuration of the build
-Now, ```bootstrap``` will ask you if you want to build all necessary Frameworks, apply the
+
+```bootstrap``` will ask you if you want to build all necessary Frameworks, apply the
 Cappuccino frameworks and export the release as a flattened ready-to-run web application.
 You should say ```yes``` to all questions.
 
@@ -239,4 +246,20 @@ For more information just type
 
 
 ## Install Archipel Server
-TODO
+
+### Prerequisites
+The prerequisites of Archipel Server are a little bit more complicated than the ones for Client. You'll need :
+ 
+ * a decent version of Linux with the KVM module (fedora 12+ is great and fully tested)
+ * a decent version of qemu (0.12.5 is great, and included into fedora 13)
+ * a trunk version of libvirt (or at least 0.8.1, but you'll loose some functionnalities). We use commit 38ba6e16ea.
+ * python 2.6 or 2.7 (maybe 3.0 will be good)
+ * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
+ * qemu-img
+ * a jabber server that fully support PubSub (XEP-0060). At this time ejabberd 2.1.5 is nearly perfect
+ 
+When all of these are ok, you can run ```bootstrap```.
+
+
+
+ 
