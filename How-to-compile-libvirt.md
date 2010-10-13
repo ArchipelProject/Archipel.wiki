@@ -5,7 +5,7 @@ This part explain how to compile libvirt for the needs of Archipel. Note that yo
 First, install the development environment:
 
      # yum install "@ Development Tools"
-     # yum install gnutls-devel parted-devel
+     # yum install gnutls-devel parted-devel libxslt-devel
 
 
 ## Compile the libvirt and make a RPM
