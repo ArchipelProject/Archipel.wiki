@@ -8,17 +8,21 @@ First, install the development environment:
      # yum install gnutls-devel parted-devel
 
 
-## Compile the libvirt
+## Compile the libvirt and make a RPM
 
 Go to /Archipel/Libvirt/ and then type
 
-    # ./autogen.sh && make && make install
-
-## Create a RPM
-
-From /Archipel/Libvirt/ type:
-
-    # make rpm
+    # ./autogen.sh && make && make rpm
 
 If it fails because of dependencies, just yum them.
 
+## Install the RPM
+
+    # cd ~/rpmbuild/RPMS
+    # rpm -ivh  libvirt*
+
+## Start Libvirt
+
+    # service libvirtd start
+    # chkconfig libvirtd on
+    
