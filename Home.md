@@ -30,6 +30,7 @@ Thanks to Archipel you will be able to :
 
 * [[General architecture of Archipel]]
 * [[How-To Install using bootstrap]]
+* [[How-To Compile Libvirt]]
 * [[How-To Install on Mandriva]]
 
 
