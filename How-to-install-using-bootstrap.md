@@ -252,7 +252,7 @@ The prerequisites of Archipel Server are a little bit more complicated than the 
  
  * a decent version of Linux with the KVM module (fedora 12+ is great and fully tested)
  * a decent version of qemu (0.12.5 is great, and included into fedora 13)
- * a trunk version of libvirt (or at least 0.8.1, but you'll loose some functionnalities). We use commit 38ba6e16ea.
+ * a trunk version of libvirt (Use the one packaged in Archipel sources).
  * python 2.6 or 2.7 (maybe 3.0 will be good)
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
  * qemu-img
