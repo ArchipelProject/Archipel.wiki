@@ -108,6 +108,7 @@ You should say ```yes``` to all questions.
 
      Testing environment
 
+     * Would you like to build Cappuccino ? [y/n] :
      * Would you like to build GrowlCappuccino ? [y/n] :
      * Would you like to build VNCCappuccino ? [y/n] :
      * Would you like to build StropheCappuccino ? [y/n] :
@@ -120,6 +121,7 @@ You should say ```yes``` to all questions.
      * Where do you want to export Archipel Client ? ~/ : ~/Desktop/ArchipelRelease
 
      Installation information
+       - build Cappuccino            : True
        - build GrowlCappuccino       : True
        - build VNCCappuccino         : True
        - build StropheCappuccino     : True
@@ -137,6 +139,8 @@ You should say ```yes``` to all questions.
 When you confirm the build starts :
 
     * Do you confirm ? [y/n] :
+    * Building Cappuccino
+    * Cappuccino builded
     * Building GrowlCappuccino
     * GrowlCappuccino builded
     * Building VNCCappuccino
@@ -162,7 +166,7 @@ When you confirm the build starts :
 
 #### You are done with Archipel Client
 The builded version of Archipel Client is available to your export path. Just put it in a
-HTTP served directory (or with Safari, you can even launch it as ```file:///```) and you're ready
+HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready
 to go.
 
 ### Developer installation
@@ -256,7 +260,7 @@ The prerequisites of Archipel Server are a little bit more complicated than the 
  * python 2.6 or 2.7 (maybe 3.0 will be good)
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
  * qemu-img
- * a jabber server that fully support PubSub (XEP-0060). At this time ejabberd 2.1.5 is nearly perfect
+ * a jabber server that fully support PubSub (XEP-0060). At this time ejabberd 2.1.6 is nearly perfect
  
 When all of these are ok, you can run ```bootstrap```.
 
