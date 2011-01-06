@@ -83,7 +83,6 @@ select the component you want to install and confirm. Then go to chapter **Insta
 ### Prerequisites
 The only prerequisites for building Archipel Client are:
 
- * to have the Cappuccino Web Framework installed.
  * a real WebBrowser (forgot IE it forgot us).
 
 
