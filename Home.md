@@ -18,19 +18,24 @@ Thanks to Archipel you will be able to :
 
 [[http://antoinemercadal.fr/archipelblog/wp-content/uploads/manual/archipel_pres.png|gui]]
 
+# Documentation
+
+## General
+* [[General architecture of Archipel]]
+* [[Contributing]]
+* [[FAQ]]
+
+## Installation
+* [[How-To Install using bootstrap]]
+* [[How-To Compile Libvirt]]
+* [[How-To Install on Mandriva]]
+
+## Usage
+* [[Tools]]
+
 
 # Team
 
 * Antoine Mercadal (primalmotion) : Lead developer
 * Franck Villaume (nerville) : Contributor
 * Alexandre Fernandez (crashtext) : Contributor
-
-
-# Documentation
-
-* [[General architecture of Archipel]]
-* [[How-To Install using bootstrap]]
-* [[How-To Compile Libvirt]]
-* [[How-To Install on Mandriva]]
-* [[Contributing]]
-* [[Tools]]
