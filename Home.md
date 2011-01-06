@@ -32,37 +32,5 @@ Thanks to Archipel you will be able to :
 * [[How-To Install using bootstrap]]
 * [[How-To Compile Libvirt]]
 * [[How-To Install on Mandriva]]
+* [[Contributing]]
 * [[Tools]]
-
-
-# Needs
-
-This part explain what do you need to start quickly.
-
-
-## Transversal Components
-github.com
-* An XMPP server that allows online registration and BOSH protocol ;
-* Some real HTML5 capable browser (Apple Safari 5+, Google Chrome, Firefox Dev, SeaMonkey Dev) ;
-
-you can find sample at [[Example Configurations of Ejabbed and HTTPD]]
-
-
-## Hypervisor components
-
-* Python >= 2.5 ;
-* xmpppy ;
-* libvirt and its python bindings ;
-* A libvirt supported virtualization engine (KVM highly recommended) ;
-
-
-## GUI Part
-
-* A web server (nginx, apache, or anything else) that had a sort of proxy module (mod_proxy for example) ;
-* Javascript library Strophe (included in sources) ;
-* Cappuccino Framework (no more included in sources);
-* A webbroswer (Safari, Chrome, Firefox (bugged at this time) or even IE7 or 8 if you're crazy)
-* An internet connection
-* StropheCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/strophecappuccino/) 
-* GrowlCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/growlcappuccino/)
-* VNCCappuccino, that is a subrepo of ArchipelClient directory (http://github.com/primalmotion/vnccappuccino/) 
