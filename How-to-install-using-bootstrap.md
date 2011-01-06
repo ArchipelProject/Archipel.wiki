@@ -178,7 +178,7 @@ at all.
 The really low level way to build a module is:
 
     cd Modules.src/MyModule/
-    export CONFIG=Release ; jake ; export CONFIG=Debug ; jake
+    jake release ; jake debug
     cd ../../Modules
     ln -s Modules.src/MyModules/Build/{Debug/Release}/MyModule
 
@@ -190,7 +190,7 @@ and then edit Modules/modules.plist to tell Archipel to load the module :
     </dict>
 
 All of this is a pain. So we also provide another script called ```buildArchipel``` that 
-automatizes all these tasks.
+automates all these tasks.
 
 For example, to do the exact same thing as above you can do:
 
@@ -199,7 +199,7 @@ For example, to do the exact same thing as above you can do:
 
 That's all.
 
-If you want to build two or more modules, seprate them with commas:
+If you want to build two or more modules, separate them with commas:
 
     ./buildArchipel -bg --modules=Module1,Module2,...,ModuleN
 
@@ -255,7 +255,7 @@ The prerequisites of Archipel Server are a little bit more complicated than the 
  
  * a decent version of Linux with the KVM module (fedora 12+ is great and fully tested)
  * a decent version of qemu (0.12.5 is great, and included into fedora 13)
- * a trunk version of libvirt (Use the one packaged in Archipel sources).
+ * a decent version of libvirt (great than 0.8.1) or trunk version (use the one packaged in Archipel sources).
  * python 2.6 or 2.7 (maybe 3.0 will be good)
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
  * qemu-img
@@ -264,5 +264,5 @@ The prerequisites of Archipel Server are a little bit more complicated than the 
 When all of these are ok, you can run ```bootstrap```.
 
 
-
+[TODO]
  
