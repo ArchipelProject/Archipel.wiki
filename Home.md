@@ -21,9 +21,9 @@ Thanks to Archipel you will be able to :
 
 # Team
 
-* Antoine Mercadal : Lead developer
-* Franck Villaume : Contributor
-* Alexandre Fernandez : Contributor
+* Antoine Mercadal (primalmotion) : Lead developer
+* Franck Villaume (nerville) : Contributor
+* Alexandre Fernandez (crashtext) : Contributor
 
 
 # Documentation
