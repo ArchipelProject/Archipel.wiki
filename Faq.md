@@ -17,11 +17,11 @@ You can use :
 ## I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
 
-## I have a "No connection has been defined for this thread or process" error when  connecting to the GUI displayed on server```
+## I have a "No connection has been defined for this thread or process" error when  connecting to the GUI displayed on server
 You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution
 
 ## When I want to build Archipel Client I have an error
-Use the Java's SUN JDK, not OpenJDK. This is a problem with the Cappuccino build tools. Note that it will only necessary to build Archipel Client, not to use it
+Use the Java's SUN JDK, not OpenJDK. This is a problem with the Cappuccino build tools. Note that it will only be necessary to build Archipel Client, not to use it.
 
 ## When I want to launch Archipel GUI and I look at the Debug Console, I have a lot of error telling "Info.plist" not found
 This is not a problem. This is the way Cappuccino determines if a folder if a bundle, a framework or just a folder. It try to get Info.plist from folders and this can result as a 404 error displayed in the console.
