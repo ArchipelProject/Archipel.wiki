@@ -2,7 +2,7 @@ This section groups all common problems you may have installing or using Archipe
 
 ## It seems that X doesn't work
 First of all, and before continuing, update your copy or Archipel doing from the root source directory
-    #git pull; git submodule foreach git pull
+    # git submodule foreach git pull ; git pull
 Then bootstrap and try again. If it still doesn't work, you can continue to read 
 
 ## I use Firefox and X doesn't seems to work
