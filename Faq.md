@@ -5,6 +5,18 @@ First of all, and before continuing, update your copy or Archipel doing from the
     #git pull; git submodule foreach git pull
 Then bootstrap and try again. If it still doesn't work, you can continue to read 
 
+## I use Firefox and X don't seems to work
+Do not use Firefox right now, there are a lot of issues at this time. FF will be supported, but it is not a priority right now.
+You can use :
+
+* Chromium (All platform) : best choice
+* WebKit (Mac OS) : the other best choice
+* Chrome (All platform)
+* Safari (Mac OS)
+
+## I use Internet Explorer and X don't seems to work
+Are you kidding ?
+
 ## I have a "No connection has been defined for this thread or process" error when  connecting to the GUI displayed on server```
 You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution
 
