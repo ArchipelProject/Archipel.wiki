@@ -26,5 +26,7 @@ Use the Java's SUN JDK, not OpenJDK. This is a problem with the Cappuccino build
 ## When I want to launch Archipel GUI and I look at the Debug Console, I have a lot of error telling "Info.plist" not found
 This is not a problem. This is the way Cappuccino determines if a folder if a bundle, a framework or just a folder. It try to get Info.plist from folders and this can result as a 404 error displayed in the console.
 
+## I'm logged with my XMPP jabber account, but I have no right to do anything.
+Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, it needs some more advanced configuration in ArchipelClient's Info.plist, which need to re-build it.
 
 
