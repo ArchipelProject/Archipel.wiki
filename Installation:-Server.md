@@ -1,4 +1,3 @@
-.toc [top]
 This part will guide you trough the installation of the the server.
 
 ## Prerequisites
