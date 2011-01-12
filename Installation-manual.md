@@ -94,7 +94,8 @@ select the component you want to install and confirm.
 
 Then, according to your choices, go to chapter 
 
-* [[Install Archipel Client]]
 * [[Install Archipel Server]]
+* [[Client Installation]]
+
 
 
