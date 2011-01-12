@@ -1,4 +1,4 @@
-# Bootstrap
+# Archipel installation manual
 Archipel comes with a powerfull script named ```bootstrap```. This script is able to build and install both side
 of Archipel (server and client). It is an interactive script that will ask you some question.
 
