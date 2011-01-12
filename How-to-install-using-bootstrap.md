@@ -100,6 +100,7 @@ select the component you want to install and confirm. Then go to chapter **Insta
 ### Prerequisites
 The only prerequisites for building Archipel Client are:
 
+ * SUN's JDK, not OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
  * a real WebBrowser (forgot IE it forgot us).
 
 
@@ -151,7 +152,9 @@ You should say ```yes``` to all questions.
      * Do you confirm ? [y/n] :
 
 
+
 #### Building
+
 When you confirm the build starts :
 
     * Do you confirm ? [y/n] :
