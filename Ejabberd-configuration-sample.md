@@ -3,7 +3,8 @@
     X.X.X.X    your.fqdn.com
 
 
-== ejabberd.cfg ==
+## ejabberd.cfg
+
     %%%
     %%%               ejabberd configuration file
     %%%
@@ -259,5 +260,5 @@
       {mod_admin_extra, []}
      ]}.
 
-== ejabberctl.cfg ==
+## ejabberctl.cfg
 You may also need to add your FQDN to the ejabberdctl.cfg file.
