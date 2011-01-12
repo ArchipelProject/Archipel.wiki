@@ -27,7 +27,7 @@ Thanks to Archipel you will be able to :
 * [[EJabberd configuration sample]]
 
 ## Installation
-* [[How-To Install using bootstrap]]
+* [[Installation Manual]]
 * [[How-To Compile Libvirt]]
 * [[How-To Install on Mandriva]]
 
