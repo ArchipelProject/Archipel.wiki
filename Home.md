@@ -28,7 +28,7 @@ Thanks to Archipel you will be able to :
 
 ## Manual
 * [[Installation Manual]]
-* [[How-To Compile Libvirt]]
+* [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
 * [[Temporary installation of Sun's Java|Installation: Sun's JDK]]
 
 ## Usage
