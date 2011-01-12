@@ -1,6 +1,8 @@
+.toc [top]
 This part will guide you trough the installation of the the server.
 
 ## Prerequisites
+
 The prerequisites of Archipel Server are a little bit more complicated than the ones for Client. You'll need :
  
  * a decent version of Linux with the KVM module (fedora 13+ is great and fully tested)
