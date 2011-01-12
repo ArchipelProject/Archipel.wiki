@@ -1,3 +1,5 @@
+This part will guide you trough the installation of the client (the web GUI)
+
 ## Prerequisites
 The only prerequisites for building Archipel Client are:
 
