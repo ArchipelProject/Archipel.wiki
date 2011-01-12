@@ -94,7 +94,7 @@ Now ```bootstrap``` will ask you what components you want to build.
 select the component you want to install and confirm. 
 
 Then, according to your choices, go to chapter 
-* [[Install Archipel Client]]
-* [[Install Archipel Server]]
+ * [[Install Archipel Client]]
+ * [[Install Archipel Server]]
 
 
