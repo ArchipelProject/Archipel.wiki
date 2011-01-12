@@ -1,4 +1,5 @@
-# Install Archipel Server
+This part will guide you trough the installation of the the server.
+
 ## Prerequisites
 The prerequisites of Archipel Server are a little bit more complicated than the ones for Client. You'll need :
  
