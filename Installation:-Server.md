@@ -193,6 +193,6 @@ Note at this time, you need to set information for the creation of the VNC certi
     
     * Continue ? [y/n] :
 
-When you press ```y``` the installation will occurs. Then your copy of ArchipelServer will be ready.
+Then you press ```y``` : your copy of ArchipelServer is now ready.
 
  
