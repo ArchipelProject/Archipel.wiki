@@ -8,7 +8,7 @@ of Archipel (server and client). It is an interactive script that will ask you s
 
 Then you can clone the repo and run the ```bootstrap```.
 
-    git clone git@github.com:primalmotion/Archipel.git
+    git clone https://primalmotion@github.com/primalmotion/Archipel.git
     cd Archipel
     ./bootstrap
 
