@@ -24,6 +24,7 @@ Thanks to Archipel you will be able to :
 * [[General architecture of Archipel]]
 * [[Contributing]]
 * [[FAQ]]
+* [[EJabberd configuration sample]]
 
 ## Installation
 * [[How-To Install using bootstrap]]
