@@ -32,3 +32,6 @@ This is not a problem. This is the way Cappuccino determines if a folder is a bu
 ## I'm logged on with my XMPP admin account, but I have no right to do anything.
 Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, it needs some more advanced configuration in ArchipelClient's Info.plist, which need to re-build it.
 
+## I get "No connection has been defined for this thread or process" from the archipel server's log
+you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNArchipelHypervisor instance at 0x14ab5f0>.iq_get_permission: exception raised is : No connection has been defined for this thread or process```. This mean you use a too old version of python SQLObject. remove any installation of this egg, and reinstall it with 
+    # easy_install sqlobject
