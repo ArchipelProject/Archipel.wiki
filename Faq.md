@@ -17,8 +17,11 @@ You can use :
 ## I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
 
-## I have a "No connection has been defined for this thread or process" error when  connecting to the GUI displayed on server
+## I have a "No connection has been defined for this thread or process" error when connecting to the GUI displayed on server
 You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution
+
+## I have a "XMLNotWellFormed" error when connecting to the server
+Install the xmpppy package with easy_install, at least the package in Ubuntu is to old
 
 ## When I want to build Archipel Client I have an error
 Use the Java's SUN JDK, not OpenJDK. This is a problem with the Cappuccino build tools. Note that it will only be necessary to build Archipel Client, not to use it.
@@ -28,5 +31,4 @@ This is not a problem. This is the way Cappuccino determines if a folder is a bu
 
 ## I'm logged on with my XMPP admin account, but I have no right to do anything.
 Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, it needs some more advanced configuration in ArchipelClient's Info.plist, which need to re-build it.
-
 
