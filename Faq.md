@@ -21,7 +21,7 @@ Are you kidding ?
 You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution
 
 ## I have a "XMLNotWellFormed" error when connecting to the server
-Install the xmpppy package with easy_install, at least the package in Ubuntu is to old
+Install the xmpppy package with easy_install, at least the package in Ubuntu is too old
 
 ## When I want to build Archipel Client I have an error
 Use the Java's SUN JDK, not OpenJDK. This is a problem with the Cappuccino build tools. Note that it will only be necessary to build Archipel Client, not to use it.
