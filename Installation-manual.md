@@ -18,7 +18,7 @@ You need to register a XMPP admin account (if you want archipel to work out of t
 
     # ejabberdctl register admin your.fqdn.com yourpassword
 
-**Do not create any other account for virtual machine or hypervisor**. You can create as much as user account as you want.
+**Do not create any other account for virtual machine or hypervisor**. You can create as much as user accounts as you want.
 
 ### Clone repository
 
