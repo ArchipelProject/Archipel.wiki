@@ -4,7 +4,7 @@ You want to contribute to Archipel? Great! There's a lot of things you can do, a
 First of all you need to fork Archipel's official repository. You'll need a github account to do this. Then you can clone your fork to your computer.
     # git clone git@github.com:your_login/Archipel.git
 
-## Fetch upstream repository
+## Add upstream repository
 You'll also want to be able to update your copy from the official repo. So let's add the upstream repo:
     # git remote add upstream git://github.com/primalmotion/Archipel.git
 
