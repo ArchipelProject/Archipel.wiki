@@ -1,7 +1,7 @@
-You want to contribute to Archipel? Great! There's a lot of things you can do, according to your skills. This page describe how you can contribute to the code, and will list all tasks we need to do.
+You want to contribute to Archipel? Great! There's a lot of things you can do, according to your skills. This page describes how you can contribute to the code.
 
 ## Fork me!
-First of all you need to fork Archipel official repo. You'll need a github account to do this. Then you can clone your fork to your computer.
+First of all you need to fork Archipel's official repository. You'll need a github account to do this. Then you can clone your fork to your computer.
     # git clone git@github.com:your_login/Archipel.git
 
 ## Fetch upstream repository
@@ -14,7 +14,7 @@ Now you should have two remote repositories:
     > upstream
 
 ## Create your integration branch:
-You'll need an integration branch to merge all the new wonderfull features:
+You'll need an integration branch to merge all the new wonderfull features you'll add:
     # git checkout -b integ
     > Switched to a new branch 'integ'
     # git branch
@@ -22,13 +22,13 @@ You'll need an integration branch to merge all the new wonderfull features:
     > * master
 
 ## Master is sacred
-Note this, this is important : **you will never commit to your master branch**.  Master is master. You will use to get the upstream changes, and only that.
+Note this, this is important : **you will never commit or merge into your master branch**.  Master is master. You will use to get the upstream changes, and only that.
 
 ## Topic branch
-So you want to fix a bug, add a great feature ? No problem, you create a new branch (because remember **you will never commit to your master branch!**) :
+So you want to fix a bug, add a great feature ? No problem, you create a new branch (because remember **you will never commit or merge into your master branch!**) :
     # git checkout -b feature-world-conquest
 
-Then you work in this branch, commit when you want, revert, etc. In short you work. If you work on two different topics (add the world conquest feature and fix a bug) you create a topic branch for each. 
+Then you work in this branch, commit when you want, revert, etc. In short: you work. If you work on two different topics (add the world conquest feature and fix a bug) you create a topic branch for each. 
 
 ## Test your changes
 So you have fixed a bug in branch ```fix-the-awfull-bug``` and add a feature in branch ```feature-world-conquest```. You will merge these branches into your ```integ``` branch.
@@ -51,10 +51,15 @@ At this time your sacred branch ```master``` is up-to-date. To test it just merg
 Resolve conflicts if any, and try.
 
 ## OK, it works
-Now, you want to publish your changes in the main repository. You will push your changes to your fork on github. to do this
+Now, you want to publish your changes in the main repository. You will push to your fork on github. to do this
     # git push origin fix-the-awfull-bug
     # git push origin feature-world-conquest
 
-Then you go to github at your Archipel fork, then for each new topic branches, you select it, then do a pull request.
-We'll review the code, eventually merge it in the upstream repo.
+You go to github at your Archipel fork, then for each new topic branches, you select it, then do a pull request.
+We'll review the code, eventually merge it in the upstream repo. Then you'll be able to fetch upstream changes, and eventually drop your old topic branches.
+
+## Some tips
+
+* You should fetch master quite often
+* Always create a topic branch from the master branch
 
