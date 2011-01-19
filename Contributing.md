@@ -30,7 +30,7 @@ Now you should have two remote repositories:
     > origin 
     > upstream
 
-###Create your integration branch:
+## Create your integration branch:
 You'll need an integration branch to merge all the new wonderfull features you'll add:
     # git checkout -b integ
     > Switched to a new branch 'integ'
@@ -38,16 +38,16 @@ You'll need an integration branch to merge all the new wonderfull features you'l
     > * integ
     > * master
 
-### Master is sacred
+## Master is sacred
 Note this, this is important : **you will never commit or merge into your master branch**.  Master is master. You will use to get the upstream changes, and only that.
 
-### Topic branch
+## Topic branch
 So you want to fix a bug, add a great feature ? No problem, you create a new branch (because remember **you will never commit or merge into your master branch!**) :
     # git checkout -b feature-world-conquest
 
 Then you work in this branch, commit when you want, revert, etc. In short: you work. If you work on two different topics (add the world conquest feature and fix a bug) you create a topic branch for each. 
 
-### Test your changes
+## Test your changes
 So you have fixed a bug in branch ```fix-the-awfull-bug``` and add a feature in branch ```feature-world-conquest```. You will merge these branches into your ```integ``` branch.
     # git checkout integ
     # git merge fix-the-awfull-bug
@@ -55,7 +55,7 @@ So you have fixed a bug in branch ```fix-the-awfull-bug``` and add a feature in 
 
 and you test your changes.
 
-### Fetch master
+## Fetch master
 It's been a while you work on different topics. You want to test your changes with last upstream changes :
     # git checkout master
     # git fetch upstream
@@ -67,7 +67,7 @@ At this time your sacred branch ```master``` is up-to-date. To test it just merg
 
 Resolve conflicts if any, and try.
 
-### OK, it works
+## OK, it works
 Now, you want to publish your changes in the main repository. You will push to your fork on github. to do this
     # git push origin fix-the-awfull-bug
     # git push origin feature-world-conquest
@@ -75,7 +75,7 @@ Now, you want to publish your changes in the main repository. You will push to y
 You go to github at your Archipel fork, then for each new topic branches, you select it, then do a pull request.
 We'll review the code, eventually merge it in the upstream repo. Then you'll be able to fetch upstream changes, and eventually drop your old topic branches.
 
-### Some tips
+## Some tips
 
 * You should fetch master quite often
 * Always create a topic branch from the master branch
