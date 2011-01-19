@@ -24,7 +24,7 @@ You need to register a XMPP admin account (if you want archipel to work out of t
 
 Then you can clone the repo and run the ```bootstrap```.
 
-    git clone https://primalmotion@github.com/primalmotion/Archipel.git
+    git clone git://github.com/primalmotion/Archipel.git
     cd Archipel
     ./bootstrap
 
