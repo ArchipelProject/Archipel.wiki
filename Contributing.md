@@ -1,6 +1,6 @@
 You want to contribute to Archipel? Great! There's a lot of things you can do, according to your skills. This page describes how you can contribute to the project.
 
-## I'm not a coder
+# I'm not a coder
 There's a lot of things to do around Archipel which doesn't imply coding.
 
 * Installation manual (and translation)
@@ -10,17 +10,18 @@ There's a lot of things to do around Archipel which doesn't imply coding.
 * Support people on the IRC channel (irc://irc.freenode.net/#archipel)
 * Blogging, tweeting, posting, shouting in the street to convict the world Archipel rocks
 * Design some cool icons set
-* Or simply donate some bucks or some hardware
+
+Or simply donate some bucks or some hardware :)
 
 
-## I'm a coder !
+# I'm a coder !
 You have skills in python or Cappuccino (or Cocoa, as the framework is very similar)? You can help us.
 
-### Fork me!
+## Fork me!
 First of all you need to fork Archipel's official repository. You'll need a github account to do this. Then you can clone your fork to your computer.
     # git clone git@github.com:your_login/Archipel.git
 
-### Add upstream repository
+## Add upstream repository
 You'll also want to be able to update your copy from the official repo. So let's add the upstream repo:
     # git remote add upstream git://github.com/primalmotion/Archipel.git
 
