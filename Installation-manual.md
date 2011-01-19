@@ -14,11 +14,11 @@ You can find binary installer of ejabberd at [[http://www.process-one.net/en/eja
 The default configuration of ejabberd needs some small adjustment and you can find a sample of ejabberd.cfg at [[Ejabberd configuration sample]]
 
 #### Register an admin account 
-You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```:
+You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```):
 
     # ejabberdctl register admin your.fqdn.com yourpassword
 
-Do not create any other account for virtual machine or hypervisor. You can create as much as user account as you want.
+**Do not create any other account for virtual machine or hypervisor**. You can create as much as user account as you want.
 
 ### Clone repository
 
