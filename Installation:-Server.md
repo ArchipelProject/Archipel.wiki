@@ -196,4 +196,13 @@ Note at this time, you need to set information for the creation of the VNC certi
 
 Then you press ```y``` : your copy of ArchipelServer is now ready.
 
+## Post install things
+
+If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. *Go to* (not just run from another directory) to ```/usr/bin/ArchipelServer/tools``` and run
+
+    # arch-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
+    # arch-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
+
+More informations about these tools can be found in the [[Tools]] page.
+
  
