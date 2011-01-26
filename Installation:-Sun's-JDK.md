@@ -1,3 +1,11 @@
+***
+
+> THIS PAGE IS DEPRECATED. CAPPUCCINO NOW SUPPORTS OPENJDK
+
+***
+
+
+
 Cappuccino needs the Sun's JDK for the cross platform build tools. Using OpenJDK *won't* work. This page will quickly describe how to achieve a temporary installation of Sun's JDK without breaking your old one.
 
 ## Get the Sun's JDK
