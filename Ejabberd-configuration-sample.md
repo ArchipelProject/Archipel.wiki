@@ -1,6 +1,8 @@
- This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to rapidly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your plateforme
+ This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to rapidly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your plateform
 
     X.X.X.X    your.fqdn.com
+
+WARNING: some file paths need to be tweaked to match your ejabberd install
 
 
 ## ejabberd.cfg
@@ -72,6 +74,10 @@
     %%
     {route_subdomains, s2s}.
     
+    %%%   captcha
+    {captcha_cmd, "/opt/ejabberd-2.1.6/lib/ejabberd-2.1.6/priv/linux-amd64/bin/captcha.sh"}.
+    {captcha_host, "FQDN:5280"}.
+
     
     %%%   ===============
     %%%   LISTENING PORTS
@@ -93,6 +99,7 @@
     
     			  ]},
       {5280, ejabberd_http, [
+                         captcha,
     			 http_bind, 
     			 http_poll, 
     			 web_admin
