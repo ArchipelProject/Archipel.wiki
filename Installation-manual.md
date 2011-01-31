@@ -95,7 +95,7 @@ select the component you want to install and confirm.
 Then, according to your choices, go to chapter 
 
 * [[Installation: Client]]
-* [[Installation: Server]]
+* [[Installation: Agent]]
 
 
 
