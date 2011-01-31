@@ -93,7 +93,6 @@
     
     			  ]},
       {5280, ejabberd_http, [
-    			 captcha,
     			 http_bind, 
     			 http_poll, 
     			 web_admin
