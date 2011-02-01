@@ -1,10 +1,10 @@
-This part will guide you trough the installation of the client (the web GUI)
+This part will guide you through the installation of the client (the web GUI)
 
 ## Prerequisites
 The only prerequisites for building Archipel Client are:
 
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
- * a real WebBrowser (forgot IE it forgots us).
+ * a real WebBrowser (forget IE it forgets us).
 
 ### Configuration of the build
 
@@ -90,9 +90,9 @@ HTTP served directory (or with Safari/WebKit nightlies, you can even launch it a
 to go.
 
 ## Developer installation
-Cappuccino application doesn't have to be "built". They can be run right from the source directory,
+Cappuccino applications don't have to be "built". They can be run right from the source directory,
 but then, the Cappuccino runtime will have to parse source on the fly. This decreases the
-overall performances. But for developping needs, performances are not really necessary.
+overall performances. But for developing needs, performance is not really necessary.
 By the way, all the bundles (located in Modules.src) **have to be built**, otherwise they won't load
 at all.
 
