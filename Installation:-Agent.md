@@ -1,8 +1,8 @@
-This part will guide you trough the installation of the the server.
+This part will guide you through the installation of the agent.
 
 ## Prerequisites
 
-The prerequisites of Archipel Server are a little bit more complicated than the ones for Client. You'll need :
+The prerequisites of Archipel Agent are a little bit more complicated than the ones for Client. You'll need :
  
  * a decent version of Linux with the KVM module (fedora 13+ is great and fully tested)
  * a decent version of qemu (0.12.5 is great, and included into fedora 13)
@@ -38,11 +38,11 @@ And continue like described in first section
 
 ## Post install things
 
-If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. *Go to* (not just run from another directory) to ```/usr/bin/ArchipelServer/tools``` and run
+If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. *Go to* (not just run from another directory) to ```/usr/bin/ArchipelAgent/tools``` and run
 
     # archipel-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
     # archipel-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
 
-More informations about these tools can be found in the [[Tools]] page.
+More information about these tools can be found in the [[Tools]] page.
 
  
