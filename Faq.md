@@ -35,3 +35,11 @@ Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserve
 ## I get "No connection has been defined for this thread or process" from the archipel server's log
 you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNArchipelHypervisor instance at 0x14ab5f0>.iq_get_permission: exception raised is : No connection has been defined for this thread or process```. This mean you use a too old version of python SQLObject. remove any installation of this egg, and reinstall it with 
     # easy_install sqlobject
+
+## I have sucessfully installed archipel, I'm connected, and I have added the hypervisor in the roster, but it is displayed as "Offline"
+You probably have manually created the hypervisor account using ```ejabberdctl``` **which is bad**. You have know two solutions:
+
+* change the account of the hypervisor of the token ```hypervisor_xmpp_jid``` in the ```archipel.conf``` file and restart Archipel.
+* unregister the account using ```ejabberdctl unregister hypervisor FQDN``` and restart Archipel.
+
+**YOU MUST NOT CREATE ANY XMPP ACCOUNT FOR ARCHIPEL ENTITIES**. Manually account can be created for users
