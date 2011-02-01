@@ -45,4 +45,15 @@ If you just installed your Ejabberd server, you need to create two pubsub nodes 
 
 More information about these tools can be found in the [[Tools]] page.
 
+
+## Update Archipel Agent
+
+To update archipel-agent when a new egg is pushed, you just have to run
+
+    # easy_install -U archipel-agent
+    # /etc/init.d/archipel restart
+
+(You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again)
+
+
  
