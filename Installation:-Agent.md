@@ -11,6 +11,7 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
  * qemu-img
  * python setuptools, in order to be able to run easy_install
+ * subversion (in order to get some archipel dependencies like SQLObject using easy_install)
  
 
 ## Installation from published package on Pypi
