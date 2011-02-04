@@ -15,7 +15,7 @@ Note you can find these modules at https://svn.process-one.net/ejabberd-modules/
 Precompiled version (for x86_64) can be downloaded here :
 
 * mod_admin_extra : [[http://dl.dropbox.com/u/7451919/mod_admin_extra.beam]]
-* ejabberd_xmlrpc : [[http://dl.dropbox.com/u/7451919/mod_admin_extra.beam]]
+* ejabberd_xmlrpc : [[http://dl.dropbox.com/u/7451919/ejabberd_xmlrpc.beam]]
 
 And should be placed in the ejabberd's ```ebin``` directory. If you have installed ejabberd using the ProcessOne binary installer, you can place them into ```/opt/ejabberd-X.X.X/lib/ejabberd-X.X.X/ebin/```. Otherwise, you have to find where your distribution of ejabberd places the beam files (maybe ```/lib/ejabberd/ebin``` or something like this).
 
