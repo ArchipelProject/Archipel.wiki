@@ -88,11 +88,6 @@ And should be placed in the ejabberd's ```ebin``` directory. If you have install
     %%
     {route_subdomains, s2s}.
     
-    %%%   captcha
-    {captcha_cmd, "/opt/ejabberd-2.1.6/lib/ejabberd-2.1.6/priv/linux-amd64/bin/captcha.sh"}.
-    {captcha_host, "FQDN:5280"}.
-
-    
     %%%   ===============
     %%%   LISTENING PORTS
     
@@ -114,7 +109,6 @@ And should be placed in the ejabberd's ```ebin``` directory. If you have install
     
     			  ]},
       {5280, ejabberd_http, [
-                         captcha,
     			 http_bind, 
     			 http_poll, 
     			 web_admin
