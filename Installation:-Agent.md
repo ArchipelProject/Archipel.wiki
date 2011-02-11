@@ -39,7 +39,7 @@ And continue like described in first section
 
 ## Post install things
 
-If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. *Go to* (not just run from another directory) to ```/usr/bin/ArchipelAgent/tools``` and run
+If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. Just run
 
     # archipel-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
     # archipel-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
