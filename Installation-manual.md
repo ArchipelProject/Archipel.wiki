@@ -26,71 +26,8 @@ Then you can clone the repo and run the ```bootstrap```.
 
     git clone git://github.com/primalmotion/Archipel.git
     cd Archipel
-    ./bootstrap
 
-### Initialization of submodules
-
-The bootstrap will first checks if all Archipel's submodules are initialized. While you just cloned the
-repository, they aren't. So it will start to run ```git submodule update --init```.
-
-    ##############################################################################
-    #                                                                            #
-    #                        Archipel Submodules                                 #
-    #                                                                            #
-    ##############################################################################
-
-    It seems that your local copy hasn't its submodules initialized. Bootstrap
-    will initialize it for you. Please wait.
-
-
-
-    Submodule 'GrowlCappuccino'
-    Submodule 'LPKit'
-    Submodule 'MessageBoard'
-    Submodule 'StropheCappuccino'
-    Submodule 'VNCCappuccino'
-    Submodule 'iTunesTabView'
-
-    [...]
-
-     * Continue ? [y/n] :
-
-When this is ok, ```bootstrap``` won't ask you to update submodules as it will have touched a
-file named ```.submodules_initialized```. If you want to retry sync, just remove this file and run
-```bootstrap``` again
-
-
-### Selection of components
-
-Now ```bootstrap``` will ask you what components you want to build.
-
-    ##############################################################################
-    #                                                                            #
-    #                                Archipel                                    #
-    #                                                                            #
-    ##############################################################################
-
-    Copyright (C) 2010 Antoine Mercadal <antoine.mercadal@inframonde.eu>
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU Affero General Public License as
-    published by the Free Software Foundation, either version 3 of the
-    License, or (at your option) any later version. For more information
-    about the licence see <http://www.gnu.org/licenses/>
-
-    Welcome to the installation script of Archipel. Installation is automatic and
-    default values should be ok most of the time.
-
-
-     * Would you like to install Archipel Server ? [y/n] : n
-     * Would you like to install Archipel Client ? [y/n] : y
-
-
-    We will now execute the following installation:
-     - Archipel Client
-
-     * Do you confirm ? [y/n] :
-
-select the component you want to install and confirm. 
+## Next 
 
 Then, according to your choices, go to chapter 
 
