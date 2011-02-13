@@ -1,6 +1,7 @@
-This part will guide you through the installation of the client (the web GUI)
+> NOTE: You can skip this part and directly use nightly at http://nightlies.archipelproject.org. see how to [[install client from nightlies|Installation: Client from nightly build]]
 
 ## Prerequisites
+This part will guide you through the installation of the client (the web GUI)
 The only prerequisites for building Archipel Client are:
 
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
