@@ -6,6 +6,41 @@ The only prerequisites for building Archipel Client are:
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
  * a real WebBrowser (forget IE it forgets us).
 
+## Bootstrap
+
+Bootstrap is the script that will build all needed things for archipel client.
+
+### Submodules initialization
+
+The bootstrap will first checks if all Archipel's submodules are initialized. While you just cloned the
+repository, they aren't. So it will start to run ```git submodule update --init```.
+
+    ##############################################################################
+    #                                                                            #
+    #                        Archipel Submodules                                 #
+    #                                                                            #
+    ##############################################################################
+
+    It seems that your local copy hasn't its submodules initialized. Bootstrap
+    will initialize it for you. Please wait.
+
+
+
+    Submodule 'GrowlCappuccino'
+    Submodule 'LPKit'
+    Submodule 'MessageBoard'
+    Submodule 'StropheCappuccino'
+    Submodule 'VNCCappuccino'
+    Submodule 'iTunesTabView'
+
+    [...]
+
+     * Continue ? [y/n] :
+
+When this is ok, ```bootstrap``` won't ask you to update submodules as it will have touched a
+file named ```.submodules_initialized```. If you want to retry sync, just remove this file and run
+```bootstrap``` again
+
 ### Configuration of the build
 
 ```bootstrap``` will ask you if you want to build all necessary Frameworks, apply the
