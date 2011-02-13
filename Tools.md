@@ -1,6 +1,6 @@
 Archipel comes with some utilities that can make your life easier.
 
-## arch-tagnode
+## archipel-tagnode
 This tool allow to create and configure the needed PubSub "/archipel/tags" used for central tags management.
 This tag *MUST* be created on the common pubsub server if you want tags to be shared all over the platform
 
@@ -21,7 +21,7 @@ This tag *MUST* be created on the common pubsub server if you want tags to be sh
 You should use the admin account to create this node.
 
 
-## arch-rolesnode
+## archipel-rolesnode
 This tool allow to create and configure the needed PubSub "/archipel/roles" node used to store roles (permissions templates)
 
     arch-rolesnode (c) 2010 Antoine Mercadal
@@ -41,7 +41,7 @@ This tool allow to create and configure the needed PubSub "/archipel/roles" node
 You should use the admin account to create this node.
 
 
-## arch-updatedomain
+## archipel-updatedomain
 This tool allow to quickly change the XMPP domain of all virtual machines stored in the hypervisor's database.
 For example, if your domain was @olddomain you can use this tool to update to @newshinydomain.
 
@@ -54,6 +54,24 @@ For example, if your domain was @olddomain you can use this tool to update to @n
         --file      : the sqlite3 file of hypervisor
         --domain    : the new domain to use
         --help, -h  : displays this message
+
+
+## archipel-importvirtualmachine
+This tool allows you to import already existing virtual machine into your hypervisor's archipel agent.
+
+    archipel-importvirtualmachine (c) 2010 Antoine Mercadal
+    this tool allows to import already existing libvirt virtual machine into Archipel.
+    Be sure to stop archipel agent before running this tool
+    
+    usage :
+        archipel-importvirtualmachine --file=sqlite3DB --uuid=aUUID --xmppserver=aServer --name=aName [--password=aPassword]
+        
+        --file          : the sqlite3 file of hypervisor
+        --uuid          : the UUID of the exting libvirt machine
+        --xmppserver    : the current Archipel's XMPP server
+        --name          : the name you want to use for this virtual machine
+        --password      : OPTIONAL, the password the VM should use to connect to XMPP server. Generated if ommitted
+        --help, -h      : shows this message
 
 
 
