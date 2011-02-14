@@ -1,4 +1,4 @@
- This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to rapidly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your plateform
+ This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to rapidly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your platform
 
     X.X.X.X    your.fqdn.com
 
