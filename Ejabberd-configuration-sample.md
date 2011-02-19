@@ -18,6 +18,7 @@ Precompiled version (for x86_64) can be downloaded here :
 * ejabberd_xmlrpc : [[http://dl.dropbox.com/u/7451919/ejabberd_xmlrpc.beam]]
 
 And should be placed in the ejabberd's ```ebin``` directory. If you have installed ejabberd using the ProcessOne binary installer, you can place them into ```/opt/ejabberd-X.X.X/lib/ejabberd-X.X.X/ebin/```. Otherwise, you have to find where your distribution of ejabberd places the beam files (maybe ```/lib/ejabberd/ebin``` or something like this).
+Note that on Fedora, you need to install the package ```erlang-xmlrpc``` otherwise ejabberd won't start with error saying that ejabberd_xmlrpc is not found (pretty unprecise message)
 
 ## ejabberd.cfg
 
