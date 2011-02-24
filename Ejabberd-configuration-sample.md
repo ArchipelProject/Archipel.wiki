@@ -14,7 +14,7 @@ If you want to use Archipel's XMPP server module to be able to manage XMPP accou
 Note you can find these modules at https://svn.process-one.net/ejabberd-modules/.
 
 ### Debian
-If you are using Debien Squeeze, [[follow this link | Ejabberd modules install]].
+If you are using Debien Squeeze, [[follow this link | Ejabberd modules install on Debian]].
 
 ### Fedora
 Precompiled version (for x86_64) can be downloaded here :
