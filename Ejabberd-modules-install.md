@@ -16,8 +16,6 @@ Replace ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-
    # cd /usr/local/src
    # cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
 
-   
-
 ## Get Ejabberd modules repo
 Then checkout the entire ejabberd modules repository
 
@@ -34,3 +32,6 @@ Then checkout the entire ejabberd modules repository
     # cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
     # ./build.sh
     # cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
+
+## Continue configuration
+then [[go back to the previous page to get the ejabberd.cfg sample | Ejabberd-configuration-sample]]
