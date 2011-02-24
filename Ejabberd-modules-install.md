@@ -1,8 +1,8 @@
-== install environment ==
+## install environment
 Install needed packages :
     # aptitude install subversion erlang-dev erlang-xmerl ejabberd build-essential erlang-tools
 
-== Build erlang-xmlrpc ==
+## Build erlang-xmlrpc
 This library is not packaged by Debian
    # cd /usr/local/src
    # wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
@@ -18,19 +18,19 @@ Replace ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-
 
    
 
-== Get Ejabberd modules repo ==
+## Get Ejabberd modules repo
 Then checkout the entire ejabberd modules repository
 
-=== checkout ===
+### checkout
     # cd /usr/local/src
     # subversion checkout http://svn.process-one.net/ejabberd-modules/
 
-=== ejabberd_xmlrpc ===
+### ejabberd_xmlrpc
     # cd /usr/local/src/ejabberd-modules/ejabberd_xmlrpc/trunk
     # ./build.sh
     # cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
 
-=== mod_admin_extra ===
+### mod_admin_extra
     # cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
     # ./build.sh
     # cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
