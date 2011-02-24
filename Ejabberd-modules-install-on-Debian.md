@@ -4,11 +4,11 @@ Install needed packages :
 
 ## Build erlang-xmlrpc
 This library is not packaged by Debian
-   # cd /usr/local/src
-   # wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
-   # tar -xzf xmlrpc-1.13-ipr2.tgz
-   # cd xmlrpc-1.13/src
-   # vi Makefile
+    # cd /usr/local/src
+    # wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
+    # tar -xzf xmlrpc-1.13-ipr2.tgz
+    # cd xmlrpc-1.13/src
+    # vi Makefile
 
 Replace ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-1.2.5``` and
 ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```. Then
