@@ -6,14 +6,17 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
 
 ## ejabberd modules
 
-If you are using Debien Squeeze, [[follow this link | Ejabberd modules install]].
-
 If you want to use Archipel's XMPP server module to be able to manage XMPP accounts and shared roster groups using Archipel Client, you'll need the following ejabberd modules:
 
 * mod_admin_extra
 * ejabberd_xmlrpc
 
 Note you can find these modules at https://svn.process-one.net/ejabberd-modules/.
+
+### Debian
+If you are using Debien Squeeze, [[follow this link | Ejabberd modules install]].
+
+### Fedora
 Precompiled version (for x86_64) can be downloaded here :
 
 * mod_admin_extra : [[http://dl.dropbox.com/u/7451919/mod_admin_extra.beam]]
