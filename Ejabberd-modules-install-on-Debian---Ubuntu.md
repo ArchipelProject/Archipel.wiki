@@ -31,7 +31,7 @@ Then checkout the entire ejabberd modules repository
 
 Get the entire ejabberd-module repo:
     # cd /usr/local/src
-    # subversion checkout http://svn.process-one.net/ejabberd-modules/
+    # svn checkout http://svn.process-one.net/ejabberd-modules/
 
 
 ### ejabberd_xmlrpc
