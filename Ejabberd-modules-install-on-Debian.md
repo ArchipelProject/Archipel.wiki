@@ -15,8 +15,8 @@ Replace
 * ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-1.2.5```
 * ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```. Then
 
-   # cd /usr/local/src
-   # cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
+    # cd /usr/local/src
+    # cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
 
 ## Get Ejabberd modules repo
 Then checkout the entire ejabberd modules repository
