@@ -1,18 +1,40 @@
 # Using external jabber server to manage VM
 
 ## Usage
-Due to its design, Archipel Can use external JID to manage the VM:  
+Thanks to its design, Archipel can use external JID to acces the GUI (ArchipelClient):  
 
-  * You log in with your entreprise JID ,your password, and you put the BOSH service URL from your external server (propbably http://external.jabber.im:5280/http-bind/)
+  * You log in with your entreprise JID, your password, and you put the BOSH service URL from your external server (propbably http://external.jabber.im:5280/http-bind/)
 
 ## Problems
 
-Using an external xmpp server like ejabberd or Openfire is test (For openfire the ArchipelClient must ahve been build after the 25/02)  
+Using an external xmpp server like _ejabberd_ or _Openfire_ is test (For _Openfire_, the ArchipelClient must have been build after the 25/02)  
 If you cannot log in,  
 
-  * verify that no firewall blocks access to port 4080 (or wathever port used in the BOSH URL) and your browser
-  * verify that you can access the BOSH url from your web browser: going with a browser on the bOSH URL should give you some text, probably an `Jetty: HTTP ERROR 400, bad request` for openfire, or `ejabberd mod_http_bind` for ejabberd server
+  * Verify that no firewall blocks access to port 4080 (or wathever port used in the BOSH URL) and your browser
+  * Verify that you can access the BOSH url from your web browser: going with a browser on the BOSH URL should give you some text, probably an `Jetty: HTTP ERROR 400, bad request` for _openfire_, or `ejabberd mod_http_bind` for _ejabberd_ server
 
-## Rights Access to manage VM
+## Rights Access 
+
+All the security is based on the _ejabberd_ server where your register all hypervisor and VM. the connection with an external jabber server is made through s2s
+
+### Adding hypervisor
+
+You should restrict the registration to known hosts (the hypervisors=, so only these computers can create account (of course, no users can access these servers :))
+
+### Connection
+
+When using external jid, S2S is used between jabber servers. If you want to restrict the list of servers which can connect, change the access line for S2S to specify the servers: In `ejabberd.conf`
+
+Replace 
+
+`{s2s_default_policy, allow}`
+
+with
+
+`{s2s_default_policy, deny}`
+`{{s2s_host, "your.allowed.server.im"}, allow}`
+
+
+### ACL In the GUI
 
 TODO
