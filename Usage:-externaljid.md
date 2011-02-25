@@ -7,7 +7,7 @@ Due to its design, Archipel Can use external JID to manage the VM:
 
 ## Problems
 
-Using an external ejabberd works, but ** Openfire isn't supported for the moment **  
+Using an external xmpp server like ejabberd or Openfire is test (For openfire the ArchipelClient must ahve been build after the 25/02)  
 If you cannot log in,  
 
   * verify that no firewall blocks access to port 4080 (or wathever port used in the BOSH URL) and your browser
