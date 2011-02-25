@@ -14,7 +14,9 @@ Bootstrap is the script that will build all needed things for archipel client.
 ### Submodules initialization
 
 The bootstrap will first checks if all Archipel's submodules are initialized. While you just cloned the
-repository, they aren't. So it will start to run ```git submodule update --init```.
+repository, they aren't. So it will start to run ```git submodule update --init```. This has to be done where you have made `git clone`
+
+After that, you can enter the ArchipelClient, and run `bootstrap.sh`
 
     ##############################################################################
     #                                                                            #
