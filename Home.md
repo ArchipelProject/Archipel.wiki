@@ -34,6 +34,7 @@ Thanks to Archipel you will be able to :
 
 ## Usage
 * [[Tools]]
+* [[Externaljid|Using external jabber servers]] to conect to Archipel and manage VM
 
 
 # Team
