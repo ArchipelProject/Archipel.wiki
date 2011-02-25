@@ -7,7 +7,7 @@ Thanks to its design, Archipel can use external JID to acces the GUI (ArchipelCl
 
 ## Problems
 
-Using an external xmpp server like _ejabberd_ or _Openfire_ is test (For _Openfire_, the ArchipelClient must have been build after the 25/02)  
+Using an external xmpp server like _ejabberd_ or _Openfire_ have been tested (For _Openfire_, the ArchipelClient must have been build after the 25/02)  
 If you cannot log in,  
 
   * Verify that no firewall blocks access to port 4080 (or wathever port used in the BOSH URL) and your browser
@@ -15,11 +15,11 @@ If you cannot log in,
 
 ## Rights Access 
 
-All the security is based on the _ejabberd_ server where your register all hypervisor and VM. the connection with an external jabber server is made through s2s
+All the security is based on the _ejabberd_ server where your register all hypervisors and VMs. the connection with an external jabber server is made through S2S
 
 ### Adding hypervisor
 
-You should restrict the registration to known hosts (the hypervisors=, so only these computers can create account (of course, no users can access these servers :))
+You should restrict the registration to known hosts (the hypervisors=, so only these computers can create account (of course, no users can access these servers)
 
 ### Connection
 
@@ -27,12 +27,12 @@ When using external jid, S2S is used between jabber servers. If you want to rest
 
 Replace 
 
-`{s2s_default_policy, allow}`
+    {s2s_default_policy, allow}
 
 with
 
-`{s2s_default_policy, deny}`
-`{{s2s_host, "your.allowed.server.im"}, allow}`
+    {s2s_default_policy, deny}
+    {{s2s_host, "your.allowed.server.im"}, allow}
 
 
 ### ACL In the GUI
