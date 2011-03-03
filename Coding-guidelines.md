@@ -10,7 +10,9 @@ We only differ on the following points:
 * We use **explicit variables names** (same as in Cappuccino, but so important)!
 * We **DO NOT** use tabs. use 4 spaces indentation
 * We align value when declaring several variables (see below)
-* We Sort imports. We first import <Frameworks/Stuff> then "ourstuff.j"
+* We Sort imports. We first import \<Frameworks/Stuff.j\> then "ourstuff.j"
+* All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]]
+* Only one class per file
 
 For example, this is good:
     
@@ -64,7 +66,6 @@ And this, is (SO) bad:
         return something
     }
 
-All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]].
-
 ## Python Coding Guidelines
+
 [TODO, but globally you must pass pyflakes test]
