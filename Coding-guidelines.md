@@ -8,9 +8,9 @@ We only differ on the following points:
 * We **sort alphabetically** the class variables according to differents groups (see below)
 * We do not use underscored variables names for outlets.
 * We use **explicit variables names** (same as in Cappuccino, but so important)!
-* We **DO NOT** use tabs. use 4 spaces indentation
-* We align value when declaring several variables (see below)
-* We Sort imports. We first import \<Frameworks/Stuff.j\> then "ourstuff.j"
+* We **DO NOT** use tabs. Use 4 spaces indentation
+* We align values when declaring several variables (see below)
+* We alphabetically sort imports and we first import \<Frameworks/Stuff.j\> then "ourstuff.j"
 * All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]]
 * Only one class per file
 
@@ -41,6 +41,8 @@ For example, this is good:
     */
     - (void)performAwesomeness:(CPString)aParameter
     {
+        var spam = @"spam",
+            egg  = @"egg";
         // do stuff
         return something
     }
@@ -63,6 +65,9 @@ And this, is (SO) bad:
     }
     
     -(void) performAwesomeness : (CPString) aParameter {
+        var spam = @"spam";
+        var egg  = @"egg";
+        var i, j, k;
         // do stuff
         return something
     }
