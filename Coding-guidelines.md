@@ -21,7 +21,7 @@ For example, this is good:
     
     @import "mystuff.j"
     
-    /*! ingroup mygroup
+    /*! @ingroup mygroup
         class description
     */
     @implementation MyAwesomeAwesomenessController : CPObject
