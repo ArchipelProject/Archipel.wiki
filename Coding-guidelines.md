@@ -1,4 +1,3 @@
-
 This page describes the way we code for Archipel. In order to avoid to make code weird sometimes, please follow the these guidelines.
 
 ## Cappuccino Coding Guidelines
@@ -85,7 +84,10 @@ We are more flexible with the coding style of archipel agent and modules. The go
 * We use explicit variables names
 * We align values when declaring multiple variables
 * We remove all trailing spaces (sorry TextMate users, I'm myself a TextMate user, I understand you, but that's it :) )
-* We sort alphabetically imports in following order pure python packages, then archipelcore, then local packages
+* We sort alphabetically imports in following order:
+  * pure python packages
+  * archipelcore
+  * local packages
 * We **DO NOT** use ```from package import *```
 
 
