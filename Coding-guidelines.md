@@ -1,4 +1,3 @@
-
 This page describes the way we code for Archipel. In order to avoid to make code weird sometimes, please follow the these guidelines.
 
 ## Cappuccino Coding Guidelines
@@ -19,7 +18,7 @@ We only differ on the following points:
 
 
 
-For example, this is good:
+### Good Idea
     
     @import <AppKit/Appkit.j>
     @import <StropheCappuccino/StropheCappuccino.j>
@@ -57,7 +56,7 @@ For example, this is good:
     @end
 
 
-And this, is (SO) bad:
+### Bad Idea
     
     @import <StropheCappuccino/StropheCappuccino.j>
     @import "mystuff.j"
@@ -92,7 +91,7 @@ We are more flexible with the coding style of archipel agent and modules. The go
 * We **DO NOT** use ```from package import *```
 
 
-This is a good example:
+### Good Idea
 
     import md5
     import os
@@ -129,9 +128,10 @@ This is a good example:
         if parameter2: 
             self.bar = parameter2
             self.do_something()
+     
+     
 
-
-And this is bad:
+### Bad Idea
 
     import mylocalpackage
     import md5
@@ -146,19 +146,12 @@ And this is bad:
     class MyClass( object ):
     """description of the class"""
     def __init__( self,parameter1,parameter2 ) :
-        """
-        initialize MyClass
-        @type parameter1: object
-        @param parameter1: the first parameter
-        @type parameter2: object
-        @param parameter2: the second parameter
-        """
         self.s="spam"
-        self.e="egg"
-        
+        self.e="egg"        
         if parameter1 :
             self.foo=parameter1
-        
         if parameter2 : 
             self.b = parameter2
             self.doSomething ()
+    
+    
