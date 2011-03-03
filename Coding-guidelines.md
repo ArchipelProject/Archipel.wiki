@@ -6,8 +6,8 @@ The client is written in Cappuccino. We mainly follow the [[Cappuccino Coding Gu
 
 We only differ on the following points:
 
-* We use underscored class variables names, even if we are not working on the Cappuccino Framework itself.
-* We **sort alphabetically** the class variables according to differents groups (see below)
+* We use underscored instance variables names, even if we are not working on the Cappuccino Framework itself.
+* We **sort alphabetically** the instance variables according to differents groups (see below)
 * We do not use underscored variables names for outlets.
 * We use **explicit variables names** (same as in Cappuccino, but so important)!
 * We **DO NOT** use tabs. Use 4 spaces indentation
@@ -86,7 +86,7 @@ We are more flexible with the coding style of archipel agent and modules. The go
 
 * We use explicit variables names
 * We align values when declaring multiple variables
-* We remove all trailing spaces (sorry TextMate users, I'm myself a TextMate user, I understand you, but that's it :) )
+* We remove all trailing spaces (TextMate users make sure you have [[Uber Glory|https://github.com/glennr/uber-glory-tmbundle]] installed)
 * We sort alphabetically imports in following order pure python packages, then archipelcore, then local packages
 * We **DO NOT** use ```from package import *```
 
