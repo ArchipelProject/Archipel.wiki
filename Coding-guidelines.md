@@ -4,15 +4,21 @@ This page describe the way we code on Archipel. In order to avoid to make code w
 The client is written in Cappuccino. We mainly follow the [[Cappuccino Coding Guidelines|http://cappuccino.org/contribute/coding-style.php]]. So you must read it.
 We only differ on the following points:
 
-* we use underscored class variables names, even if we are not working on the Cappuccino Framework itself.
-* we **sort alphabetically** the class variables according to differents groups (see below)
-* we do not use underscored variables names for outlets.
-* And (same as in Cappuccino, but so important) we use **explicit variables names**!
+* We use underscored class variables names, even if we are not working on the Cappuccino Framework itself.
+* We **sort alphabetically** the class variables according to differents groups (see below)
+* We do not use underscored variables names for outlets.
+* We use **explicit variables names** (same as in Cappuccino, but so important)!
 * We **DO NOT** use tabs. use 4 spaces indentation
 * We align value when declaring several variables (see below)
+* We Sort imports. We first import <Frameworks/Stuff> then "ourstuff.j"
 
-For example:
-
+For example, this is good:
+    
+    @import <AppKit/Appkit.j>
+    @import <StropheCappuccino/StropheCappuccino.j>
+    
+    @import "mystuff.j"
+    
     @implementation MyAwesomeAwesomenessController : CPObject
     {
         @outlet CPTextField textFieldName;
@@ -26,9 +32,36 @@ For example:
         CPString            _foo;
     }
     
-    - (void)awakeFromCib
+    /*!
+    describe the what the message do.
+    @param aParameter CPString that contains the parameter
+    @return something awesome
+    */
+    - (void)performAwesomeness:(CPString)aParameter
     {
         // do stuff
+        return something
+    }
+
+And this, is (SO) bad:
+    
+    @import <StropheCappuccino/StropheCappuccino.j>
+    @import <AppKit/Appkit.j>
+    @import "mystuff.j"
+    
+    @implementation MyAwesomeAwesomenessController: CPObject {
+        @outlet CPTextField textFieldName;
+        CPString _bar;
+        CPString _foo;
+        @outlet CPView viewAwesomeStuff;
+        CPArray arrayOfThings @accessors();
+        CPString name @accessors();
+        CPNumber _numberOfThings;
+    }
+    
+    -(void) performAwesomeness : (CPString) aParameter {
+        // do stuff
+        return something
     }
 
 All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]].
