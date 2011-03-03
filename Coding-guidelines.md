@@ -44,6 +44,7 @@ For example, this is good:
         // do stuff
         return something
     }
+    @end
 
 And this, is (SO) bad:
     
@@ -68,4 +69,7 @@ And this, is (SO) bad:
 
 ## Python Coding Guidelines
 
-[TODO, but globally you must pass pyflakes test]
+We are more flexible with the coding style of archipel agent and modules. The golden rule is you must pass [[pyflakes|http://pypi.python.org/pypi/pyflakes] test.
+
+* We use explicit variables names
+[TODO]
