@@ -13,23 +13,25 @@ We only differ on the following points:
 
 For example:
 
-```objj
+    @implementation MyAwesomeAwesomenessController : CPObject
+    {
+        @outlet CPTextField textFieldName;
+        @outlet CPView      viewAwesomeStuff;
+    
+        CPArray             _arrayOfThings      @accessors(getter=arrayOfThings);
+        CPString            _name               @accessors(property=name);
+    
+        CPNumber            _numberOfThings;
+        CPString            _bar;
+        CPString            _foo;
+    }
+    
+    - (void)awakeFromCib
+    {
+        // do stuff
+    }
 
-@implementation MyAwesomeAwesomenessController : CPObject
-{
-    @outlet CPTextField textFieldName;
-    @outlet CPView      viewAwesomeStuff;
+All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]].
 
-    CPArray             _arrayOfThings      @accessors(getter=arrayOfThings);
-    CPString            _name               @accessors(property=name);
-
-    CPNumber            _numberOfThings;
-    CPString            _bar;
-    CPString            _foo;
-}
-
-- (void)awakeFromCib
-{
-    // do stuff
-{
-```    
+## Python Coding Guidelines
+[TODO, but globally you must pass pyflakes test]
