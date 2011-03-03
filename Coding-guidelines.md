@@ -12,7 +12,7 @@ We only differ on the following points:
 * We use **explicit variables names** (same as in Cappuccino, but so important)!
 * We **DO NOT** use tabs. Use 4 spaces indentation
 * We align values when declaring several variables (see below)
-* We alphabetically sort imports and we first import ```\<Frameworks/Stuff.j\>``` then ```"ourstuff.j"```
+* We alphabetically sort imports and we first import ```<Frameworks/Stuff.j>``` then ```"ourstuff.j"```
 * All your code must successfully pass the [[capp_lint tests|https://github.com/aparajita/capp_lint]]
 * Only one class per file
 
