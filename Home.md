@@ -23,6 +23,7 @@ Thanks to Archipel you will be able to :
 ## General
 * [[General architecture of Archipel]]
 * [[Contributing]]
+* [[Coding Guidelines]]
 * [[Roadmap]]
 * [[FAQ]]
 * [[EJabberd configuration sample]]
