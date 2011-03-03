@@ -77,7 +77,7 @@ And this, is (SO) bad:
 
 ## Python Coding Guidelines
 
-We are more flexible with the coding style of archipel agent and modules. The golden rule is you must pass [[pyflakes|http://pypi.python.org/pypi/pyflakes] test.
+We are more flexible with the coding style of archipel agent and modules. The golden rule is you must pass [[pyflakes|http://pypi.python.org/pypi/pyflakes]] test.
 
 * We use explicit variables names
 [TODO]
