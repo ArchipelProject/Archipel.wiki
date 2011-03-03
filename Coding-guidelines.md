@@ -21,6 +21,9 @@ For example, this is good:
     
     @import "mystuff.j"
     
+    /*! ingroup mygroup
+        class description
+    */
     @implementation MyAwesomeAwesomenessController : CPObject
     {
         @outlet CPTextField textFieldName;
@@ -44,15 +47,15 @@ For example, this is good:
         var spam = @"spam",
             egg  = @"egg";
         // do stuff
-        return something
+        return something;
     }
     @end
 
 And this, is (SO) bad:
     
     @import <StropheCappuccino/StropheCappuccino.j>
-    @import <AppKit/Appkit.j>
     @import "mystuff.j"
+    @import <AppKit/Appkit.j>
     
     @implementation MyAwesomeAwesomenessController: CPObject {
         @outlet CPTextField textFieldName;
