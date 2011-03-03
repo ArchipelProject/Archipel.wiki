@@ -57,22 +57,22 @@ And this, is (SO) bad:
     @import "mystuff.j"
     @import <AppKit/Appkit.j>
     
-    @implementation MyAwesomeAwesomenessController: CPObject {
-        @outlet CPTextField textFieldName;
-        CPString _bar;
-        CPString _foo;
+    @implementation my_awesome_awesomeness_controller: CPObject {
+        @outlet CPTextField textfieldname;
+        CPString b;
+        CPString f;
         @outlet CPView viewAwesomeStuff;
         CPArray arrayOfThings @accessors();
         CPString name @accessors();
-        CPNumber _numberOfThings;
+        CPNumber nums;
     }
     
-    -(void) performAwesomeness : (CPString) aParameter {
+    -(void) perform_awesomeness : (CPString) p {
         var spam = @"spam";
         var egg  = @"egg";
         var i, j, k;
         // do stuff
-        return something
+        return s
     }
 
 ## Python Coding Guidelines
