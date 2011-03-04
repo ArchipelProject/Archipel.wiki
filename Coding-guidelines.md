@@ -81,15 +81,17 @@ We only differ on the following points:
 
 We are more flexible with the coding style of archipel agent and modules. The golden rule is you must pass [[pyflakes|http://pypi.python.org/pypi/pyflakes]] test.
 
+* We follow [[PEP8|http://www.python.org/dev/peps/pep-0008/]]
 * We use explicit variables names
-* We align values when declaring multiple variables
-We remove all trailing spaces (TextMate users make sure you have [[Uber Glory|https://github.com/glennr/uber-glory-tmbundle]] installed)
+* We align values when declaring multiple variables (not conform to PEP8, you can ignore these warnings)
+* We remove all trailing spaces (TextMate users make sure you have [[Uber Glory|https://github.com/glennr/uber-glory-tmbundle]] installed)
 * We sort alphabetically imports in following order:
   * pure python packages
   * archipelcore
   * local packages
 * We **DO NOT** use ```from package import *```
 
+You can use the PEP8 bundle for TextMate to parse your code
 
 ### Good Idea
 
@@ -122,7 +124,8 @@ def __init__(self, parameter1, parameter2):
     self.spam = "spam"
     self.egg  = "egg"
     
-    if parameter1: self.foo = parameter1
+    if parameter1:
+        self.foo = parameter1
     
     if parameter2: 
         self.bar = parameter2
@@ -148,8 +151,7 @@ class MyClass( object ):
 def __init__( self,parameter1,parameter2 ) :
     self.s="spam"
     self.e="egg"        
-    if parameter1 :
-        self.foo=parameter1
+    if parameter1 :self.foo=parameter1
     if parameter2 : 
         self.b = parameter2
         self.doSomething ()
