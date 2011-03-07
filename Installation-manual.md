@@ -1,5 +1,13 @@
 Archipel comes with powerful install scripts, both for the Agent and the Client.
 
+## The nightlies
+Archipel's master is automatically bundled about once a day. If you just want to use Archipel, you should use the latest nightly build. The nightlies are located at <http://nightlies.archipelproject.org>. It is very easy to install as you don't need to have the Cappuccino development environment installed.
+
+ * For the client, just download the [[Archive|http://nightlies.archipelproject.org/latest-archipel-client.tar.gz]] and uncompress it in an HTTP served directory. That's all.
+ * For the agent, download the [[Archive|http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz]] in some folder, and run ```# ./buildAgent -d```. It will force the installation of the development version. 
+
+If you want to develop on Archipel, then the nightly build is not for you, and you can continue reading this page.
+
 ## General tasks
 
 ### Install ejabberd
