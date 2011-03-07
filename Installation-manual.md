@@ -1,4 +1,4 @@
-Archipel comes with powerful install scripts, both for the Agent and the Client.
+This will explain how to install Archipel, from the nightly build or from the sources.
 
 ## The nightlies
 Archipel's master is automatically bundled about once a day. If you just want to use Archipel, you should use the latest nightly build. The nightlies are located at <http://nightlies.archipelproject.org>. It is very easy to install as you don't need to have the Cappuccino development environment installed.
