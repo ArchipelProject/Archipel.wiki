@@ -6,7 +6,7 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  
  * a decent version of Linux with the KVM module (fedora 13+ is great and fully tested)
  * a decent version of qemu (0.12.5 is great, and included into fedora 13)
- * a decent version of libvirt (0.8.7+) or trunk version (use the one packaged in Archipel sources).
+ * a decent version of libvirt (0.8.7+) or trunk version.
  * python 2.5, 2.6 or 2.7
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
  * qemu-img
