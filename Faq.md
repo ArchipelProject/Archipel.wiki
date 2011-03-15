@@ -37,7 +37,7 @@ you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNAr
     # easy_install sqlobject
 
 ## I have sucessfully installed archipel, I'm connected, and I have added the hypervisor in the roster, but it is displayed as "Offline"
-You probably have manually created the hypervisor account using ```ejabberdctl``` **which is bad**. You have know two solutions:
+You probably have manually created the hypervisor account using ```ejabberdctl``` **which is bad**. You have now two solutions:
 
 * change the account of the hypervisor of the token ```hypervisor_xmpp_jid``` in the ```archipel.conf``` file and restart Archipel.
 * unregister the account using ```ejabberdctl unregister hypervisor FQDN``` and restart Archipel.
