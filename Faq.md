@@ -1,9 +1,10 @@
 This section groups all common problems you may have installing or using Archipel.
 
 ## It seems that X doesn't work
-First of all, and before continuing, update your copy or Archipel doing from the root source directory
-    # git pull
-Then bootstrap and try again. If it still doesn't work, you can continue to read 
+First of all, and before continuing, update your copy or Archipel Agent doing 
+    # easy_install -U archipel-agent
+Then try using <http://app.archipelproject.org> for the GUI or get the latest nightly build from <http://nightlies.archipelproject.org>, then try again.
+If problem is still present, you can continue to read this FAQ.
 
 ## What navigator can run Archipel GUI ?
 You can use :
