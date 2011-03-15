@@ -43,3 +43,8 @@ You probably have manually created the hypervisor account using ```ejabberdctl``
 * unregister the account using ```ejabberdctl unregister hypervisor FQDN``` and restart Archipel.
 
 **YOU MUST NOT CREATE ANY XMPP ACCOUNT FOR ARCHIPEL ENTITIES**. Manually account can be created for users
+
+## I run easy_install archipel-agent and I have *error: byte-compiling is disabled*
+export PYTHONDONTWRITEBYTECODE as empty value first and rerun easy_install
+    # export PYTHONDONTWRITEBYTECODE=
+    # easy_install archipel-agent
