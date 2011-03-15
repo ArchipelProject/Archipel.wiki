@@ -19,9 +19,6 @@ You can use :
 ## I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
 
-## I have a "No connection has been defined for this thread or process" error when connecting to the GUI displayed on server
-You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution
-
 ## I have a "XMLNotWellFormed" error when connecting to the server on Ubuntu
 Install the xmpppy package with easy_install, at least the package in Ubuntu is too old
 
@@ -32,7 +29,7 @@ This is not a problem. This is the way Cappuccino determines if a folder is a bu
 Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, it needs some more advanced configuration in ArchipelClient's Info.plist, which need to re-build it.
 
 ## I get "No connection has been defined for this thread or process" from the archipel server's log
-you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNArchipelHypervisor instance at 0x14ab5f0>.iq_get_permission: exception raised is : No connection has been defined for this thread or process```. This mean you use a too old version of python SQLObject. remove any installation of this egg, and reinstall it with 
+you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNArchipelHypervisor instance at 0x14ab5f0>.iq_get_permission: exception raised is : No connection has been defined for this thread or process```. This mean you use a too old version of python SQLObject. You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution. Remove any installation of this egg, and reinstall it with 
     # easy_install sqlobject
 
 ## I have sucessfully installed archipel, I'm connected, and I have added the hypervisor in the roster, but it is displayed as "Offline"
