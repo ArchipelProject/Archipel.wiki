@@ -5,14 +5,15 @@ First of all, and before continuing, update your copy or Archipel doing from the
     # git pull
 Then bootstrap and try again. If it still doesn't work, you can continue to read 
 
-## I use Firefox and X doesn't seems to work
-Do not use Firefox right now, there are a lot of issues at this time. FF will be supported, but it is not a priority right now.
+## What navigator can run Archipel GUI ?
 You can use :
 
 * Chromium (All platform) : best choice
 * WebKit (Mac OS) : the other best choice
 * Chrome (All platform)
 * Safari (Mac OS)
+* Firefox (All platform)
+* ReKong
 
 ## I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
