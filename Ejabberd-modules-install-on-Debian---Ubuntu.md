@@ -15,7 +15,10 @@ This library is not packaged by Debian. So do their job:
 Replace to line in the Makefile:
 
 * ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-1.2.5``` (1.2.3 if you use Ubuntu Maverick)
-* ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```. Then
+* ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```.
+
+Then:
+    # make
 
 Then copy the lib in the erlang lib folder
     # cd /usr/local/src
