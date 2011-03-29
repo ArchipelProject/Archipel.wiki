@@ -6,6 +6,8 @@ The only prerequisites for building Archipel Client are:
 
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
  * a real WebBrowser (forget IE it forgets us).
+ * unzip
+ * python
 
 ## Bootstrap
 
