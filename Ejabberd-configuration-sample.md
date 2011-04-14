@@ -251,7 +251,9 @@ Note that on Fedora, you need to install the package ```erlang-xmlrpc``` otherwi
       {mod_caps,     []}, 
       {mod_configure,[]},
       {mod_disco,    []},
-      {mod_http_bind,[]},
+      {mod_http_bind,[
+                   {max_inactivity, 480}   % timeout value for the BOSH, usefull for a large number of VM
+                 ]},
       {mod_irc,      []},
       {mod_last,     []},
       {mod_muc,      [
