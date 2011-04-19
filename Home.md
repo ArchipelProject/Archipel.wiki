@@ -21,6 +21,7 @@ Thanks to Archipel you will be able to :
 # Documentation
 
 ## General
+* [[Supported Linux distributions]]
 * [[General architecture of Archipel]]
 * [[Contributing]]
 * [[Coding Guidelines]]
