@@ -12,6 +12,7 @@ Archipel GUI is known to work on :
 ## Archipel Agent
 
 Archipel Agent is known to run well on :
+
  * Fedora
  * Ubuntu 10.10 
  * Debian Squezze
