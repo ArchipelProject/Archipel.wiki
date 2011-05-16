@@ -1,11 +1,13 @@
 ## install environment
-Install needed packages :
+Install needed packages:
+
     # aptitude install ejabberd subversion erlang-dev erlang-xmerl build-essential erlang-tools
 
 
 ## Build erlang-xmlrpc
 
 This library is not packaged by Debian. So do their job:
+
     # cd /usr/local/src
     # wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
     # tar -xzf xmlrpc-1.13-ipr2.tgz
@@ -18,9 +20,11 @@ Replace to line in the Makefile:
 * ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```.
 
 Then:
+
     # make
 
-Then copy the lib in the erlang lib folder
+Then copy the lib in the erlang lib folder:
+
     # cd /usr/local/src
     # cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
 
@@ -33,6 +37,7 @@ Then checkout the entire ejabberd modules repository
 ### checkout
 
 Get the entire ejabberd-module repo:
+
     # cd /usr/local/src
     # svn checkout http://svn.process-one.net/ejabberd-modules/
 
@@ -40,6 +45,7 @@ Get the entire ejabberd-module repo:
 ### ejabberd_xmlrpc
 
 Compile the ebin for the ejabberd_xmlrpc module:
+
     # cd /usr/local/src/ejabberd-modules/ejabberd_xmlrpc/trunk
     # ./build.sh
     # cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
@@ -48,6 +54,7 @@ Compile the ebin for the ejabberd_xmlrpc module:
 ### mod_admin_extra
 
 Compile the ebin for the mod_admin_extra module:
+
     # cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
     # ./build.sh
     # cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
