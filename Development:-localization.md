@@ -5,9 +5,9 @@ Archipel now fully supports Cocoa-like localization. So if you want to help us t
 
 ## Prerequisites
 
-First of all, all localization work is published in branch ```cocoa-localization```, so you need to checkout this branch. Then  we use Apple's tools ```ibtool``` and ```genstrings``` that are provided with XCode. So you (sadly) need a Mac with Mac OS X and XCode 4 installed.
+First of all, all localization work is published in branch named ```cocoa-localization```, so you need to checkout this branch. Then we use Apple's tools ```ibtool``` and ```genstrings``` that are provided with XCode. So you (sadly) need a Mac with Mac OS X and XCode 4 installed.
 
-Note that you only need Mac OS to extract and inject the localization. We're working hard to externalize as soon as possible all the labels in order to allow you to just edit the strings file.
+Note that you only need Mac OS to extract and inject the localization files. We're working hard to externalize as soon as possible all the labels in order to allow you to just edit the strings files.
 
 
 ## A little documentation
@@ -16,7 +16,7 @@ To understand how the localization work with Cocoa apps, you can read [[this doc
 
 ## Prepare an Archipel bundle to be localizable
 
-If the bundle has not be modified to be internalizable, you must do the following to initialize the translation support:
+If the bundle has not be modified to be localizable, you must do the following to initialize the translation support:
 
  * Go to /ArchipelClient/ModulesSources/MyModule/Resources
  * Create a new folder named ```en.lproj```
@@ -24,7 +24,7 @@ If the bundle has not be modified to be internalizable, you must do the followin
  * Create as much as locale folder you need (at the moment, we suggest to work only with French and English)
  * Copy the ```/ArchipelClient/ModulesSources/MyModule/Resources/MyModule.cib``` into each ```xx.lproj```
 
-Then, you need to declare a new function in each module files that will need localization. For example, let's say that our module has two classes in two separate files (if you have more than one class in one file, you are doing bad).
+Then, you need to declare a new function in each module's files that will use localization. For example, let's say that our module has two classes in two separate files (if you have more than one class in one file, you are doing bad).
 
 Then add at the bottom of the file :
 
