@@ -23,6 +23,7 @@ If the bundle has not be modified to be localizable, you must do the following t
  * Create a new folder named ```fr.lproj```
  * Create as much as locale folder you need (at the moment, we suggest to work only with French and English)
  * Copy the ```/ArchipelClient/ModulesSources/MyModule/Resources/MyModule.cib``` into each ```xx.lproj```
+ * Remove the Resources/*.[xib|cib]
 
 Then, you need to declare a new function in each module's files that will use localization. For example, let's say that our module has two classes in two separate files (if you have more than one class in one file, you are doing bad).
 
@@ -100,5 +101,5 @@ cd /ArchipelClient/ModulesSources/MyModule/
 
 ## Tips
 
-* Never ever edit xibs in xx.lproj, edit the one in Resources folder
+* ALWAYS use en.lproj/MyModule.xib as base. It is considered as the main XIB by ```localize```
 * You can use [[xcodecapp-cocoa|https://github.com/primalmotion/xcodecapp-cocoa]] to update in live your change (i.e. translate xibs to cib)
