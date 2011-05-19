@@ -1,22 +1,14 @@
 # What is Archipel ?
 
-Archipel is an Open Source project that aims to bring push notifications to virtualization orchestration using XMPP. 
-
-Archipel relies on open source technologies like python, ejabberd, cappuccino, strophe, nginx, libvirt, KVM and even more. All of these  technologies are mixed together to create a real time orchestration solution for virtualization.
-
-Thanks to Archipel you will be able to :
-
-* Visualize in real time the states of virtual machines and hypervisors ;
-* Send real time commands to them ;
-* Communicate inside the orchestrator with other human users ;
-* Organize virtual machines and hypervisors into groups and send commands to them ;
-* Connect distant datacenters in a secure way using XMPP S2S communication ;
-* Even use Archipel with XMPP client like GMail in order to receive your VMs notifications ;
-* Avoid the presence of SPOF. If a something fails, everything else still works ;
-* Use it with KVM, Xen, OpenVZ, VirtualBox, and mix them all if you want to ;
-* Have a great real time interface.
+## In a nutshell
 
 [[http://archipelproject.org/wp-content/uploads/manual/archipel_pres.png|gui]]
+
+Archipel is a solution to manage and supervise virtual machines. No matter if you have a few locally on your computer or thousands through data centers, Archipel is a central solution to manage them all. You can use all libvirt-supported virtualization engines like KVM, Xen, OpenVZ or VMWare. You can perform all basic virtualization commands and many other things like live migration, VMCasts, packages, etc.
+
+## Real time
+
+Archipel uses XMPP for all communication. There is no webservice or custom protocol. You just need at least one XMPP server — like eJabberd — to start playing with it. This allows Archipel to work completely real time. You never have to refresh the user interface. You'll be notified as soon as something happens. You can even use your favorite chat clients to command your infrastructure. Isn't it great to be able to open a chat conversation with your virtual machine and say things like "How are you today?" or "Hey, please reboot"?
 
 # Documentation
 
