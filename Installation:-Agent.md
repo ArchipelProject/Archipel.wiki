@@ -89,4 +89,6 @@ Just go to your repository clone and perform:
 > You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again
 
 
+***
+> [[Back to Installation Manual|Installation manual]]
  
