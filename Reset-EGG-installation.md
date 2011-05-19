@@ -7,15 +7,18 @@ Sometimes, you may want to clean up your Archipel agent installation. Easy Insta
 
 ## Cleanup eggs
 Launch the command 
-
-    # rm -rf /var/lib/python2.X/site-packages/archipel*
+```bash
+    rm -rf /var/lib/python2.X/site-packages/archipel*
+```
 
 ## Reinstall the agent
-
-    # easy_install archipel-agent
+```bash
+    easy_install archipel-agent
+```
 
 ## Restart Archipel
-
-    # /etc/init.d/archipel restart
+```bash
+    /etc/init.d/archipel restart
+```
 
 All your configuration and virtual machine will be kept, no worries.
