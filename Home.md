@@ -1,4 +1,4 @@
-# What is Archipel ?
+# Archipel, future ready orchestrator
 
 [[http://archipelproject.org/wp-content/uploads/manual/archipel_pres.png|gui]]
 
