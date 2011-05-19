@@ -30,9 +30,13 @@ Thanks to Archipel you will be able to :
 
 ## Manual
 * [[Installation Manual]]
+* [[Exploitation Manual]]
+* [[User Manual]]
 * [[Reset EGG installation]]
+
+## Developer corner
 * [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
-* [[Temporary installation of Sun's Java|Installation: Sun's JDK]]
+* [[Toolchain of Archipel Client]]
 * [[Develop modules|Development: Modules]]
 * [[Localization|Development: Localization]]
 
