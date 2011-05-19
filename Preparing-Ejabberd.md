@@ -1,10 +1,4 @@
- This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to rapidly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your platform
-
-    X.X.X.X    your.fqdn.com
-
-WARNING: some file paths need to be tweaked to match your ejabberd install
-
-## ejabberd modules
+## Ejabberd modules
 
 If you want to use Archipel's XMPP server module to be able to manage XMPP accounts and shared roster groups using Archipel Client, you'll need the following ejabberd modules:
 
@@ -26,6 +20,12 @@ And should be placed in the ejabberd's ```ebin``` directory. If you have install
 Note that on Fedora, you need to install the package ```erlang-xmlrpc``` otherwise ejabberd won't start with error saying that ejabberd_xmlrpc is not found (pretty unprecise message)
 
 ## ejabberd.cfg
+
+This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your platform
+
+    X.X.X.X    your.fqdn.com
+
+WARNING: some file paths need to be tweaked to match your ejabberd install
 
     %%%
     %%%               ejabberd configuration file
