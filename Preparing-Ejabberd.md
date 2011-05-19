@@ -1,25 +1,82 @@
 ## Ejabberd modules
 
-If you want to use Archipel's XMPP server module to be able to manage XMPP accounts and shared roster groups using Archipel Client, you'll need the following ejabberd modules:
+You need to install the two following Ejabberd modules to get Archipel working:
 
 * mod_admin_extra
 * ejabberd_xmlrpc
 
-Note you can find these modules at https://svn.process-one.net/ejabberd-modules/.
+### Fetch the soucres
+Get the **entire** ejabberd-module repo:
+```bash
+    cd /usr/local/src
+    svn checkout http://svn.process-one.net/ejabberd-modules/
+```
 
-### Debian
-If you are using Debian Squeeze or Unbuntu Maverick, [[follow this link | Ejabberd modules install on Debian   Ubuntu]].
+#### Debian-like distribution environment preparation 
+If you are using Debian Squeeze or Unbuntu Maverick follow these steps:
 
-### Fedora
-Precompiled version (for x86_64) can be downloaded here :
+##### Getting dependencies
+Install needed packages:
+```bash
+    aptitude install ejabberd subversion erlang-dev erlang-xmerl build-essential erlang-tools
+```
 
-* mod_admin_extra : [[http://dl.dropbox.com/u/7451919/mod_admin_extra.beam]]
-* ejabberd_xmlrpc : [[http://dl.dropbox.com/u/7451919/ejabberd_xmlrpc.beam]]
+##### Build erlang-xmlrpc
+This library is not packaged by Debian. So do their job:
+```bash
+    cd /usr/local/src
+    wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
+    tar -xzf xmlrpc-1.13-ipr2.tgz
+    cd xmlrpc-1.13/src
+    vi Makefile
+```
+Replace to line in the Makefile:
 
-And should be placed in the ejabberd's ```ebin``` directory. If you have installed ejabberd using the ProcessOne binary installer, you can place them into ```/opt/ejabberd-X.X.X/lib/ejabberd-X.X.X/ebin/```. Otherwise, you have to find where your distribution of ejabberd places the beam files (maybe ```/lib/ejabberd/ebin``` or something like this).
-Note that on Fedora, you need to install the package ```erlang-xmlrpc``` otherwise ejabberd won't start with error saying that ejabberd_xmlrpc is not found (pretty unprecise message)
+* ```XMERL_PATH=../../xmerl``` by ```XMERL_PATH=/usr/lib/erlang/lib/xmerl-1.2.5``` (1.2.3 if you use Ubuntu Maverick)
+* ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```.
 
-## ejabberd.cfg
+Then:
+```bash
+    make
+```
+
+Finally copy the lib in the erlang lib folder:
+```bash
+    cd /usr/local/src
+    cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
+```
+
+
+#### Fedora-like distribution environment preparation
+
+##### Getting dependencies
+You must get the erlang development environment
+```bash
+    aptitude install erlang-dev erlang-xmerl erlang-xmlrpc
+```
+
+### Building and install ejabberd_xmlrpc
+
+Compile the ebin for the ejabberd_xmlrpc module:
+```bash
+    cd /usr/local/src/ejabberd-modules/ejabberd_xmlrpc/trunk
+    ./build.sh
+    cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
+```
+
+### Building and install mod_admin_extra
+
+Compile the ebin for the mod_admin_extra module:
+```bash
+    cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
+    ./build.sh
+    cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
+```
+
+
+## Ejabberd configuration
+
+**Important note**: If you can't start ejabberd with this config file, this mainly because something is wrong with your module installation, and Archipel will certainly not work.
 
 This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your platform
 
