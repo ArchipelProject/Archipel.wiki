@@ -137,3 +137,6 @@ The builded version of Archipel Client is available to your export path. Just pu
 HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready
 to go.
 
+***
+> [[Back to Installation Manual|Installation manual]]
+
