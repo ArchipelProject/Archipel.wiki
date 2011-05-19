@@ -6,7 +6,7 @@ Archipel GUI is known to work on :
  * Google Chrome / Chromium
  * Rekong
  * Firefox 3.6 (very slow)
- * Firefox 2 (less slow, but slow)
+ * Firefox 4 (less slow, but slow)
 
 
 ## Archipel Agent
