@@ -34,6 +34,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Reset EGG installation]]
 * [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
 * [[Develop modules|Development: Modules]]
+* [[APIs]]
 
 ## Usage
 * [[Tools]]
