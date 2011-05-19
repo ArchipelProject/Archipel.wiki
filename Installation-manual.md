@@ -32,7 +32,9 @@ Archipel's master is automatically bundled at new commits. If you just want to u
  * Download this [[Archive|http://nightlies.archipelproject.org/latest-archipel-client.tar.gz]] for the Client
  * Download this [[Archive|http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz]] for the Agent
 
-You can be notified when a new Nightly is published by using this [[RSS feed|build.archipelproject.org/projects/Archipel?format=rss]]
+You can be notified when a new Nightly is published by using this RSS Feed:
+
+ * <http://build.archipelproject.org/projects/Archipel?format=rss>
 
 #### Source code
 
