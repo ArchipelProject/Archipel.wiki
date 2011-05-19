@@ -242,3 +242,7 @@ Wait 10sec and check if it is started:
 > The node ejabberd@FQDN is started with status: started
 > ejabberd 2.1.6 is running in that node
 ```
+
+
+***
+> [[Continue Archipel installation|Installation manual]]
