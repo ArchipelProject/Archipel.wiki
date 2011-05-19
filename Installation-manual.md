@@ -1,3 +1,4 @@
+Thanks for choosing Archipel and welcome to the installation manual!
 This page will explain how to install Archipel, from the nightly build or from the sources.
 
 ## General tasks
