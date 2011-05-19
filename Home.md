@@ -27,7 +27,6 @@ Thanks to Archipel you will be able to :
 * [[Coding Guidelines]]
 * [[Roadmap]]
 * [[FAQ]]
-* [[EJabberd configuration sample]]
 
 ## Manual
 * [[Installation Manual]]
