@@ -2,7 +2,7 @@ This page will explain how to install Archipel, from the nightly build or from t
 
 ## General tasks
 
-This part describe how to install needed stuff for Archipel.
+This part describes how to install needed stuff for Archipel.
 
 #### Get ejabberd
 You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through you system's package manager. It must be at leat 2.1.6.
