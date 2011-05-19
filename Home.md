@@ -23,8 +23,6 @@ Thanks to Archipel you will be able to :
 ## General
 * [[Supported Linux distributions]]
 * [[General architecture of Archipel]]
-* [[Contributing]]
-* [[Coding Guidelines]]
 * [[Roadmap]]
 * [[FAQ]]
 
@@ -32,13 +30,15 @@ Thanks to Archipel you will be able to :
 * [[Installation Manual]]
 * [[Exploitation Manual]]
 * [[User Manual]]
-* [[Reset EGG installation]]
 
 ## Developer corner
-* [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
-* [[Toolchain of Archipel Client]]
-* [[Develop modules|Development: Modules]]
+* [[Contributing]]
+* [[Coding Guidelines]]
 * [[Localization|Development: Localization]]
+* [[Toolchain of Archipel Client]]
+* [[Reset EGG installation]]
+* [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
+* [[Develop modules|Development: Modules]]
 
 ## Usage
 * [[Tools]]
