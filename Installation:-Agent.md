@@ -14,30 +14,45 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * subversion (in order to get some archipel dependencies like SQLAlchemy using easy_install)
  
 
-## Installation from published package on Pypi
+## Installation 
 
+You can choose between these two installation procedure
+
+### From published package on Pypi
 As root, run from your hypervisor:
 
     # easy_install archipel-agent
 
-Wait a second easy_install compute dependencies. When it is done just run post install script
+### From the sources or nightlies
+
+Assuming you have a clone of the repo:
+
+    # easy_install apscheduler xmpppy sqlalchemy
+    # cd /path/to/clone/ArchipelAgent/
+    # ./buildArchipel -d
+
+## Post install things
+
+Whatever the installation procedure you choose, you must follow these steps.
+
+### Finalize installation
+To finish the Archipel installation:
 
     # archipel-initinstall
 
+### Start the agent
 Finally go to ```/etc/archipel/archipel.conf``` and replace the first token with your Ejabberd FQDN. Then run
 
     # /etc/init.d/archipel start
 
+> If it doesn't start, try to manually run this command:
 
-## Installation from the sources or nightlies
+>     # runarchipel
 
-This is quite the same process, as you give ```/path/to/ArchipelAgent/``` to ```easy_install```:
+> In case of basic initialization errors, they will be printed in the terminal. **Do not forget to kill the runarchipel process you have manually launch before restarting it from the init script**
 
-    # easy_install /path/to/ArchipelAgent/
 
-And continue like described in first section
-
-## Post install things
+### Create the pubsub nodes
 
 If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. Just run
 
@@ -46,15 +61,32 @@ If you just installed your Ejabberd server, you need to create two pubsub nodes 
 
 More information about these tools can be found in the [[Tools]] page.
 
+### Logs and checks
+The logs will be printed into ```/var/log/archipel/archipel.log```. To be completely sure Archipel is up and your hypervisor is connected you can run:
+
+    # ejabberdctl connected_users
+
+You should see at least an entry like ```hypervisor@your.fqdn.com```
+
 
 ## Update Archipel Agent
 
+### Update PyPi installation
 To update archipel-agent when a new egg is pushed, you just have to run
 
     # easy_install -U archipel-agent
     # /etc/init.d/archipel restart
 
-(You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again)
+> You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again
+
+### Update Source installation
+
+Just go to your repository clone and perform:
+
+    # git pull
+    # /etc/init.d/archipel restart
+
+> You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again
 
 
  
