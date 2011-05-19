@@ -283,5 +283,3 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
       {mod_admin_extra, []}
      ]}.
 
-## ejabberctl.cfg
-You may also need to add your FQDN to the ejabberdctl.cfg file.
