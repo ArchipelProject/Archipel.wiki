@@ -23,20 +23,23 @@ You need to register a XMPP admin account (if you want archipel to work out of t
 
 ## Archipel installation
 
-### The nightlies
-Archipel's master is automatically bundled about once a day. If you just want to use Archipel, you should use the latest nightly build. The nightlies are located at <http://nightlies.archipelproject.org>. It is very easy to install as you don't need to have the Cappuccino development environment installed.
+### Fetching application
 
- * For the client, just download the [[Archive|http://nightlies.archipelproject.org/latest-archipel-client.tar.gz]] and uncompress it in an HTTP served directory. That's all.
- * For the agent, download the [[Archive|http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz]] in some folder, and run ```# ./buildAgent -d```. It will force the installation of the development version. 
+#### The nightlies
+Archipel's master is automatically bundled at new commits. If you just want to use Archipel, you should use the latest nightly build. The nightlies are located at <http://nightlies.archipelproject.org>. It is very easy to install as you don't need to have the Cappuccino development environment installed.
 
-### Source code
+ * Download this [[Archive|http://nightlies.archipelproject.org/latest-archipel-client.tar.gz]] for the Client
+ * Download this [[Archive|http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz]] for the Agent
+
+#### Source code
 
 Then you can clone the repo. You'll need a recent version of Git (at least 1.6.5) to download all submodules properly (in Debian, the right version is in the **backports** repository).
 
     git clone git://github.com/primalmotion/Archipel.git
-    cd Archipel
 
-Then, according to your choices, go to chapter 
+### Installing the application
+
+Follow these link to continue the installation
 
 * [[Installation: Client]]
 * [[Installation: Agent]]
