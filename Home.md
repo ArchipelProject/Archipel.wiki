@@ -34,8 +34,8 @@ Thanks to Archipel you will be able to :
 ## Developer corner
 * [[Contributing]]
 * [[Coding Guidelines]]
-* [[Localization|Development: Localization]]
 * [[Toolchain of Archipel Client]]
+* [[Localization|Development: Localization]]
 * [[Reset EGG installation]]
 * [[How-To Compile Libvirt|Installation: Libvirt Compilation]]
 * [[Develop modules|Development: Modules]]
