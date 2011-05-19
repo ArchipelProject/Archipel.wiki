@@ -1,4 +1,4 @@
-## Connection to Archipel GUI.
+## Connection to Archipel GUI
 
 ### First login
 
