@@ -17,7 +17,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 
 ## General
 * [[Supported Linux distributions]]
-* [[General architecture of Archipel]]
+* [[General architecture of Archipel]] _(will be moved into Exploitation manual soon)_
 * [[Roadmap]]
 * [[FAQ]]
 
@@ -35,8 +35,8 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Develop modules|Development: Modules]]
 * [[APIs]]
 
-## Usage
-* [[Tools]]
+## Miscellaneous
+* [[Tools]] _(will be moved into Exploitation manual soon)_
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VM
 
 
