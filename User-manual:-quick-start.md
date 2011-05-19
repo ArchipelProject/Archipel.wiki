@@ -16,3 +16,5 @@ And enter the following informations (all the fields must be filled):
 > Basically your BOSH hostname is the same that the domain of your JID.
 
 Then click on the connection button.
+
+> Much more to come...
