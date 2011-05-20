@@ -1,3 +1,5 @@
+This page assumes you have a working installation of the EJabberd and Archipel Agent, as described in the [[Installation Manual]]
+
 ## Connection to Archipel GUI
 
 Enter the URL of the HTTP served directory where Archipel GUI is installed in your browser, After a small pre-loading phase, the connection prompt will open.
