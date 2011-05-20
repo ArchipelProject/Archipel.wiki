@@ -1,7 +1,5 @@
 ## Connection to Archipel GUI
 
-### First login
-
 Enter the URL of the HTTP served directory where Archipel GUI is installed in your browser, After a small pre-loading phase, the connection prompt will open.
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2014.22.02.PNG]]
@@ -18,7 +16,7 @@ And enter the following informations (all the fields must be filled):
 Then click on the connection button.
 
 
-### Adding your first hypervisor
+## Adding your hypervisor
 
 To communicate with Archipel agents, you need to add them in your roster (list of contacts). This is the exact same system you would use with your GMail account when you want to communicate with someone.
 You must ask for the hypervisor a _subscription request_. Then hypervisor is you are granted to talk with it and if yes, it will ask you as friend too.
@@ -36,7 +34,7 @@ Enter the JID of your hypervisor. It should be hypervisor@_myfqdn_. You also can
 Then your hypervisor will be added to your roster.
 
 
-### Creating a virtual machine
+## Creating a virtual machine
 
 In Archipel, virtual machines are XMPP entities, just like the hypervisors. They have their own JID and own roster. In order to create a virtual machine, you have to ask one hypervisor to do it for you. Then the virtual machine will be created, and it will ask you a _subscription request_.
 
