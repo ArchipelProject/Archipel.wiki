@@ -50,5 +50,5 @@ Once the virtual machine has been initialized, you must answer to its _subscript
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.47.52.PNG]]
 
-Then the virtual machine will appears in your roster in a _Not defined_ status. The virtual machine is now ready to be configured.
+Then the virtual machine will appear in your roster in a _Not defined_ status. The virtual machine is now ready to be configured.
 
