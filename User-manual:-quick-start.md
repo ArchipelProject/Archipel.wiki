@@ -1,4 +1,5 @@
-This page assumes you have a working installation of the EJabberd and Archipel Agent, as described in the [[Installation Manual]]
+This page assumes you have a working installation of the EJabberd and Archipel Agent, as described in the [[Installation Manual]]. It will guide your first steps in Archipel GUI and will explains its basic operations.
+
 
 ## Connection to Archipel GUI
 
