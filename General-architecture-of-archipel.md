@@ -1,14 +1,21 @@
 # Architecture
 
-## Logical Architecture
+## Archipel XMPP concept
 
-Here is a schema represening how Archipel works :
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/xmpp-architecture.png]]
 
-[[http://img268.imageshack.us/img268/1416/trinityarchitecturelogi.png|archi_logique]]
+## Multi data architecture
 
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/multidatacenterarch.png]]
 
-## Physical Architecture
+## Logical infrastructure
 
-Here is a schema representing how Archipel is physically implemented :
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/physicalarch.png]]
 
-[[http://img193.imageshack.us/img193/5391/trinityarchitecture.png|archi_physique]]
+## Software architecture of an Agent
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/softwareenv.png]]
+
+## Archipel Agent internal processes
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/internals.png]]
