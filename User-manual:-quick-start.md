@@ -15,6 +15,38 @@ And enter the following informations (all the fields must be filled):
 
 Then click on the connection button.
 
+## General preferences
+
+The user's preferences of Archipel are linked with a JID. This means that all information in the Preferences window will be stored into the XMPP account of the user and will be persistent over reload, browser or computer.
+
+The Preferences window contains several tabs. One named "General" and several others. The other ones are dynamic modules preferences. To get more information about a module's user preferences, see its documentation.
+
+To access preferences, Select the "Archipel" menu and "Preferences".
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2014.48.55.PNG]]
+
+> You may also type ```CMD + ,``` on a Mac, or ```CTRL + ,``` to open this panel
+
+
+It will open the Preferences window:
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2014.49.08.PNG]]
+
+
+### Description of the General options
+
+ * **Welcome page URL**: The URL of the page that will be displayed when no entity is selected
+ * **Module loading delay time**: The time to wait before actually loading a module when an entity is selected.
+ * **BOSH Resource**: The XMPP ressource to use. It can be whatever you want. Juts keep in mind that a JID cannot be connect several time with the same resource.
+ * **Language**: The language to use for the interface (need a reboot)
+ * **Use animation**: Use eye candy animations
+ * **XMPP Monitoring**: Enable the traffic LED activity
+ * **Updates**: If checked, Archipel will search for new versions at connexion
+ * **Display welcome message**: Open the first connexion window
+ * **Debug level**: Set the level of the log. All logs are printed in Javascript console of your browser.
+
+The _Reset button_ resets all the custom preferences and reuse factory ones.
+
 
 ## Adding your hypervisor
 
@@ -52,3 +84,28 @@ Once the virtual machine has been initialized, you must answer to its _subscript
 
 Then the virtual machine will appear in your roster in a _Not defined_ status. The virtual machine is now ready to be configured.
 
+## Creating a group
+
+In Archipel, you can sort entities in groups. Groups can also be placed into others groups. One advantage of groups is that you will be able to send commands to the whole group.
+
+Click on the bottom left "+" button and choose "Add a group":
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.48.56.PNG]]
+
+Then enter the name of your group:
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.49.15.PNG]]
+
+
+Finally you can put entities and other groups in it by drag and drop:
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.50.08.PNG]]
+
+
+## Renaming entities
+
+You can't change the real name of an entity when it has been created. But you can set a nickname for each entities. This nickname will be visible only by you.
+
+Select the entity you want to change the nickname. It will display the properties view at the bottom of the roster (if not, click on the bottom left arrow button in the roster's button bar). Then select the name, and change it. Type enter to validate your change:
+
+[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.48.31.PNG]]
