@@ -63,6 +63,7 @@ Compile the ebin for the ejabberd_xmlrpc module:
     ./build.sh
     cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
 ```
+> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
 ### Building and install mod_admin_extra
 
@@ -72,6 +73,7 @@ Compile the ebin for the mod_admin_extra module:
     ./build.sh
     cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
 ```
+> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
 
 ## Ejabberd configuration
