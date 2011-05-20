@@ -37,10 +37,10 @@ It will open the Preferences window:
 
  * **Welcome page URL**: The URL of the page that will be displayed when no entity is selected
  * **Module loading delay time**: The time to wait before actually loading a module when an entity is selected.
- * **BOSH Resource**: The XMPP ressource to use. It can be whatever you want. Juts keep in mind that a JID cannot be connect several time with the same resource.
- * **Language**: The language to use for the interface (need a reboot)
+ * **BOSH Resource**: The XMPP ressource to use. It can be whatever you want. Just keep in mind that a JID cannot be connect several times with the same resource.
+ * **Language**: The language of the user interface (need to reload of the application)
  * **Use animation**: Use eye candy animations
- * **XMPP Monitoring**: Enable the traffic LED activity
+ * **XMPP Monitoring**: Enable the traffic LED activity (it decreases performances)
  * **Updates**: If checked, Archipel will search for new versions at connexion
  * **Display welcome message**: Open the first connexion window
  * **Debug level**: Set the level of the log. All logs are printed in Javascript console of your browser.
@@ -51,7 +51,7 @@ The _Reset button_ resets all the custom preferences and reuse factory ones.
 ## Adding your hypervisor
 
 To communicate with Archipel agents, you need to add them in your roster (list of contacts). This is the exact same system you would use with your GMail account when you want to communicate with someone.
-You must ask for the hypervisor a _subscription request_. Then hypervisor is you are granted to talk with it and if yes, it will ask you as friend too.
+You must ask the hypervisor for a _subscription request_. Then hypervisor is you are granted to talk with it and if yes, it will ask you as friend too.
 
 To add your hypervisor, click on the bottom left "+" button and select "Add a contact".
 
@@ -62,13 +62,12 @@ Enter the JID of your hypervisor. It should be hypervisor@_myfqdn_. You also can
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.45.49.PNG]]
 
-
 Then your hypervisor will be added to your roster.
 
 
 ## Creating a virtual machine
 
-In Archipel, virtual machines are XMPP entities, just like the hypervisors. They have their own JID and own roster. In order to create a virtual machine, you have to ask one hypervisor to do it for you. Then the virtual machine will be created, and it will ask you a _subscription request_.
+In Archipel, virtual machines are XMPP entities, just like the hypervisors. They have their own JID and own roster. In order to create a virtual machine, you have to ask one hypervisor to do it for you. Then the virtual machine will be created, and it will ask you a _subscription request_ when it will be ready.
 
 Select your hypervisor from your roster then select the tab named "Virtual Machines":
 
@@ -86,7 +85,7 @@ Then the virtual machine will appear in your roster in a _Not defined_ status. T
 
 ## Creating a group
 
-In Archipel, you can sort entities in groups. Groups can also be placed into others groups. One advantage of groups is that you will be able to send commands to the whole group.
+You can sort entities in groups. Groups can also be placed into others groups. One advantage of groups is that you will be able to send commands to the whole group.
 
 Click on the bottom left "+" button and choose "Add a group":
 
@@ -104,7 +103,7 @@ Finally you can put entities and other groups in it by drag and drop:
 
 ## Renaming entities
 
-You can't change the real name of an entity when it has been created. But you can set a nickname for each entities. This nickname will be visible only by you.
+You can't change the real name of an entity once it has been created. But you can set a nickname for each entities. It will only be visible by you.
 
 Select the entity you want to change the nickname. It will display the properties view at the bottom of the roster (if not, click on the bottom left arrow button in the roster's button bar). Then select the name, and change it. Type enter to validate your change:
 
