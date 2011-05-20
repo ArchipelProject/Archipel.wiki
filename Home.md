@@ -36,7 +36,6 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[APIs]]
 
 ## Miscellaneous
-* [[Tools]] _(will be moved into Exploitation manual soon)_
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VM
 
 
