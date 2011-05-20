@@ -109,3 +109,5 @@ You can't change the real name of an entity when it has been created. But you ca
 Select the entity you want to change the nickname. It will display the properties view at the bottom of the roster (if not, click on the bottom left arrow button in the roster's button bar). Then select the name, and change it. Type enter to validate your change:
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.48.31.PNG]]
+
+> More to come...
