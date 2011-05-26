@@ -19,6 +19,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Supported Linux distributions]]
 * [[Roadmap & Change Logs]]
 * [[FAQ]]
+* [[Dealing with versions]]
 
 ## Manual
 * [[Architecture & Concepts]]
