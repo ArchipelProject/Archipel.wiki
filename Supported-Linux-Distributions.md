@@ -15,7 +15,7 @@ Archipel Agent is known to run well on :
 
  * Fedora
  * Ubuntu 10.10 / 11.04
- * Debian Squezze
+ * Debian Squeeze
  * Gentoo
  * ArchLinux
  * Mandriva
