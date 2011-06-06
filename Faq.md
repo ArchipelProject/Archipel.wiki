@@ -44,3 +44,9 @@ You probably have manually created the hypervisor account using ```ejabberdctl``
 export PYTHONDONTWRITEBYTECODE as empty value first and rerun easy_install
     # export PYTHONDONTWRITEBYTECODE=
     # easy_install archipel-agent
+
+##The ''New VM'' button is not working: "Nobody has answered your request"
+
+Workaround: Go to the hypervisor server, virtual machine tab and clic the +.
+
+Solution: You need to patch ejabberd, see https://github.com/primalmotion/Archipel/issues/75.
