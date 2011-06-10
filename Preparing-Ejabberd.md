@@ -52,7 +52,7 @@ Finally copy the lib in the erlang lib folder:
 ##### Getting dependencies
 You must get the erlang development environment
 ```bash
-    yum install erlang-dev erlang-xmerl erlang-xmlrpc
+    yum install erlang-dev erlang-xmerl erlang-xmlrpc erlang-tools
 ```
 
 ### Building and install ejabberd_xmlrpc
