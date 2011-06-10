@@ -29,7 +29,7 @@ Assuming you have a clone of the repo:
 
     # easy_install apscheduler xmpppy sqlalchemy
     # cd /path/to/clone/ArchipelAgent/
-    # ./buildArchipel -d
+    # ./buildAgent -d
 
 ## Post install things
 
