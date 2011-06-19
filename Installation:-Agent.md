@@ -12,6 +12,7 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * qemu-img
  * python setuptools, in order to be able to run easy_install
  * subversion (in order to get some archipel dependencies like SQLAlchemy using easy_install)
+ * python-imaging
  
 
 ## Installation 
