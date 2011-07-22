@@ -13,7 +13,6 @@ When installing ArchipelAgent and running archipel-initinstall, the default conf
 * ```qemu_img_bin_path```: The path of ```qemu-img``` binary. Check this is correct
 * ```own_vmcast_url```: [OPTIONAL] Set the a correct URL. It's up to you to serve VMCast's rss.xml file
 * ```use_xmlrpc_api```: Set it to True to use the ejabberd XMLRPC API (**only if you have built ```ejabberd-xmlrpc``` module)
-* ```ejabberdctl_path```: If ```use_xmlrpc_api``` if ```False```, you **MUST** set the path to your ```ejabberdctl``` command
 * ```xmlrpc_host```, ```xmlrpc_password``` and ```xmlrpc_user```: If ```use_xmlrpc_api``` if ```True```, you **MUST** fill these values
 
 
@@ -424,9 +423,6 @@ database                    = %(archipel_folder_lib)s/scheduler.sqlite3
 # API need to compile and install ejabberd_xmlrpc modole
 # If it is set to False, we will use the XMPP API
 use_xmlrpc_api      = False
-
-# XMPP API ONLY: The path to ejabberdctl
-ejabberdctl_path    = /usr/sbin/ejabberdctl
 
 # XMLRPC API ONLY: The ejabberd XMLRPC server host
 xmlrpc_host         = %(xmpp_server)s
