@@ -3,7 +3,7 @@
 You need to install the two following Ejabberd modules to get Archipel working:
 
 * mod_admin_extra
-* ejabberd_xmlrpc
+* ejabberd_xmlrpc **(this one is now optional)**
 
 ### Fetch the soucres
 Get the **entire** ejabberd-module repo:
@@ -22,6 +22,8 @@ Install needed packages:
 ```
 
 ##### Build erlang-xmlrpc
+> **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
+
 This library is not packaged by Debian. So do their job:
 ```bash
     cd /usr/local/src
@@ -56,6 +58,7 @@ You must get the erlang development environment
 ```
 
 ### Building and install ejabberd_xmlrpc
+> **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
 
 Compile the ebin for the ejabberd_xmlrpc module:
 ```bash
@@ -113,7 +116,8 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
     
     {listen,
      [
-      {4560, ejabberd_xmlrpc, []},
+      %% If you have compiled the ejabberd-xmlrpc, uncomment the following line
+      %% {4560, ejabberd_xmlrpc, []},
 
       {5222, ejabberd_c2s, [
     			{certfile, "/opt/ejabberd-2.1.6/conf/server.pem"},
@@ -159,6 +163,16 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
     %% CHANGE THIS
     {acl, admin, {user, "admin", "FQDN"}}.
     {acl, local, {user_regexp, ""}}.
+
+
+    %% if you HAVE NOT compiled ejabberd-xmlrpc module, you
+    %% Need to declare all your hypervisors as ejabberd admin
+    %% The hypervisor JID is defined in archipel.conf. By default it
+    %% it is hypervisor@FQDN 
+    
+    {acl, admin, {user, "hypervisor", "FQDN"}}.
+    %% {acl, admin, {user, "hypervisor-x", "FQDN"}}.
+    %% {acl, admin, {user, "hypervisor-n", "FQDN"}}.
     
 
     %%%   ============
@@ -240,7 +254,7 @@ You then can start Ejabberd with the following command:
     ejabberdctl start
 ```
 
-Wait 10sec and check if it is started:
+Wait 10 seconds and check if it is started:
 ```bash
 /opt/sbin/ejabberdctl status
 > The node ejabberd@FQDN is started with status: started
