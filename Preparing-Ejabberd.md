@@ -13,7 +13,7 @@ Get the **entire** ejabberd-module repo:
 ```
 
 #### Debian-like distribution environment preparation 
-If you are using Debian Squeeze or Unbuntu Maverick follow these steps:
+If you are using Debian Squeeze or Ubuntu Maverick, Natty follow these steps:
 
 ##### Getting dependencies
 Install needed packages:
