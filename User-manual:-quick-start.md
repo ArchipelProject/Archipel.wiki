@@ -3,7 +3,7 @@ This page assumes you have a working installation of the EJabberd and Archipel A
 
 ## Connection to Archipel GUI
 
-Enter the URL of the HTTP served directory where Archipel GUI is installed in your browser, After a small pre-loading phase, the connection prompt will open.
+Enter the URL of the HTTP served directory where Archipel GUI is installed in your browser. After a small pre-loading phase, the connection prompt will open.
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2014.22.02.PNG]]
 
