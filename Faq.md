@@ -53,6 +53,6 @@ export PYTHONDONTWRITEBYTECODE as empty value first and rerun easy_install
 
 ##The ''New VM'' button is not working: "Nobody has answered your request"
 
-Workaround: Go to the hypervisor server, virtual machine tab and clic the +.
+New VM button is a future feature stuff. Do not use it at the moment. To create a VM, go to an hypervisor, "Virtual Machine" tab and click on the "+" button.
 
-Solution: You need to patch ejabberd, see https://github.com/primalmotion/Archipel/issues/75.
+For hackerz: You need to patch ejabberd, see https://github.com/primalmotion/Archipel/issues/75.
