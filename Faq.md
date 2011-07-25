@@ -20,7 +20,7 @@ You can use :
 Are you kidding ?
 
 ## I have a 501 error when try to do X
-501 error means "Not Implemented" this because your agent is not sufficiently up to date regarding the client, and can't process the request (i.e. your request has not been catches by any XMPP handlers). There are several reasons:
+501 error means "Not Implemented". This is because your agent can't process the request (i.e. your request has not been catches by any XMPP handlers). There are several reasons:
 
 * One of the agent's module has not been loaded for some reason. Read carefully the beginning of archipel.log to track down for ```ERROR``` at early initialization process. Most of these errors are due to missing configuration tokens.
 * Or, you are not up to date. Even if you think so, that's wrong. You are not. Try to [[Reset EGG installation]].
