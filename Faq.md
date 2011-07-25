@@ -19,6 +19,12 @@ You can use :
 ## I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
 
+## I have a 501 error when try to do X
+501 error means "Not Implemented" this because your agent is not sufficiently up to date regarding the client, and can't process the request (i.e. your request has not been catches by any XMPP handlers). There are several reasons:
+
+* One of the agent's module has not been loaded for some reason. Read carefully the beginning of archipel.log to track down for ```ERROR``` at early initialization process. Most of these errors are due to missing configuration tokens.
+* Or, you are not up to date. Even if you think so, that's wrong. You are not. Try to [[Reset EGG installation]].
+
 ## I have a "XMLNotWellFormed" error when connecting to the server on Ubuntu
 Install the xmpppy package with easy_install, at least the package in Ubuntu is too old
 
