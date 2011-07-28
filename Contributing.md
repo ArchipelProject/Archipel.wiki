@@ -20,7 +20,7 @@ You have skills in python or Cappuccino (or Cocoa, as the framework is very simi
 ## Fork me!
 First of all you need to fork Archipel's official repository. You'll need a github account to do this. Then you can clone your fork to your computer.
 ```bash
-    git clone git@github.com:your_login/Archipel.git
+    git clone git@github.com:primalmotion/Archipel.git
 ```
 
 ## Add upstream repository
