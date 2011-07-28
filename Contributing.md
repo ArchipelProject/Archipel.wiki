@@ -25,8 +25,9 @@ First of all you need to fork Archipel's official repository. You'll need a gith
 
 ## Add upstream repository
 You'll also want to be able to update your copy from the official repo. So let's add the upstream repo:
+```bash
     # git remote add upstream git://github.com/primalmotion/Archipel.git
-
+```
 Now you should have two remote repositories:
 ```bash
     git remote
