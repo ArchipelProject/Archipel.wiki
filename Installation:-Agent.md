@@ -71,6 +71,7 @@ The logs will be printed into ```/var/log/archipel/archipel.log```. To be comple
 
     # ejabberdctl connected_users
 
+(in case of using Ubuntu you must always use sudo in front of ejabberdctl, otherwise you get a confusing error)
 You should see at least an entry like ```hypervisor@your.fqdn.com```
 
 
