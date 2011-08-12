@@ -17,6 +17,7 @@ If you are using Debian Squeeze or Ubuntu Maverick, Natty follow these steps:
 
 ##### Getting dependencies
 Install needed packages:
+
 ```bash
     aptitude install ejabberd subversion erlang-dev erlang-xmerl build-essential erlang-tools
 ```
@@ -25,6 +26,7 @@ Install needed packages:
 > **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
 
 This library is not packaged by Debian. So do their job:
+
 ```bash
     cd /usr/local/src
     wget http://ejabberd.jabber.ru/files/contributions/xmlrpc-1.13-ipr2.tgz
@@ -38,47 +40,17 @@ Replace to line in the Makefile:
 * ```$(XMERL_PATH)/inc``` by ```$(XMERL_PATH)/include```.
 
 Then:
+
 ```bash
     make
 ```
 
 Finally copy the lib in the erlang lib folder:
+
 ```bash
     cd /usr/local/src
     cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
 ```
-
-
-#### Fedora-like distribution environment preparation
-
-##### Getting dependencies
-You must get the erlang development environment
-```bash
-    yum install erlang-dev erlang-xmerl erlang-xmlrpc erlang-tools
-```
-
-### Building and install ejabberd_xmlrpc
-> **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
-
-Compile the ebin for the ejabberd_xmlrpc module:
-```bash
-    cd /usr/local/src/ejabberd-modules/ejabberd_xmlrpc/trunk
-    ./build.sh
-    cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
-```
-
-> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
-
-### Building and install mod_admin_extra
-
-Compile the ebin for the mod_admin_extra module:
-```bash
-    cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
-    ./build.sh
-    cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
-```
-
-> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
 
 ## Ejabberd configuration
@@ -250,17 +222,24 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
 ## Start Ejabberd
 
 You then can start Ejabberd with the following command:
+
 ```bash
     ejabberdctl start
 ```
 
 Wait 10 seconds and check if it is started:
+
 ```bash
 /opt/sbin/ejabberdctl status
 > The node ejabberd@FQDN is started with status: started
 > ejabberd 2.1.6 is running in that node
 ```
+## Register an admin account 
+You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```):
 
+    # ejabberdctl register admin your.fqdn.com yourpassword
+
+**Do not create any other account for virtual machine or hypervisor**. You can create as much as user accounts as you want.
 
 ***
 > [[Continue Archipel installation|Installation manual]]
