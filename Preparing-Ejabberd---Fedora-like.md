@@ -46,18 +46,6 @@ Compile the ebin for the ejabberd_xmlrpc module:
 
 > You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
-#### Building and install mod_admin_extra
-
-Compile the ebin for the mod_admin_extra module:
-```bash
-    cd /usr/local/src/ejabberd-modules/mod_admin_extra/trunk/
-    ./build.sh
-    cp ebin/mod_admin_extra.beam /usr/lib/ejabberd/ebin/
-```
-
-> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
-
-
 ## Configuration
 
 **Important note**: If you can't start ejabberd with this config file, this is mainly because something is wrong with your module installation, and Archipel will certainly not work.
