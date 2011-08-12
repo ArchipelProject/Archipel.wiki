@@ -13,14 +13,9 @@ Use ejabberd 2.1.X (or you want to configure multi XMPP server 2.1.6+)
 #### Configure ejabberd
 You need to add some modules in ejabberd (```mod_admin_extra``` and (OPTIONAL now) ```ejabberd_xmlrpc```) that may and may not be included into your ejabberd distribution. Then, the default configuration of ejabberd needs some small adjustments and you can find a sample of ejabberd.cfg. It is strongly recommended you use all the options listed here.
 
-Everything explained here : [[Preparing Ejabberd]]
+If you're using Fedora, CentOS or RHEL, follow these instructions : [[Preparing Ejabberd - Fedora like]]
 
-#### Register an admin account 
-You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```):
-
-    # ejabberdctl register admin your.fqdn.com yourpassword
-
-**Do not create any other account for virtual machine or hypervisor**. You can create as much as user accounts as you want.
+If you're using any other distro : [[Preparing Ejabberd]]
 
 ## Archipel installation
 
