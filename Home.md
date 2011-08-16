@@ -34,6 +34,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Toolchain of Archipel Client]]
 * [[Localization|Development: Localization]]
 * [[Reset EGG installation]]
+* [[Reset ejabberd database]]
 * [[Develop modules|Development: Modules]] _(Deprecated)_
 * [[APIs]]
 
