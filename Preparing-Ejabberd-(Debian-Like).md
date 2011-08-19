@@ -80,6 +80,7 @@ Compile the ebin for the ejabberd_xmlrpc module:
 
 #### Building and install mod_admin_extra
 > **mod_admin_extra should be included in the ejabberd package, so you certainly don't need to build it**
+
 If for some reasons you need to compile mod_admin_extra, do the following:
 
 Compile the ebin for the mod_admin_extra module:
