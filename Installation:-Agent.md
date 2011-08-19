@@ -45,7 +45,7 @@ To finish the Archipel installation:
 ### Tune the configuration.
 The configuration file of Archipel agent can be found in ```/etc/archipel/archipel.conf```
 You must adapt some value to your system. To get information about this configuration file,
-you can look at [[Archipel Agent's configuration file]].
+you can look at [[Archipel Agent's configuration file|Installation: Archipel Agent's configuration file]].
 
 ### Start the agent
 Finally go to ```/etc/archipel/archipel.conf``` and replace the first token with your Ejabberd FQDN. Then run
