@@ -96,4 +96,4 @@ Compile the ebin for the mod_admin_extra module:
 ## Configuration
 When you are done, please continue to ejabberd configuration:
 
-* [[Continue Ejabberd configuration|Ejabberd configuration]]
+* [[Continue Ejabberd configuration|Ejabberd: Configuration]]
