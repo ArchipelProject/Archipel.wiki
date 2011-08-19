@@ -29,14 +29,14 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[User Manual]]
 
 ## Developer corner
-* [[Contributing]]
-* [[Coding Guidelines]]
-* [[Toolchain of Archipel Client]]
-* [[Localization|Development: Localization]]
-* [[Reset EGG installation]]
-* [[Reset ejabberd database]]
-* [[Develop modules|Development: Modules]] _(Deprecated)_
-* [[APIs]]
+* [[Contributing|Developer: Contributing]]
+* [[Coding Guidelines|Developer: Coding Guidelines]]
+* [[Toolchain of Archipel Client|Developer: Toolchain of Archipel Client]]
+* [[Localization|Developer: Localization]]
+* [[Reset EGG installation|Developer: Reset EGG installation]]
+* [[Reset ejabberd database|Developer: Reset ejabberd database]]
+* [[Develop modules|Developer: Modules]] _(Deprecated)_
+* [[APIs|Developer: APIs]]
 
 ## Miscellaneous
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VM
