@@ -52,7 +52,5 @@ Finally copy the lib in the erlang lib folder:
     cp -a xmlrpc-1.13 /usr/lib/erlang/lib/
 ```
 
-
-## Ejabberd configuration
-
-Cot
+## Configuration
+[[Continue Ejabberd configuration|Ejabberd configuration]]
