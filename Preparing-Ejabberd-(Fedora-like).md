@@ -16,10 +16,12 @@ Then install ejabberd:
 
 ## mod_admin_extra and ejabberd_xmlrpc
 
-> **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
- 
-> **You also shouldn't need to build mod_admin_extra as it is shipped with ejabberd**
+Archipel needs the following Ejabberd modules to get working:
 
+* mod_admin_extra (should be shipped with ejabberd package)
+* ejabberd_xmlrpc (this one is now optional)
+
+**If you need to build them, do the following, otherwise, skip to next part.((
 
 ### Install erlang environment
 You must get the erlang development environment
