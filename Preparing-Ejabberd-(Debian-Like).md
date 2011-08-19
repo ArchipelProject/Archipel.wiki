@@ -28,6 +28,7 @@ You must get the erlang development environment
 ### Fetch the soucres
 
 Get the **entire** ejabberd-module repo:
+
 ```bash
     cd /usr/local/src
     svn checkout http://svn.process-one.net/ejabberd-modules/
