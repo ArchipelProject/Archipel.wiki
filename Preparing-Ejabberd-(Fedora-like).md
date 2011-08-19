@@ -1,5 +1,3 @@
-# Installation
-
 ## Install Ejabberd
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
@@ -38,7 +36,7 @@ Get the **entire** ejabberd-module repo:
     svn checkout http://svn.process-one.net/ejabberd-modules/
 ```
 
-#### Building and install ejabberd_xmlrpc
+#### Building and installing ejabberd_xmlrpc
 Compile the ebin for the ejabberd_xmlrpc module:
 
 ```bash
