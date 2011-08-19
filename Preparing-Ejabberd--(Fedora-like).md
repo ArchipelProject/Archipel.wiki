@@ -1,6 +1,6 @@
 ## Installation
 
-Archipel is reported as working on Fedora 15 and CentOS 6.
+Archipel is reported as working on Fedora 13, 14, 15 and CentOS 6.
 
 ### Repositories
 
