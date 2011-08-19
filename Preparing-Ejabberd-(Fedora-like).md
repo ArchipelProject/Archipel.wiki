@@ -1,8 +1,8 @@
 # Installation
 
-You need to install ejabberd, mod_admin_extra (module ejabberd_xmlrcp is now optional. If you don't know you need it, you don't)
+## Install Ejabberd
 
-## Repositories
+Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
 If you're using Fedora, ejabberd is part of the standard repository. But if you are on CentOS/RHEL, you need first to add EPEL (Extra Packages for Enterprise Linux).
 
