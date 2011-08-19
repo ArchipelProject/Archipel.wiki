@@ -79,7 +79,7 @@ Compile the ebin for the ejabberd_xmlrpc module:
 > You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
 #### Building and install mod_admin_extra
-
+> **mod_admin_extra should be included in the ejabberd package, so you certainly don't need to build it**
 If for some reasons you need to compile mod_admin_extra, do the following:
 
 Compile the ebin for the mod_admin_extra module:
