@@ -1,5 +1,6 @@
-Archipel now fully supports Cocoa-like localization. So if you want to help us to translate Archipel, please read this page.
+# Developer: localization
 
+Archipel now fully supports Cocoa-like localization. So if you want to help us to translate Archipel, please read this page.
 
 ## Prerequisites
 
