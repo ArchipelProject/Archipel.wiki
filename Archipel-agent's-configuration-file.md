@@ -1,4 +1,5 @@
-# Location
+# Archipel agent's configuration file
+## Location
 
 Archipel's configuration is read be agent at each startup. It can be found at ```/etc/archipel/archipel.conf```
 
