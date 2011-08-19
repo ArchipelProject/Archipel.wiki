@@ -37,7 +37,9 @@ Get the **entire** ejabberd-module repo:
 ```
 
 #### Building and installing ejabberd_xmlrpc
+
 > **Build ejabberd-xmlrpc module is now completely optional. More will be described in Installation Manual.**
+
 Compile the ebin for the ejabberd_xmlrpc module:
 
 ```bash
