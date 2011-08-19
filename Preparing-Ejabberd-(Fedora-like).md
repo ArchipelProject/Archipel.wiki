@@ -21,7 +21,7 @@ Archipel needs the following Ejabberd modules to get working:
 * mod_admin_extra (should be shipped with ejabberd package)
 * ejabberd_xmlrpc (this one is now optional)
 
-**If you need to build them, do the following, otherwise, skip to next part.((
+**If you need to build them, do the following, otherwise, skip to next part.**
 
 ### Install erlang environment
 You must get the erlang development environment
