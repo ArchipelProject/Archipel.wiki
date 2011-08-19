@@ -188,3 +188,6 @@ You need to register a XMPP admin account (if you want archipel to work out of t
 
 **Do not create any other account for virtual machine or hypervisor**. You can create as much as user accounts as you want.
 ***
+
+
+> [[Continue Archipel installation|Installation manual]]
