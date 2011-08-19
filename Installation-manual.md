@@ -16,7 +16,7 @@ You need to add some modules in ejabberd (```mod_admin_extra``` and (OPTIONAL no
 Then, follow these instructions:
 
 * Fedora-like (Fedora, CentOS, RHEL): [[Follow this link|Preparing-Ejabberd--(Fedora-like)]]
-* Debian-like (Debian, Ubuntu): [[Preparing Ejabberd]]
+* Debian-like (Debian, Ubuntu): [[Follow this link|Preparing Ejabberd - (Debian Like)]]
 
 ## Archipel installation
 
