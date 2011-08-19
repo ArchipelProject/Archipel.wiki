@@ -53,7 +53,7 @@ Then replace it with :
 [...]
 ```
 
-You can use this [[TextMate snippet|Development: TextMate Localization Snippets]] to make your life easier.
+You can use this [[TextMate snippet|Developer: TextMate Localization Snippets]] to make your life easier.
 
 When you are done, you need to generate the strings file. And as we are cool guy we have added a tool in ArchipelClient root directory name localize that will do all the work for you (extract, inject if needed, and merge strings file):
 
