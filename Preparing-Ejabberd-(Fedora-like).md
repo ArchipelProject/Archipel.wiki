@@ -38,8 +38,7 @@ Get the **entire** ejabberd-module repo:
     svn checkout http://svn.process-one.net/ejabberd-modules/
 ```
 
-### Building and install ejabberd_xmlrpc
-
+#### Building and install ejabberd_xmlrpc
 Compile the ebin for the ejabberd_xmlrpc module:
 
 ```bash
@@ -48,7 +47,10 @@ Compile the ebin for the ejabberd_xmlrpc module:
     cp ebin/ejabberd_xmlrpc.beam /usr/lib/ejabberd/ebin/
 ```
 
-### Building and install mod_admin_extra
+> You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
+
+
+#### Building and install mod_admin_extra
 
 If for some reasons you need to compile mod_admin_extra, do the following:
 
