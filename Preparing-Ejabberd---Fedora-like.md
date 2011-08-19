@@ -46,4 +46,5 @@ Compile the ebin for the ejabberd_xmlrpc module:
 
 > You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
 
-> [[Continue Ejabberd configuration|Ejabberd configuration]]
+## Configuration
+[[Continue Ejabberd configuration|Ejabberd configuration]]
