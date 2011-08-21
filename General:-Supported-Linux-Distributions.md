@@ -7,6 +7,7 @@ Archipel GUI is known to work on :
  * Rekong
  * Firefox 3.6 (very slow)
  * Firefox 4 (less slow, but slow)
+ * Firefox 5 / 6
 
 
 ## Archipel Agent
@@ -15,7 +16,7 @@ Archipel Agent is known to run well on :
 
  * Fedora
  * Ubuntu 10.10 / 11.04
- * Debian Squeeze
+ * Debian Squeeze / Wheezy
  * Gentoo
  * ArchLinux
  * Mandriva
