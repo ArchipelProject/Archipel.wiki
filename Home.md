@@ -46,4 +46,3 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 
 * Antoine Mercadal (primalmotion) : Lead developer
 * Franck Villaume (nerville) : Contributor
-* Alexandre Fernandez (crashtext) : Contributor
