@@ -10,6 +10,7 @@ Launch the command
 ```bash
     rm -rf /usr/lib/python2.X/site-packages/archipel*
 ```
+(On Ubuntu: rm -rf /usr/local/lib/python2.X/dist-packages/archipel*)
 
 ## Reinstall the agent
 ```bash
