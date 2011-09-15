@@ -51,8 +51,13 @@ export PYTHONDONTWRITEBYTECODE as empty value first and rerun easy_install
     # export PYTHONDONTWRITEBYTECODE=
     # easy_install archipel-agent
 
-##The ''New VM'' button is not working: "Nobody has answered your request"
+## The ''New VM'' button is not working: "Nobody has answered your request"
 
 New VM button is a future feature stuff. Do not use it at the moment. To create a VM, go to an hypervisor, "Virtual Machine" tab and click on the "+" button.
 
-For hackerz: You need to patch ejabberd, see https://github.com/primalmotion/Archipel/issues/75.
+For hackerz: You can use our fork of ejabberd with needed fixes, see https://github.com/primalmotion/ejabberd/tree/archipel-v2.1.8
+
+## I can't connect to VNC screen from Archipel!
+Most of the time, you will get some error in the console saying "Unable to connect to 127.0.0.1:69XX". This is because for some reasons, the Archipel Agent hasn't be able to find its public IP. To fix this, edit ```/etc/archipel/archipel.conf```, and change the value of the token ```machine_ip = auto``` to ```machine_ip = X.X.X.X``` where ```X.X.X.X``` is your hypervisor's public IP. Then restart the agent **and** then the virtual machines from Archipel GUI. It should work.
+
+Also note that the VNC connections are initiated from your browser using a websocket proxy. This proxy uses a port equals to VNC-port + 1000. So if your VM uses the port 5901, Archipel will connect to the proxy listening to 6901. Obviously, you must be able to connect to these porta from the computer that runs the browser that runs Archipel GUI.
