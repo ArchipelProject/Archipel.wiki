@@ -40,15 +40,16 @@ An example of VMCast would be:
 
 Archipel understands VMCast, and you can register to any available VMCasts over the internet. Each hypervisor provides platform with its own VMCast. It can package existing virtual machines into xvm2 appliances, and it generates a valid VMCast repository and the RSS file containing informations about the VMCast.
 
+## Prepare the platform
 
-## Folder informations
+### Folder informations
 Each hypervisors contains two folders that are used for VMCasts and appliances:
 
 * **/vm/repo**: It contains all the downloaded and ready to use appliances
 * **/vm/vmcast**: It contains all the appliances that are published in hypervisor VMCast and the rss.xml file
 
 
-## Prepare the platform
+### Install web server
 
 Archipel generates automatically everything to use the VMCasts. But it's up to you to serve the feed. You just need a simple HTTP server. We will use ```nginx``` for this purpose.
 
@@ -85,6 +86,8 @@ service nginx start
 Now, let's say your nginx is accessible from the outside with url ```http://vmcast.hypervisor.com:8080/```
 
 
+### Update archipel configuration
+
 Finally edit ```/etc/archipel/archipel.conf``` and locate the ```[VMCASTS]``` section (note that only the ```own_vmcast_url``` parameters needs to be updated):
 
 ```ini
@@ -113,4 +116,58 @@ And finally, restart archipel agent
 ```
 
 Your platform is now ready to use VMCasts and publish appliances!
+
+## Using VMCasts.
+
+### Register to your hypervisor VMCasts
+You need to make your hypervisor to register to its own VMCasts (it's not necessary if you don't plan to use it's own template, but in this example, we have only one hypervisor). So first of all, select your hypervisor from the contact list, then select the ```VMCast``` module.
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/1.PNG)
+
+Then click the ```+``` button to register to a new VMCast feed, and enter the URL we configure in previous section:
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/2.PNG)
+
+Click register. You will see after a little while the list of available appliances:
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/3.PNG)
+
+As you can see it's empty. That's normal as we haven't created any appliances. 
+
+### Create a new appliance
+To do so, create a virtual machine using the normal way. Then configure it as you want. Install what you want on it, configure it as you like. When you will be happy with it, let's package it. To do so, choose the ```Appliances``` module of your Virtual Machine, and click on the ```Package``` button (it looks like a small box):
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/4.PNG)
+
+Choose and name (it cannot be changed! choose wisely) and click on ```Package``` button. The virtual machine will become in "Do Not Disturb" mode. Wait for the packaging to finish.
+
+> Note it can be pretty long, depending on how much drive you have, their size etc.
+
+When packaging is done, virtual machine becomes available again. The appliances has been published in your hypervisor VMCast:
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/5.PNG)
+
+> In this example the size is 0KB simply because we create a empty drive for the purpose of this tutorial.
+
+
+### Install appliances
+
+You need to install appliance in order to use them (even if it's from the own hypervisor VMCasts). To download an appliance, choose it, and click on the down arrow icon (or simply double click on it):
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/6.PNG)
+
+Confirm you want to download the appliance. Then a download manager appears and give you the download status. Download is obviously done in background by the agent, you can continue to use Archipel. When appliance is downloaded, you will see the green pill indicating it's available. You can now use it for any virtual machines running on the hypervisor.
+
+### Use appliances
+
+Create a new VM, or choose an existing one (note that if you use an appliance on an already configured virtual machine you will loose all existing data!). Go to virtual machines ```Appliances``` module. Your template will be listed:
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/7.PNG)
+
+To use it, just click the ```attach``` button (looks like a lock):
+
+![Hypervisor's vmcast](http://antoinemercadal.fr/screenshots/archipel/vmcast/8.PNG)
+
+Confirm and wait. Virtual machine will enter in "DND" mode during the decompression of the informations. Description will be updated, new MAC address will be generated etc. After a while, the VM become available again, and you have a brand new VM based on your template.
+
 
