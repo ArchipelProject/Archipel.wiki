@@ -33,6 +33,8 @@ Assuming you have a clone of the repo:
     # cd /path/to/clone/ArchipelAgent/
     # ./buildAgent -d
 
+> **IMPORTANT NOTE (2011/10/20)**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler xmpppy sqlalchemy numpy  python-magic
+
 ## Post install things
 
 Whatever the installation procedure you choose, you must follow these steps.
