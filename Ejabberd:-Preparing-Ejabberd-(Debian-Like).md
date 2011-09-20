@@ -8,6 +8,8 @@ Install ejabberd from the repositories:
     aptitude install ejabberd
 ```
 
+> Note you need at least a version equal of greater than 2.1.6. If your distribution doesn't provide sufficient version, change your distribution. (or more likely, find somewhere over the internet a correct deb package)
+
 ## mod_admin_extra and ejabberd_xmlrpc
 
 Archipel needs the following Ejabberd modules to get working:
