@@ -61,7 +61,9 @@ To add your hypervisor, click on the bottom left "+" button and select "Add a co
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.44.58.PNG]]
 
 
-Enter the JID of your hypervisor. It should be _myfqdn_@_myfqdn_. You also can choose to name it. This name is just the nickname you want to use in your own roster. It is not visible by others. If you leave this field blank, The actual name of the hypervisor will be used. You will be able to change this later.
+Enter the JID of your hypervisor. It should be ```myfqdn@myfqdn```. You also can choose to name it. This name is just the nickname you want to use in your own roster. It is not visible by others. If you leave this field blank, The actual name of the hypervisor will be used. You will be able to change this later.
+
+> Note: the account is in general account@jabberserver where account is the value set in archipel.conf for ```hypervisor_xmpp_jid```.
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.45.49.PNG]]
 
