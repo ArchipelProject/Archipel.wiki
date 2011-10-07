@@ -6,7 +6,7 @@ Archipel uses XMPP as main communication. All communications between components 
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Arch/xmpp-architecture.png]]
 
-## Multi data architecture
+## Multi site architecture
 
 XMPP allows you to interconnect several Ejabberd servers. This allows users registered at "XMPP server A" to talk to other users registered at "XMPP server B". You can interconnect several Archipel Data Center using this feature. Every communication is encrypted using standard XMPP standard.
 
