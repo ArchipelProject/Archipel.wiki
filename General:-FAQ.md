@@ -61,3 +61,13 @@ For hackerz: You can use our fork of ejabberd with needed fixes, see https://git
 Most of the time, you will get some error in the console saying "Unable to connect to 127.0.0.1:69XX". This is because for some reasons, the Archipel Agent hasn't be able to find its public IP. To fix this, edit ```/etc/archipel/archipel.conf```, and change the value of the token ```machine_ip = auto``` to ```machine_ip = X.X.X.X``` where ```X.X.X.X``` is your hypervisor's public IP. Then restart the agent **and** then the virtual machines from Archipel GUI. It should work.
 
 Also note that the VNC connections are initiated from your browser using a websocket proxy. This proxy uses a port equals to VNC-port + 1000. So if your VM uses the port 5901, Archipel will connect to the proxy listening to 6901. Obviously, you must be able to connect to these porta from the computer that runs the browser that runs Archipel GUI.
+
+#### I can take a snapshot but when I try reverting vm doesn't come back
+If you are using centos 6.0 in this case (http://lists.centos.org/pipermail/centos-virt/2011-October/002649.html), snapshot through the binary savevm isn't supported with version 0.8.1 of libvirt. Waiting for availability of centos 6.1, you can alternatively use the Continuous Realease repo and you will benefit of libvirt 0.8.7. Have a look here : http://lists.centos.org/pipermail/centos-announce/2011-September/018078.html
+Follow those 5 steps : 
+1) yum install centos-release-cr
+2) add "priority 1" at the end of /etc/yum.repos.d/CentOS-CR.repo
+3) yum install libvirt
+4) check version of libvirt : rpm -qva | grep libvirt
+5) service archipel restart 
+voila!
