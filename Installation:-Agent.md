@@ -13,6 +13,7 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * python setuptools, in order to be able to run easy_install
  * python-imaging (PIL)
  * python-magic (to be installed using easy_install python_magic)
+ * python-numpy
  * libvirt python bindings
  
 Small Hint: on Ubuntu 11.04 64Bit with python2.7, gcc is needed because python_magic try to detect libmagic.so with ctypes/util.py which is using gcc instead ldconfig to found the lib. Without that you get any libmagic not found errors in archipel.log and have some difficulties to handle disks
