@@ -6,7 +6,7 @@ This page will explain how to install Archipel, from the nightly build or from t
 This part describes how to install needed stuff for Archipel.
 
 #### Get ejabberd
-You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through you system's package manager. It must be at leat 2.1.6.
+You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at leat 2.1.6.
 At this time, Archipel only supports ejabberd as XMPP server. This server can then use S2S to connect to other kind of XMPP server if you need.
 Use ejabberd 2.1.X (or you want to configure multi XMPP server 2.1.6+)
 
