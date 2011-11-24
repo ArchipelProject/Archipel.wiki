@@ -129,7 +129,9 @@ For example, if your domain was @olddomain you can use this tool to update to @n
 
 
 ## archipel-importvirtualmachine
-> **This tool is deprecated. You should use the UI directly to import virtual machines now **
+
+> This tool is deprecated. You should use the UI directly to import virtual machines now.
+
 This tool allows you to import already existing virtual machine into your hypervisor's archipel agent.
 
     archipel-importvirtualmachine (c) 2010 Antoine Mercadal
