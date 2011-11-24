@@ -37,11 +37,8 @@ When installing ArchipelAgent and running archipel-initinstall, the default conf
 # along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 
-
 ###############################################################################
 ###############################################################################
-
-
 
 #
 # General configuration. You should just need to edit these values
@@ -69,8 +66,6 @@ archipel_folder_data        = /vm/
 ###############################################################################
 ###############################################################################
 
-
-
 #
 # This is the main configuration parameters
 #
@@ -97,12 +92,13 @@ machine_avatar_directory    = %(archipel_folder_lib)s/avatars
 libvirt_uri                 = qemu:///system
 
 # [OPTIONAL] if set, this parameter is send to other hypervisors as migration UI
-# migration_uri               = qemu+tls://mydomain/system
+# migration_uri               = qemu+ssh://mydomain/system
 
 # default loading module policy
 # - permissive : if no entry are found in the conf file in section MODULES, the module will be loaded anyway
 # - restrictive: you need to explicitely declare what modules to load in MODULES
 module_loading_policy       = restrictive
+
 
 
 #
@@ -113,6 +109,8 @@ orgname     = TrivialDev
 userid      = contact@trivialdev.com
 locality    = Paris
 url         = http://archipelproject.org
+
+
 
 #
 # The hypervisor configuration
@@ -156,7 +154,6 @@ hypervisor_permissions_database_path = %(archipel_folder_lib)s/permissions.sqlit
 # informations (drives, etc...)
 vm_base_path                    = %(archipel_folder_data)s/drives
 
-
 # [OPTIONAL] the base folder to store virtual machine permissions
 # if not set, permissions are stored in the base folder
 # vm_perm_path                    = %(archipel_folder_data)s/drives
@@ -180,6 +177,12 @@ allow_blank_space_in_vm_name    = True
 # [OPTIONAL] this will allow to block access to block devices
 # when defining virtual machines
 enable_block_device_access      = True
+
+# [OPTIONAL] this will disable the screenshot feature. Libvirt 0.9.5+ is bugged
+# If you use these versions, set this value to True. Default value (i.e not set) is False
+disable_screenshot              = False
+
+
 
 #
 # Logging configuration
@@ -213,12 +216,13 @@ logging_backup_count        = 5
 # See http://docs.python.org/library/logging.html#formatter-objects
 logging_date_format         = %Y-%m-%d %H:%M:%S
 
-# the date format to use in log file.
+# the log format to use in log file.
 # See http://docs.python.org/library/datetime.html?highlight=date#strftime-and-strptime-behavior
 logging_formatter           = %(levelname)s::%(asctime)s::%(filename)s:%(lineno)s::%(message)s
 
 # If this is True, xmpppy will be in debug mode
 xmpppy_debug                = False
+
 
 
 #
@@ -241,12 +245,12 @@ virtualmachine_appliance    = True
 vnc                         = True
 xmppserver                  = True
 platformrequest             = False
+vmparking                   = True
+
 
 ###############################################################################
 #                           MODULES CONFIGURATION                             #
 ###############################################################################
-
-
 
 #
 # HypervisorHealth module configuration
@@ -412,15 +416,12 @@ database                    = %(archipel_folder_lib)s/scheduler.sqlite3
 
 #
 # XMPP Server module configuration
-# This module needs to have two ejabberd modules :
-#   - mod_admin_extra
-#   - ejabberd_xmlrpc
 #
 [XMPPSERVER]
 
 # choose the if you wan to use the XMLRPC API to manage
 # the XMPP Server administration. Note that using XMLRPC
-# API need to compile and install ejabberd_xmlrpc modole
+# API need to compile and install ejabberd_xmlrpc module
 # If it is set to False, we will use the XMPP API
 use_xmlrpc_api      = False
 
@@ -436,7 +437,22 @@ xmlrpc_user         = admin
 # XMLRPC API ONLY: The ejabberd XMLRPC server admin password
 xmlrpc_password     = password
 
+# [OPTIONAL] if set to True, all new virtual machines will be added automatically
+# in a shared roster group named like auto_group_name
+auto_group          = False
 
+# [OPTIONAL] this is the name of the auto group if auto_group is set
+# and is equal to True. auto_group_name_virtualmachines is for vms
+# auto_group_name_hypervisors is for hypervisors. To put them all
+# in the same group, just use the same name
+auto_group_name_virtualmachines     = All Virtual Machines
+auto_group_name_hypervisors         = All Hypervisors
+
+
+# [OPTIONAL] this define what kind of entities will be automatically added
+# to the auto group. Values can be "virtualmachines", "hypervisors" or "all".
+# If this option is not set, "all" is the default
+auto_group_filter   = all
 
 #
 # VNC Pulgin configuration
@@ -446,12 +462,25 @@ xmlrpc_password     = password
 # use this certificate fail for VNC screen connection.
 # For unsecure connection, use "None". To quickly generate a certificate:
 # openssl req -new -x509 -days 365 -nodes -out vnc.pem -keyout vnc.pem
+#
+# WARNING: THIS CERTIFICATE IS GIVEN AS EXAMPLE. IT IS NOT SECURED AT ALL
+# TO USE IT AS EVERYBODY HAS THE SAME!!
 vnc_certificate_file        = /etc/archipel/vnc.pem
 
 # if set to True, vnc server will not accept any non secure connection
 vnc_only_ssl                = False
 
+# [OPTIONAL] If set to True, websocket debuging will be activated.
+# Not tha websocket activation will be logged on STDOUT (not in archipel.log)
+# You will need to launch 'runarchipel' manually, or remove the /dev/null
+# redirection in Archipel init script
+vnc_enable_websocket_debug  = True
 
+
+
+#
+# NETWORK module configuration
+#
 [NETWORKS]
 
 # path for libvirt network filters
