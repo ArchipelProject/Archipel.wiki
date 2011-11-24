@@ -12,12 +12,9 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * qemu-img
  * python setuptools, in order to be able to run easy_install
  * python-imaging (PIL)
- * python-magic (to be installed using easy_install python_magic)
  * python-numpy
  * libvirt python bindings
  
-Small Hint: on Ubuntu 11.04 64Bit with python2.7, gcc is needed because python_magic try to detect libmagic.so with ctypes/util.py which is using gcc instead ldconfig to found the lib. Without that you get any libmagic not found errors in archipel.log and have some difficulties to handle disks
-
 ## Installation 
 
 You can choose between these two installation procedure
@@ -51,6 +48,18 @@ The configuration file of Archipel agent can be found in ```/etc/archipel/archip
 You must adapt some value to your system. To get information about this configuration file,
 you can look at [[Archipel Agent's configuration file|Installation: Archipel Agent's configuration file]].
 
+### Create the pubsub nodes
+
+If you just installed your Ejabberd server, you need to create the following pubsub nodes to store stuff. Just run
+
+    # archipel-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
+    # archipel-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
+    # archipel-adminaccounts --jid=admin@FQDN --password=YOURPASSWORD --create
+    # archipel-vmparking --jid=admin@FQDN --password=YOURPASSWORD --create
+    # [OPTIONAL] archipel-vmrequestnode --jid=admin@FQDN --password=YOURPASSWORD --create
+
+More information about these tools can be found in the [[Tools]] page.
+
 ### Start the agent
 Finally go to ```/etc/archipel/archipel.conf``` and replace the first token with your Ejabberd FQDN. Then run
 
@@ -61,16 +70,6 @@ Finally go to ```/etc/archipel/archipel.conf``` and replace the first token with
 >     # runarchipel
 
 > In case of basic initialization errors, they will be printed in the terminal. **Do not forget to kill the runarchipel process you have manually launch before restarting it from the init script**
-
-
-### Create the pubsub nodes
-
-If you just installed your Ejabberd server, you need to create two pubsub nodes to store roles and tags. Just run
-
-    # archipel-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
-    # archipel-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
-
-More information about these tools can be found in the [[Tools]] page.
 
 ### Logs and checks
 The logs will be printed into ```/var/log/archipel/archipel.log```. To be completely sure Archipel is up and your hypervisor is connected you can run:
