@@ -15,5 +15,6 @@ Archipel core is implemented by every Archipel entity, hypervisors or virtual ma
 **Query namespace**: `archipel:subscription`
 
 | name | possible values | description |
+|------|-----------------|-------------|
 | jid  | valid JID       | the bare JID to add |
 
