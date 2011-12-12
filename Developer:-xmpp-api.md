@@ -104,7 +104,7 @@ Get the set of permissions of a random user
         <permission name='PERM_NAME_N' />
     </query>
 </iq>
-````
+```
 
 * **Result formatting**:
 The query will return a list `<permission/>` element, containing the attribute `name`, containing the name of the permissions. If use has no permission, it will return no `<permission>` tag.
@@ -141,7 +141,7 @@ Get the set of permissions of a requester
         <permission name='PERM_NAME_N' />
     </query>
 </iq>
-````
+```
 
 * **Result formatting**:
 The query will return a list `<permission/>` element, containing the attribute `name`, containing the name of the permissions. If use has no permission, it will return no `<permission>` tag.
@@ -174,7 +174,7 @@ None
         <permission name='PERM_NAME_N' default='PERM_DEFAULT_N' description='PERM_DESCRIPTION_N'/>
     </query>
 </iq>
-````
+```
 
 * **Result formatting**:
 The query will return a list `<permission/>` element, containing the attributes
