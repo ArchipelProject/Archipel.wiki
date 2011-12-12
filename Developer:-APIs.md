@@ -2,7 +2,8 @@ Our continuous integration bot will publish the latest API when it publishes a n
 
 ## Archipel XMPP API
 This page describe how to communicate with Archipel agents using the XMPP API.
-[[XMPP API|Developer: XMPP API]]
+
+* [[XMPP API|Developer: XMPP API]]
 
 ## Main Archipel Code API
 You can access the main Archipel APIs using following links:
