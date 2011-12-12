@@ -13,7 +13,7 @@ Archipel core is implemented by every Archipel entity, hypervisors or virtual ma
 ##### add
 **Description**: Ask the entity to ask for subscribtion to the given user
 **Query namespace**: `archipel:subscription`
-
+**Parameters**:
 | name | possible values | description |
 |------|-----------------|-------------|
 | jid  | valid JID       | the bare JID to add |
