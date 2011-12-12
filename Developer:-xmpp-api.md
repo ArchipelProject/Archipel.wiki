@@ -10,12 +10,22 @@ Archipel core is implemented by every Archipel entity, hypervisors or virtual ma
 
 ### Commands
 
-##### add
-**Description**: Ask the entity to ask for subscribtion to the given user
-**Query namespace**: `archipel:subscription`
-**Parameters**:
+#### add
+
+Ask the entity to ask for subscribtion to the given user
+
+* **Query namespace**: `archipel:subscription`
+* **Parameters**:
 
 | name | possible values | description |
 |------|-----------------|-------------|
-| jid  | valid JID       | the bare JID to add |
+| jid  | valid JID | the bare JID to add |
 
+* **Example**:
+```xml
+<iq to='hypervisor@fqdn/host' type=get>
+    <query xmlns='archipel:subscription'>
+        <archipel action='add' jid='user@fqdn' />
+     </query>
+</iq>
+```
