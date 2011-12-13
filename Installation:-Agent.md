@@ -29,7 +29,7 @@ As root, run from your hypervisor:
 
 Assuming you have a clone of the repo:
 
-    # easy_install apscheduler xmpppy sqlalchemy
+    # easy_install apscheduler xmpppy sqlalchemy numpy
     # cd /path/to/clone/ArchipelAgent/
     # ./buildAgent -d
 
