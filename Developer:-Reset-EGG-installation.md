@@ -14,8 +14,15 @@ Launch the command
 (On Ubuntu: rm -rf /usr/local/lib/python2.X/dist-packages/archipel*)
 
 ## Reinstall the agent
+If you want to reinstall the beta version (published Eggs) do:
 ```bash
     easy_install archipel-agent
+```
+
+If you want to reinstall the agent from source or nightlies, do:
+```bash
+    cd /path/to/agent/nighly/or/source
+    ./buildAgent -d
 ```
 
 ## Restart Archipel
