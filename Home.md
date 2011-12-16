@@ -46,8 +46,3 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 
 * Antoine Mercadal (primalmotion) : Lead developer
 * Franck Villaume (nerville) : Contributor
-
-## Professional Support
-[![Image](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/trivialdev.png)](http://trivialdev.com "TrivialDev Corporate website")
-
-* TrivialDev, the company behind Archipel, setup a complete professional offers around Archipel and much more. <http://trivialdev.com>
