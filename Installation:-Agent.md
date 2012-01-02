@@ -56,7 +56,7 @@ If you just installed your Ejabberd server, you need to create the following pub
     # archipel-tagnode --jid=admin@FQDN --password=YOURPASSWORD --create
     # archipel-rolesnode --jid=admin@FQDN --password=YOURPASSWORD --create
     # archipel-adminaccounts --jid=admin@FQDN --password=YOURPASSWORD --create
-    # archipel-vmparking --jid=admin@FQDN --password=YOURPASSWORD --create
+    # archipel-vmparkingnode --jid=admin@FQDN --password=YOURPASSWORD --create
     # [OPTIONAL] archipel-vmrequestnode --jid=admin@FQDN --password=YOURPASSWORD --create
 
 If you want to use the vmparking feature, you need to declare your hypervisors as publisher. To do so, please do, for each hypervisor:
