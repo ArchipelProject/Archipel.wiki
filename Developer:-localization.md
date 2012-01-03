@@ -4,7 +4,7 @@ Archipel now fully supports Cocoa-like localization. So if you want to help us t
 
 We use Apple's tools ```ibtool``` and ```genstrings``` that are provided with XCode. So you (sadly) need a Mac with Mac OS X and XCode 4 installed.
 
-BUT, you only need Mac OS to extract and inject the localization files. We're working hard to externalize as soon as possible all the labels in order to allow you to just edit the strings files.
+BUT, you only need Mac OS to extract and inject the localization files. You can translate without needed anything more than a basic text editor.
 
 
 ## A little documentation
