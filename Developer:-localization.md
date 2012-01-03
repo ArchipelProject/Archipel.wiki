@@ -18,7 +18,7 @@ If the bundle has not be modified to be localizable, you must do the following t
  * Go to /ArchipelClient/ModulesSources/MyModule/Resources
  * Create a new folder named ```en.lproj```
  * Create a new folder named ```fr.lproj```
- * Create as much as locale folder you need (at the moment, we suggest to work only with French and English)
+ * Create as much as locale folder you need
  * Copy the ```/ArchipelClient/ModulesSources/MyModule/Resources/MyModule.cib``` into each ```xx.lproj```
  * Remove the Resources/*.[xib|cib]
 
