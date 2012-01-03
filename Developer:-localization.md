@@ -13,6 +13,10 @@ To understand how the localization work with Cocoa apps, you can read [[this doc
 
 ## Prepare an Archipel bundle to be localizable
 
+> This is only required for module that have no support for localization yet, or for your own module.
+> If you just want to translate an existing module into a new language, please skip this section.
+
+### Not localization ready module
 If the bundle has not be modified to be localizable, you must do the following to initialize the translation support:
 
  * Go to /ArchipelClient/ModulesSources/MyModule/Resources
@@ -70,7 +74,13 @@ Ignore eventual warnings. Then at the end of the script, you will have some new 
 
 You can notice that the MyModule.strings contains all the label in your ```xib`` file and Localizable.strings all the localizable string (i.e. one that are passed to CPBundleLocalizedString)
 
+### Already localization ready module
+
+If you can already find `en.lproj` in the module's `Resources` directory, then the module is already localizable. In this case, just duplicate the `en.lproj` module into, for instance, `es.lproj` and continue reading.
+
+### In any case
 Now you can work with the strings files (ignore the xstrings. this one is needed by Cappuccino, but you will never have to edit it manually)
+
 
 
 ## Translate
