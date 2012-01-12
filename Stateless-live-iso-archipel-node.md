@@ -188,3 +188,30 @@ action_scheduler            = False
 geolocalization             = False
 ```
 
+> Creating specific configuration files is optional
+
+
+## The Post Script
+
+The AN post-script will be executed after AN initialization, just before starting the actual archipel process. By default, the script will be read from `/stateless/scripts/archipel-post-script` This script should contains at least the the mount command for the data files:
+
+```bash
+#!/bin/bash
+echo "IP.IP.IP.IP my.xmppserver.com" >> /etc/hosts
+mount -t cifs -o password=password //server/vm /vm
+```
+
+It is **REQUIRED** to mount the data folder to `/vm`. Note that the AM filesystem is read-only. You can create any folder from this script in the LiveOS filesystem.
+
+
+# Staring your node
+
+Now you have a ready to use platform, boot your virtual machine with the AN iso (from a USB stick, a DVD-ROM, a partition, from PXE, whatever).
+
+You *MUST* append the following kernel parameters. Configure them as you like:
+
+```
+BOOTIF=eth0 ip=dhcp hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stateless ARCHIPEL_MOUNT_OPTIONS=user=user,password=password
+```
+
+The hypervisor will boot. You will feel some love.
