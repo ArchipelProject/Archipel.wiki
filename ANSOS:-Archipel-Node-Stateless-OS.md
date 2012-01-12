@@ -243,13 +243,13 @@ ANSOS supports more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_MOUNT_OPTIONS`: The mount options (example: `user=bob,password=password`)
 * `ARCHIPEL_MOUNT_MOUNTPOINT`: The local mount point (Default: `/stateless`)
 * `ARCHIPEL_STATELESS_PATH`:  The default stateless folder path (Default: `/stateless`)
-* `ARCHIPEL_STATELESS_LIB_PATH`: The default stateless folder path for lib (Default: `/stateless/lib`)
-* `ARCHIPEL_STATELESS_QEMU_PATH`: The default stateless folder path for qemu (Default: `/stateless/qemu`)
-* `ARCHIPEL_STATELESS_CONFIG_PATH`: The default stateless folder path for config (Default: `/stateless/config`)
-* `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for lib (Default: `/stateless/config/archipel.conf`)
-* `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/stateless/config/archipel.$HOSTNAME.conf`)
+* `ARCHIPEL_STATELESS_LIB_PATH`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_PATH/lib`)
+* `ARCHIPEL_STATELESS_QEMU_PATH`: The default stateless folder path for qemu (Default: `/ARCHIPEL_STATELESS_PATH/qemu`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH`: The default stateless folder path for config (Default: `/ARCHIPEL_STATELESS_PATH/config`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_PATH/config/archipel.conf`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_PATH/config/archipel.$HOSTNAME.conf`)
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
-* `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/stateless/scripts/archipel-post-script`)
+* `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/ARCHIPEL_STATELESS_PATH/scripts/archipel-post-script`)
 
 In addition, you can use all the standard oVirt parameters. You should only use what you understand:
 
