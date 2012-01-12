@@ -1,6 +1,6 @@
 # Introduction
 
-Archipel-Node (AN) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-user Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting the image, the rest is automatic.
+Archipel-Node (AN) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
 
 # Preparing your platform
 
@@ -14,7 +14,7 @@ In order to store data, and be able to conserve information across reboot, AN ne
 mkdir /stateless/{config,logs,qemu,lib,scripts}
 ```
 
-Then share it, by adding to `/etc/samba/smb.conf`"
+Then share it, by adding to `/etc/samba/smb.conf`:
 
 ```ini
 [stateless]
@@ -25,9 +25,16 @@ Then share it, by adding to `/etc/samba/smb.conf`"
     browsable = yes
 ```
 
+Then restart samba:
+
+```bash
+/etc/init.d/smb restart
+```
 Your share is ready.
 
+
 ## Generic Archipel configuration
+
 AN will search for a general config file, by default in `/stateless/config/archipel.conf`
 You need to configure it like the following:
 
@@ -173,27 +180,26 @@ libvirt_nw_filters_path     = /etc/libvirt/nwfilter
 
 All the `@HOSTNAME@` occurrences will be replaced by the actual hostname of the hypervisor.
 
-> **NOTE** The `[DEFAULT]` section **DO NOT** translate tokens like `@HOSTNAME@`. Do not use them in it
+> **NOTE** The `[DEFAULT]` section **DO NOT** translate tokens like `@HOSTNAME@`. Do not use any token in it.
 
 ## Specific Archipel configuration
-In addition to the general configuration file, you can create as many files as you have hypervisors. It will override the general options value. By default, you must define this file as `/stateless/config/archipel.HOSTNAME.conf`. For example:
+In addition to the general configuration file, you can create as many files as you have hypervisors. It will override the general options value. By default, you must define this file as `/stateless/config/archipel.HOSTNAME.conf`. For example, create a file in `/stateless/config/archipel.hypervisorA.conf`:
 
 ```ini
 [HYPERVISOR]
-hypervisor_xmpp_password    = specific password
+hypervisor_xmpp_password    = specific-password
 
 [MODULES]
-
 action_scheduler            = False
 geolocalization             = False
 ```
 
-> Creating specific configuration files is optional
+> Creating specific configuration files is optional, but encouraged.
 
 
 ## The Post Script
 
-The AN post-script will be executed after AN initialization, just before starting the actual archipel process. By default, the script will be read from `/stateless/scripts/archipel-post-script` This script should contains at least the the mount command for the data files:
+The post-script will be executed after AN initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script` This script should contain at least the the mount command for the data files:
 
 ```bash
 #!/bin/bash
@@ -201,10 +207,10 @@ echo "IP.IP.IP.IP my.xmppserver.com" >> /etc/hosts
 mount -t cifs -o password=password //server/vm /vm
 ```
 
-It is **REQUIRED** to mount the data folder to `/vm`. Note that the AM filesystem is read-only. You can create any folder from this script in the LiveOS filesystem.
+It is **REQUIRED** to mount the data folder to `/vm`. Note that the AM filesystem is mostly read-only. You cannot create any folder you like in the LiveOS filesystem from this script.
 
 
-# Staring your node
+# Starting your nodes
 
 Now you have a ready to use platform, boot your virtual machine with the AN iso (from a USB stick, a DVD-ROM, a partition, from PXE, whatever).
 
@@ -215,3 +221,20 @@ BOOTIF=eth0 ip=dhcp hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stat
 ```
 
 The hypervisor will boot. You will feel some love.
+
+## Additional parameters
+AN support more kernel parameters to allow you to tune stuff:
+
+
+* `ARCHIPEL_MOUNT_TYPE`: The type of filesystem to mount (Default: `cifs`)
+* `ARCHIPEL_MOUNT_ADDRESS`: The address of the remote filesystem (example: `//server/stateless`)
+* `ARCHIPEL_MOUNT_OPTIONS`: The mount options (example: `user=bob,password=password`)
+* `ARCHIPEL_MOUNT_MOUNTPOINT`: The local mount point (Default: `/stateless`)
+* `ARCHIPEL_STATELESS_PATH`:  The default stateless folder path (Default: `/stateless`)
+* `ARCHIPEL_STATELESS_LIB_PATH`: The default stateless folder path for lib (Default: `/stateless/lib`)
+* `ARCHIPEL_STATELESS_QEMU_PATH`: The default stateless folder path for qemu (Default: `/stateless/qemu`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH`: The default stateless folder path for config (Default: `/stateless/config`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for lib (Default: `/stateless/config/archipel.conf`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/stateless/config/archipel.$HOSTNAME.conf`)
+* `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
+* `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/stateless/scripts/archipel-post-script`)
