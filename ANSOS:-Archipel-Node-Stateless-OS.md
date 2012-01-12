@@ -27,11 +27,11 @@ Then share it, by adding to `/etc/samba/smb.conf`:
 
 ```ini
 [stateless]
-    comment = Archipel Stateless Solid storage
-    path = /stateless
-    public = yes
-    writable = yes
-    browsable = yes
+comment = Archipel Stateless Solid storage
+path = /stateless
+public = yes
+writable = yes
+browsable = yes
 ```
 
 Then restart samba:
