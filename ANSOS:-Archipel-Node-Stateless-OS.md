@@ -49,9 +49,6 @@ ANSOS will search for a general config file, by default in `/stateless/config/ar
 You need to configure it like the following:
 
 ```ini
-#
-# General configuration. You should just need to edit these values
-#
 [DEFAULT]                               
 xmpp_server                                 = your.xmppserver.com 
 archipel_folder_lib                         = /stateless/lib/
