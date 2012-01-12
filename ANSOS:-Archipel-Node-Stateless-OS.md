@@ -236,7 +236,7 @@ BOOTIF=eth0 ip=dhcp hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stat
 The hypervisor will boot. You will feel some love.
 
 ## Additional parameters
-AN support more kernel parameters to allow you to tune stuff:
+ANSOS support more kernel parameters to allow you to tune stuff:
 
 * `ARCHIPEL_MOUNT_TYPE`: The type of filesystem to mount (Default: `cifs`)
 * `ARCHIPEL_MOUNT_ADDRESS`: The address of the remote filesystem (example: `//server/stateless`)
