@@ -9,7 +9,7 @@ You can grab the ISO here:
 * Download the Fedora version: @SOON@
 * Downlod the CentOS version: @SOON@
 
-Or you can [[Build it from source|stateless-live-iso-build]
+Or you can [[Build it from source|stateless-live-iso-build]]
 
 # Preparing your platform
 
