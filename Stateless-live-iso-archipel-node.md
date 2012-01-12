@@ -204,7 +204,10 @@ The post-script will be executed after AN initialization, just before starting t
 ```bash
 #!/bin/bash
 echo "IP.IP.IP.IP my.xmppserver.com" >> /etc/hosts
-mount -t cifs -o password=password //server/vm /vm
+REMOTE_FS="//ramucho/vm"
+if [[ ! -n $(mount | grep "$REMOTE_FS") ]]; then
+    mount -t cifs -o password=password $REMOTE_FS /vm
+fi
 ```
 
 It is **REQUIRED** to mount the data folder to `/vm`. Note that the AM filesystem is mostly read-only. You cannot create any folder you like in the LiveOS filesystem from this script.
