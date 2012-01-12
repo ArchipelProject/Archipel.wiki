@@ -27,7 +27,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Installation Manual]]
 * [[Exploitation Manual]]
 * [[User Manual]]
-* [[Stateless Live ISO Archipel-Node]]
+* [[Archipel Node Stateless OS]]
 
 ## Developer corner
 * [[Contributing|Developer: Contributing]]
