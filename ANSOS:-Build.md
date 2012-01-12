@@ -50,6 +50,8 @@ cp -a dist/APScheduler-2.0.2-1.noarch.rpm $(rpm --eval %_topdir)/noarch
 
 Keep it safe if you don't want to regenerate it
 
+> **NOTE**: This process will be soon automated.
+
 ## Build!
 Then build the ISO:
 
