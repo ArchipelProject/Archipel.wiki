@@ -90,8 +90,8 @@ vm_permissions_database_path                = /permissions.sqlite3
 allow_blank_space_in_vm_name                = True
 enable_block_device_access                  = True
 disable_screenshot                          = False
-        
-[LOGGING]                               
+
+[LOGGING]
 logging_level                               = debug
 log_pubsub_item_expire                      = 3600
 log_pubsub_max_items                        = 1000
