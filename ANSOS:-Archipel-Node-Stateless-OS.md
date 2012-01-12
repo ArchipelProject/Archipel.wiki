@@ -39,6 +39,7 @@ Then restart samba:
 ```bash
 /etc/init.d/smb restart
 ```
+
 Your share is ready.
 
 
