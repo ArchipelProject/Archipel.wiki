@@ -206,12 +206,14 @@ geolocalization             = False
 
 ## The Post Script
 
-The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script` This script should contain at least the the mount command for the data files:
+The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script`.
+
+ This script should contain at least the the mount command for the data files:
 
 ```bash
 #!/bin/bash
 echo "IP.IP.IP.IP my.xmppserver.com" >> /etc/hosts
-REMOTE_FS="//ramucho/vm"
+REMOTE_FS="//server/vm"
 if [[ ! -n $(mount | grep "$REMOTE_FS") ]]; then
     mount -t cifs -o password=password $REMOTE_FS /vm
 fi
