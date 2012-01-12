@@ -238,7 +238,6 @@ The hypervisor will boot. You will feel some love.
 ## Additional parameters
 AN support more kernel parameters to allow you to tune stuff:
 
-
 * `ARCHIPEL_MOUNT_TYPE`: The type of filesystem to mount (Default: `cifs`)
 * `ARCHIPEL_MOUNT_ADDRESS`: The address of the remote filesystem (example: `//server/stateless`)
 * `ARCHIPEL_MOUNT_OPTIONS`: The mount options (example: `user=bob,password=password`)
@@ -251,3 +250,26 @@ AN support more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/stateless/config/archipel.$HOSTNAME.conf`)
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
 * `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/stateless/scripts/archipel-post-script`)
+
+In addition, you can use all the standard oVirt parameters. Beware with these. You should only use what you understand:
+
+* `BOOTIF=link|eth*|<MAC>` (appended by pxelinux)
+* `storage_init=[usb|scsi[:serial#]|/dev/...]`
+* `storage_vol=BOOT_MB:SWAP_MB:ROOT_MB:CONFIG_MB:LOGGING_MB:DATA_MB`
+* `mem_overcommit=<overcommit_ratio>`
+* `upgrade`
+* `standalone`
+* `firstboot`
+* `ovirt_runtime_mode`
+* `rescue`
+* `ip=<client-ip>:<boot-server-ip>:<gw-ip>:<netmask>`
+* `ip=<client-ip> netmask=<netmask> gateway=<gw-ip>`
+* `ip=dhcp|off`
+* `ipv6=dhcp|auto`
+* `dns=server[,server]`
+* `ntp=server[,server]`
+* `vlan=id`
+* `ssh_pwauth=[0|1]`
+* `syslog=server[:port]`
+* `collectd=server[:port]`
+* `hostname=fqdn`
