@@ -186,7 +186,7 @@ libvirt_nw_filters_path                     = /etc/libvirt/nwfilter
 
 All the `@HOSTNAME@` occurrences will be replaced by the actual hostname of the hypervisor.
 
-> **NOTE** The `[DEFAULT]` section **DO NOT** translate tokens like `@HOSTNAME@`. Do not use any token in it.
+> **NOTE:** The `[DEFAULT]` section **DO NOT** translate tokens like `@HOSTNAME@`. Do not use any token in it.
 
 ## Specific Archipel configuration
 In addition to the general configuration file, you can create as many files as you have hypervisors. It will override the general options value. By default, you must define this file as `/stateless/config/archipel.HOSTNAME.conf`.
@@ -202,7 +202,7 @@ action_scheduler            = False
 geolocalization             = False
 ```
 
-> Creating specific configuration files is optional, but encouraged.
+> **NOTE:** Creating specific configuration files is optional, but encouraged.
 
 
 ## The Post Script
