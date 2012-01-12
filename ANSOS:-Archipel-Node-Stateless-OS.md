@@ -251,7 +251,7 @@ AN support more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
 * `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/stateless/scripts/archipel-post-script`)
 
-In addition, you can use all the standard oVirt parameters. Beware with these. You should only use what you understand:
+In addition, you can use all the standard oVirt parameters. You should only use what you understand:
 
 * `BOOTIF=link|eth*|<MAC>` (appended by pxelinux)
 * `storage_init=[usb|scsi[:serial#]|/dev/...]`
