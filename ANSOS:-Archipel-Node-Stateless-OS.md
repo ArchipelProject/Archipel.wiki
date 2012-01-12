@@ -49,13 +49,13 @@ ANSOS will search for a general config file, by default in `/stateless/config/ar
 You need to configure it like the following:
 
 ```ini
-[DEFAULT]                               
+[DEFAULT]
 xmpp_server                                 = your.xmppserver.com 
 archipel_folder_lib                         = /stateless/lib/
 archipel_general_uuid                       = cf1c9dca-3e19-4200-9be2-ac1ddbff8997
 archipel_folder_data                        = /vm/
-                
-[GLOBAL]                                    
+
+[GLOBAL]
 xmpp_pubsub_server                          = pubsub.%(xmpp_server)s
 archipel_root_admins                        = admin@%(xmpp_server)s
 machine_ip                                  = @HOSTNAME@
@@ -65,14 +65,14 @@ libvirt_uri                                 = qemu:///system
 migration_uri                               = qemu+ssh://@HOSTNAME@/system
 module_loading_policy                       = restrictive
 stateless_node                              = False
-        
-[VCARD]                                 
+
+[VCARD]
 orgname                                     = Your Company
 userid                                      = contact@yourcompany.com
 locality                                    = Paris
 url                                         = http://archipelproject.org
-        
-[HYPERVISOR]                                
+
+[HYPERVISOR]
 hypervisor_xmpp_jid                         = @HOSTNAME@@%(xmpp_server)s
 hypervisor_xmpp_password                    = a-password
 hypervisor_name                             = auto
@@ -80,8 +80,8 @@ hypervisor_database_path                    = %(archipel_folder_lib)s/@HOSTNAME@
 hypervisor_default_avatar                   = defaulthypervisor.png
 name_generation_file                        = /var/lib/archipel/names.txt
 hypervisor_permissions_database_path        = %(archipel_folder_lib)s/@HOSTNAME@/permissions.sqlite3
-        
-[VIRTUALMACHINE]                            
+
+[VIRTUALMACHINE]
 vm_base_path                                = %(archipel_folder_data)s/drives
 vm_default_avatar                           = defaultvm.png
 xmpp_password_size                          = 32
@@ -101,9 +101,8 @@ logging_backup_count                        = 5
 logging_date_format                         = %Y-%m-%d %H:%M:%S
 logging_formatter                           = %(levelname)s::%(asctime)s::%(filename)s:%(lineno)s::%(message)s
 xmpppy_debug                                = False
-        
-[MODULES]                               
-        
+
+[MODULES]
 action_scheduler                            = True
 geolocalization                             = True
 hypervisor_health                           = True
@@ -118,14 +117,14 @@ vnc                                         = True
 xmppserver                                  = True
 platformrequest                             = False
 vmparking                                   = True
-        
-[HEALTH]                                    
+
+[HEALTH]
 health_database_path                        = %(archipel_folder_lib)s/@HOSTNAME@/statscollection.sqlite3
 health_collection_interval                  = 5
 max_rows_before_purge                       = 50000
 max_cached_rows                             = 200
-        
-[STORAGE]                               
+
+[STORAGE]
 iso_base_path                               = %(archipel_folder_data)s/iso
 use_metadata_preallocation                  = True
 qemu_img_bin_path                           = /usr/bin/qemu-img
