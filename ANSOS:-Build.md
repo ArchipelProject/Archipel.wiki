@@ -1,4 +1,4 @@
-# How to build the ISO from sources?
+# Build Archipel Node Stateless OS
 
 Building the ISO is very easy. You just have to note that there are two build modes. One is based on Fedora16, the other is based on CentOS6. You need to use the correct distribution to build the according version. **We strongly encourage you to use Fedora16**
 
