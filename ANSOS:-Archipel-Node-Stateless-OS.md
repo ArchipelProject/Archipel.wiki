@@ -1,6 +1,6 @@
 # Archipel Node Stateless OS
 
-Archipel-Node (AN) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
+Archipel Node Stateless OS (ANSOS) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
 
 # Get the Archipel Node Stateless OS
 
@@ -9,7 +9,7 @@ You can grab the ISO here:
 * Download the Fedora version: @SOON@
 * Downlod the CentOS version: @SOON@
 
-Or you can [[Build it from source|stateless-live-iso-build]]
+Or you can [[Build it from source|ANSOS: Build]]
 
 # Preparing your platform
 
@@ -44,7 +44,7 @@ Your share is ready.
 
 ## Generic Archipel configuration
 
-AN will search for a general config file, by default in `/stateless/config/archipel.conf`
+ANSOS will search for a general config file, by default in `/stateless/config/archipel.conf`
 You need to configure it like the following:
 
 ```ini
@@ -208,7 +208,7 @@ geolocalization             = False
 
 ## The Post Script
 
-The post-script will be executed after AN initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script` This script should contain at least the the mount command for the data files:
+The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script` This script should contain at least the the mount command for the data files:
 
 ```bash
 #!/bin/bash
@@ -219,12 +219,12 @@ if [[ ! -n $(mount | grep "$REMOTE_FS") ]]; then
 fi
 ```
 
-It is **REQUIRED** to mount the data folder to `/vm`. Note that the AM filesystem is mostly read-only. You cannot create any folder you like in the LiveOS filesystem from this script.
+It is **REQUIRED** to mount the data folder to `/vm`. Note that the ANSOS filesystem is mostly read-only. You cannot create any folder you like in the LiveOS filesystem from this script.
 
 
 # Starting your nodes
 
-Now you have a ready to use platform, boot your virtual machine with the AN iso (from a USB stick, a DVD-ROM, a partition, from PXE, whatever).
+Now you have a ready to use platform, boot your virtual machine with the ANSOS iso (from a USB stick, a DVD-ROM, a partition, from PXE, whatever).
 
 You *MUST* append the following kernel parameters. Configure them as you like:
 
