@@ -1,0 +1,173 @@
+# Introduction
+
+Archipel-Node (AN) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-user Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting the image, the rest is automatic.
+
+# Preparing your platform
+
+## Ejabberd
+You need an ejabberd server up and running, configured for [[Archipel|installation-manual]].
+
+## Network shares
+In order to store data, and be able to conserve information across reboot, AN needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
+
+```bash
+mkdir /stateless/{config,logs,qemu,lib,scripts}
+```
+
+Then share it, by adding to `/etc/samba/smb.conf`"
+
+```ini
+[stateless]
+    comment = Archipel Stateless Solid storage
+    path = /stateless
+    public = yes
+    writable = yes
+    browsable = yes
+```
+
+Your share is ready.
+
+## Generic Archipel configuration
+AN will search for a general config file, by default in `/stateless/config/archipel.conf`
+You need to configure it like the following:
+
+```ini
+#
+# General configuration. You should just need to edit these values
+#
+[DEFAULT]
+xmpp_server                 = your.xmppserver.com 
+archipel_folder_lib         = /stateless/lib/
+archipel_general_uuid       = cf1c9dca-3e19-4200-9be2-ac1ddbff8997
+archipel_folder_data        = /vm/
+
+[GLOBAL]
+xmpp_pubsub_server          = pubsub.%(xmpp_server)s
+archipel_root_admins        = admin@%(xmpp_server)s
+machine_ip                  = @HOSTNAME@
+use_avatar                  = True
+machine_avatar_directory    = /var/lib/archipel/avatars
+libvirt_uri                 = qemu:///system
+migration_uri               = qemu+ssh://@HOSTNAME@/system
+module_loading_policy       = restrictive
+stateless_node              = False
+
+[VCARD]
+orgname     = TrivialDev
+userid      = contact@trivialdev.com
+locality    = Paris
+url         = http://archipelproject.org
+
+[HYPERVISOR]
+hypervisor_xmpp_jid         = @HOSTNAME@@%(xmpp_server)s
+hypervisor_xmpp_password    = a-password
+hypervisor_name             = auto
+hypervisor_database_path    = %(archipel_folder_lib)s/@HOSTNAME@/hypervisor.sqlite3
+hypervisor_default_avatar   = defaulthypervisor.png
+name_generation_file        = /var/lib/archipel/names.txt
+hypervisor_permissions_database_path = %(archipel_folder_lib)s/@HOSTNAME@/permissions.sqlite3
+
+[VIRTUALMACHINE]
+vm_base_path                  = %(archipel_folder_data)s/drives
+vm_default_avatar             = defaultvm.png
+xmpp_password_size              = 32
+maximum_lock_time               = 1
+vm_permissions_database_path    = /permissions.sqlite3
+allow_blank_space_in_vm_name    = True
+enable_block_device_access      = True
+disable_screenshot              = False
+
+[LOGGING]
+logging_level               = debug
+log_pubsub_item_expire      = 3600
+log_pubsub_max_items        = 1000
+logging_file_path           = /stateless/logs/archipel.@HOSTNAME@.log
+logging_max_bytes           = 5000000
+logging_backup_count        = 5
+logging_date_format         = %Y-%m-%d %H:%M:%S
+logging_formatter           = %(levelname)s::%(asctime)s::%(filename)s:%(lineno)s::%(message)s
+xmpppy_debug                = False
+
+[MODULES]
+
+action_scheduler            = True
+geolocalization             = True
+hypervisor_health           = True
+hypervisor_network          = True
+hypervisor_vmcasts          = True
+iphone_notification         = False
+oomkiller                   = True
+snapshoting                 = True
+storage                     = True
+virtualmachine_appliance    = True
+vnc                         = True
+xmppserver                  = True
+platformrequest             = False
+vmparking                   = True
+
+[HEALTH]
+health_database_path        = %(archipel_folder_lib)s/@HOSTNAME@/statscollection.sqlite3
+health_collection_interval  = 5
+max_rows_before_purge       = 50000
+max_cached_rows             = 200
+
+[STORAGE]
+iso_base_path               = %(archipel_folder_data)s/iso
+use_metadata_preallocation  = True
+qemu_img_bin_path           = /usr/bin/qemu-img
+golden_drives_dir           = %(archipel_folder_data)s/goldens
+
+[GEOLOCALIZATION]
+localization_mode                           = auto
+localization_latitude                       = 0.0
+localization_longitude                      = 0.0
+localization_service_url                    = ipinfodb.com
+localization_service_request                = /ip_query.php
+localization_service_method                 = GET
+localization_service_response_root_node     = Response
+
+[VMCASTING]
+vmcasting_database_path     = %(archipel_folder_lib)s/@HOSTNAME@/vmcasting.sqlite3
+repository_path             = %(archipel_folder_data)s/repo
+temp_path                   = %(archipel_folder_data)s/tmp
+own_vmcast_name             = Local VM casts of $HOSTAME
+own_vmcast_description      = This is the own vmcast feed of the hypervisor $HOSTAME
+own_vmcast_uuid             = %(archipel_general_uuid)s
+own_vmcast_url              = http://127.0.0.1:8088/vmcasts/
+own_vmcast_file_name        = rss.xml
+own_vmcast_lang             = en-us
+own_vmcast_path             = %(archipel_folder_data)s/vmcasts/
+own_vmcast_refresh_interval = 60
+disks_extensions            = .qcow2;.qcow;.img;.iso
+should_gzip_drives          = True
+ignore_user_gzip_choice     = False
+
+[IPHONENOTIFICATION]
+credentials_key             = YOUR CRED HERE
+
+[OOMKILLER]
+database                    = %(archipel_folder_lib)s/@HOSTNAME@/oom.sqlite3
+
+[SCHEDULER]
+database                    = %(archipel_folder_lib)s/@HOSTNAME@/scheduler.sqlite3
+
+[XMPPSERVER]
+use_xmlrpc_api      = False
+xmlrpc_host         = %(xmpp_server)s
+xmlrpc_port         = 4560
+xmlrpc_user         = admin
+xmlrpc_password     = password
+auto_group          = False
+auto_group_name_virtualmachines     = All Virtual Machines
+auto_group_name_hypervisors         = All Hypervisors
+auto_group_filter   = all
+
+[VNC]
+vnc_certificate_file        = /etc/archipel/vnc.pem
+vnc_only_ssl                = False
+vnc_enable_websocket_debug  = True
+
+[NETWORKS]
+libvirt_nw_filters_path     = /etc/libvirt/nwfilter
+```
+
