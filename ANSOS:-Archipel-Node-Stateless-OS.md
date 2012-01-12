@@ -82,7 +82,7 @@ hypervisor_name                             = auto
 hypervisor_database_path                    = %(archipel_folder_lib)s/@HOSTNAME@/hypervisor.sqlite3
 hypervisor_default_avatar                   = defaulthypervisor.png
 name_generation_file                        = /var/lib/archipel/names.txt
-hypervisor_permissions_database_path         = %(archipel_folder_lib)s/@HOSTNAME@/permissions.sqlite3
+hypervisor_permissions_database_path        = %(archipel_folder_lib)s/@HOSTNAME@/permissions.sqlite3
         
 [VIRTUALMACHINE]                            
 vm_base_path                                = %(archipel_folder_data)s/drives
