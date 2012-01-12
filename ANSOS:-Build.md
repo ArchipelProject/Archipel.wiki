@@ -60,4 +60,10 @@ cd ArchipelAgent
 ./buildAgent -Bel
 ```
 
+* `-B`: build RPMS
+* `-e`: export RPMS in Archipel_RPMS folder
+* `-l`: build ANSOS
+
+> **NOTE:** If nothing changed in Archipel, and your RPMS are OK, you can just run `./buildAgent -l`
+
 The output will be found in the `ArchipelAgent` folder. 
