@@ -67,8 +67,8 @@ module_loading_policy                       = restrictive
 stateless_node                              = False
         
 [VCARD]                                 
-orgname                                     = TrivialDev
-userid                                      = contact@trivialdev.com
+orgname                                     = Your Company
+userid                                      = contact@yourcompany.com
 locality                                    = Paris
 url                                         = http://archipelproject.org
         
