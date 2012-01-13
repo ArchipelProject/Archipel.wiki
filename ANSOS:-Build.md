@@ -32,26 +32,6 @@ yum install livecd-tools appliance-tools-minimizer rpm-build createrepo
 
 > NOTE: In CentOS mode, your need to install the [[EPEL|http://fedoraproject.org/wiki/EPEL]] repository and `appliance-tools-minimizer` will not be available
 
-## The missing RPM
-
-There is only one package that is not available in CentOS and Fedora, it's the APScheduler python EGG. You need to generate it:
-
-```bash
-cd /tmp
-mkdir apscheduler
-cd apscheduler
-wget http://pypi.python.org/packages/source/A/APScheduler/APScheduler-2.0.2.tar.gz
-tar -xzf APScheduler-2.0.2.tar.gz
-cd APScheduler-2.0.2
-python setup.py bdist_rpm
-mkdir -p $(rpm --eval %_topdir)/noarch
-cp -a dist/APScheduler-2.0.2-1.noarch.rpm $(rpm --eval %_topdir)/noarch
-```
-
-Keep it safe if you don't want to regenerate it
-
-> **NOTE**: This process will be soon automated.
-
 ## Build!
 Then build the ISO:
 
