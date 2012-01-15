@@ -2,7 +2,7 @@
 
 ![ANSOS](http://i.imgur.com/jLJSj.png)
 
-Archipel Node Stateless OS (ANSOS) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is less than 200NB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
+Archipel Node Stateless OS (ANSOS) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is less than 200MB and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
 
 # Get the Archipel Node Stateless OS
 
