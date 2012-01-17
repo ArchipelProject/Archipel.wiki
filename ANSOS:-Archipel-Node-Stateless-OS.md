@@ -208,7 +208,7 @@ geolocalization             = False
 
 ## The Post Script
 
-The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-post-script`.
+The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-mount-post`.
 
  This script should contain at least the the mount command for the data files:
 
@@ -250,7 +250,7 @@ ANSOS supports more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.conf`)
 * `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.$HOSTNAME.conf`)
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
-* `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/ARCHIPEL_STATELESS_PATH/scripts/archipel-post-script`)
+* `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/ARCHIPEL_STATELESS_PATH/scripts/archipel-mount-post`)
 
 In addition, you can use all the standard oVirt parameters. You should only use what you understand:
 
