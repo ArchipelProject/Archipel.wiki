@@ -66,7 +66,6 @@ machine_avatar_directory                    = /var/lib/archipel/avatars
 libvirt_uri                                 = qemu:///system
 migration_uri                               = qemu+ssh://@HOSTNAME@/system
 module_loading_policy                       = restrictive
-stateless_node                              = False
 
 [VCARD]
 orgname                                     = Your Company
