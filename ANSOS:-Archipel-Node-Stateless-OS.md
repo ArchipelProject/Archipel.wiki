@@ -247,8 +247,8 @@ ANSOS supports more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_STATELESS_LIB_PATH`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_PATH/lib`)
 * `ARCHIPEL_STATELESS_QEMU_PATH`: The default stateless folder path for qemu (Default: `/ARCHIPEL_STATELESS_PATH/qemu`)
 * `ARCHIPEL_STATELESS_CONFIG_PATH`: The default stateless folder path for config (Default: `/ARCHIPEL_STATELESS_PATH/config`)
-* `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.conf`)
-* `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for lib (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.$HOSTNAME.conf`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_GENERAL`: The default stateless folder path for general config file (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.conf`)
+* `ARCHIPEL_STATELESS_CONFIG_PATH_LOCAL`: The default stateless folder path for specific config file (Default: `/ARCHIPEL_STATELESS_CONFIG_PATH/archipel.$HOSTNAME.conf`)
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
 * `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/ARCHIPEL_STATELESS_PATH/scripts/archipel-mount-post`)
 
