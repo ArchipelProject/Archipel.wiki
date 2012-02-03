@@ -22,7 +22,7 @@ Then click on the connection button.
 
 The user's preferences of Archipel are linked with a JID. This means that all information in the Preferences window will be stored into the XMPP account of the user and will be persistent over reload, browser or computer.
 
-The Preferences window contains several tabs. One named "General" and several others. The other ones are dynamic modules preferences. To get more information about a module's user preferences, see its documentation.
+The Preferences window contains several tabs. One named "General" and several others. The other ones are dynamic modules preferences. To get more information about a module's user preferences, see its documentation (which doesn't exist yet :)).
 
 To access preferences, Select the "Archipel" menu and "Preferences".
 
