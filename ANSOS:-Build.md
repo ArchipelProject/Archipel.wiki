@@ -6,7 +6,7 @@ Building the ISO is very easy. You just have to note that there are two build mo
 In your Archipel clone, ensure the `ANSOS` submodule is initialized:
 
 ```bash
-cd Archipel/ANSOS
+cd Archipel/ArchipelAgent
 ls ANSOS
 ```
 
