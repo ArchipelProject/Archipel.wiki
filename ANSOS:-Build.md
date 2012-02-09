@@ -3,11 +3,11 @@
 Building the ISO is very easy. You just have to note that there are two build modes. One is based on Fedora16, the other is based on CentOS6. You need to use the correct distribution to build the according version. **We strongly encourage you to use Fedora16**
 
 ## Preparing the build
-In your Archipel clone, ensure the `Archipel-Node` submodule is initialized:
+In your Archipel clone, ensure the `ANSOS` submodule is initialized:
 
 ```bash
-cd Archipel/ArchipelAgent
-ls LiveCD
+cd Archipel/ANSOS
+ls ANSOS
 ```
 
 If it's empty:
