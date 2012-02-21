@@ -44,16 +44,15 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
             {certfile, "/etc/ejabberd/ejabberd.pem"},
             {access, c2s},
             {max_stanza_size, 65536000}
-               ]},    
+               ]},
   {5269, ejabberd_s2s_in, [
-               {max_stanza_size, 65536000}
-
-              ]},
+            {max_stanza_size, 65536000}
+               ]},
   {5280, ejabberd_http, [
-             http_bind, 
-             http_poll, 
+             http_bind,
+             http_poll,
              web_admin
-            ]}
+               ]}
  ]}.
 
 
@@ -63,6 +62,7 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
 {route_subdomains, s2s}.
 {s2s_use_starttls, true}.
 {s2s_default_policy, allow}.    
+{s2s_certfile, "/etc/ejabberd/ejabberd.pem"}.
 
 
 %%%   ==============
