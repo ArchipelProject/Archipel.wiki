@@ -32,7 +32,7 @@ Install the xmpppy package with easy_install, at least the package in Ubuntu is 
 This is not a problem. This is the way Cappuccino determines if a folder is a bundle or a framework or just a standard folder. It tries to get Info.plist from folders and this can result as a 404 error displayed in the console.
 
 #### I'm logged on with my XMPP admin account, but I have no right to do anything.
-Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, it needs to add your admin account name in ``Resources/admin-accounts.js``, in the client folder being served by your web server.
+Your XMPP admin account *SHOULD* to be called "admin" (for example admin@myserver.com). Otherwise, you need to add your admin account name in to the ``Resources/admin-accounts.js`` file, in the client folder being served by your web server.
 
 #### I get "No connection has been defined for this thread or process" from the archipel server's log
 you get something like ```ERROR  ::2011-01-14 16:09:09::<archipelHypervisor.TNArchipelHypervisor instance at 0x14ab5f0>.iq_get_permission: exception raised is : No connection has been defined for this thread or process```. This mean you use a too old version of python SQLObject. You **MUST** use the easy_install package of SQLObject, not the one eventually packaged in your distribution. Remove any installation of this egg, and reinstall it with 
