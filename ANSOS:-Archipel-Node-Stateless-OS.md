@@ -9,7 +9,7 @@ Archipel Node Stateless OS (ANSOS) is a Live OS based on oVirt-node. It allows y
 You can grab the ISO here:
 
 * Download the Fedora version: [Click Here](http://updates.archipelproject.org/ansos/archipel-node-image-2.3.0-0.1.fc16.git4c7e6bf.iso)
-* Downlod the CentOS version: [Click Here](http://updates.archipelproject.org/ansos/archipel-node-image-2.3.0-0.1.el6.git4c7e6bf.iso)
+* Download the CentOS version: [Click Here](http://updates.archipelproject.org/ansos/archipel-node-image-2.3.0-0.1.el6.git4c7e6bf.iso)
 
 Or you can [[Build it from source|ANSOS: Build]]
 
