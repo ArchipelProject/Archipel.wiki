@@ -55,7 +55,7 @@ First, install `nginx`:
 
 ```bash
 yum install nginx
-``` 
+```
 
 Then open `/etc/nginx/nginx.conf`, locate the default `server` and edit it:
 
