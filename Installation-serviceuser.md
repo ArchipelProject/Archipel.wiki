@@ -14,7 +14,9 @@ HOWTO run archipel not as root
 > install -o archipel -d /var/lock/archipel  
 > chgrp archipel /etc/archipel /etc/archipel/archipel.conf  
 > chmod g+r /etc/archipel/archipel.conf  
-> chown -R archipel /var/lib/archipel/*
+> chown -R archipel /var/lib/archipel/*  
+> chgrp -R libvirtd /etc/libvirt/qemu  
+> chmod -R g+rw /etc/libvirt/qemu  
   
 3) Change the settings in /etc/init.d/archipel  
 
