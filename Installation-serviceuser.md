@@ -18,10 +18,10 @@ HOWTO run archipel not as root
   
 3) Change the settings in /etc/init.d/archipel  
 
-   a) Set the lockfile to be in the new folder  
+   a) Set the lockfile to be in the new folder (subsys is not used here)  
 
 > [...]  
->    elif [[ -d /var/lock/ ]]; then  
+>    elif \\[\\[ -d /var/lock/ \\]\\]; then  
 >      lockfile=/var/lock/archipel/archipel.lock  
 > [...]  
   
