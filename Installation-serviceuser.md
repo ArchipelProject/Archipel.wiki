@@ -21,7 +21,6 @@ HOWTO run archipel not as root
    a) Set the lockfile to be in the new folder (subsys is not used here)  
 
 > [...]  
->    elif \\[\\[ -d /var/lock/ \\]\\]; then  
 >      lockfile=/var/lock/archipel/archipel.lock  
 > [...]  
   
