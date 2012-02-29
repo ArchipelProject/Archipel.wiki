@@ -1,9 +1,10 @@
 HOWTO run archipel not as root
 ******************************
+**This is "work in progress". Expect some things not to work/to break until this HOWTO is finished.**  
 
 1) Create a user like this:  
 
-> useradd -c "archipel service user" -G kvm,libvirtd archipel
+> useradd -c "archipel service user" -G kvm,libvirtd,ejabberd archipel
 
 
 2) Give ownership to the created user:  
@@ -17,6 +18,13 @@ HOWTO run archipel not as root
 > chown -R archipel /var/lib/archipel/*  
 > chgrp -R libvirtd /etc/libvirt/qemu  
 > chmod -R g+rw /etc/libvirt/qemu  
+
+> chgrp -R libvirtd /var/lib/libvirt  
+> chmod -R g+w /var/lib/libvirt  
+> chgrp -R libvirtd /var/lib/archipel  
+> chmod -R g+w /var/lib/archipel  
+> chmod g+w /var/lib/ejabberd/*  
+> chmod g+x /var/lib/ejabberd
   
 3) Change the settings in /etc/init.d/archipel  
 
