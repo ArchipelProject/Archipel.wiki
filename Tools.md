@@ -40,7 +40,7 @@ This tool allow to create and configure the needed PubSub "/archipel/roles" node
 
 You should use the admin account to create this node.
 
-## archipel-vmparking
+## archipel-vmparkingnode
 This tool creates the needed pubsub node to handle vmparking.
 
     Usage: archipel-vmparkingnode [options]
