@@ -148,3 +148,14 @@ This tool allows you to import already existing virtual machine into your hyperv
         --password      : OPTIONAL, the password the VM should use to connect to XMPP server. Generated if ommitted
         --help, -h      : shows this message
 
+
+## archipel-command
+
+This tool allows you to send raw stanza to hypervisors and VM.  The stanza can be send in the command line, or from STDIN
+
+    Usage: archipel-command [options]
+         -j user@domain, --jid=user@domain : set the JID to use
+         -p 123456, --password=123456 : set the password associated to the JID
+         -t DEST_JID, --to=DEST_JID : the target **full** JID (i.e. entity@fqdn/resource)
+         -r SEND_RAW, --raw=SEND_RAW:  the raw acp string to send. You do not need to set the  'from', 'to', and 'id' information
+         -P, --nopretty  : use plain response
