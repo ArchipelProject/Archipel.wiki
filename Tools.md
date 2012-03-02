@@ -151,7 +151,7 @@ This tool allows you to import already existing virtual machine into your hyperv
 
 ## archipel-command
 
-This tool allows you to send raw stanza to hypervisors and VM.  The stanza can be send in the command line, or from STDIN. List of stanza.
+This tool allows you to send raw stanza to hypervisors and VM.  The stanza can be send in the command line, or from STDIN. [[List of stanza]].
 
     Usage: archipel-command [options]
          -j user@domain, --jid=user@domain : set the JID to use
