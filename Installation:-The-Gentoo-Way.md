@@ -1,6 +1,6 @@
-Getting Archipel running under Gentoo is a bit tricky, I will post a C&P tutorial for you ;)
+Getting Archipel running under Gentoo is a bit tricky, so I will post a C&P tutorial for you ;)
 
-First step, update Gentoo (you may save this as a bash script)
+First step: update Gentoo (you may save this as a bash script)
 ```bash
 echo "Syncing portage tree"
 emerge --sync
@@ -11,7 +11,7 @@ emerge --depclean
 echo "Searching for broken libs and packages"
 revdep-rebuild
 ```
-Next step, set kvm, ejabberd and libvirt flags than install it and put ejabberd/libvirt into autostart:
+Next step: set kvm, ejabberd and libvirt flags than install it and put ejabberd/libvirt into autostart:
 ```bash
 echo "app-emulation/libvirt lvm pcap python qemu sasl" >> /etc/protage/package.use
 echo "app-emulation/qemu-kvm qemu-ifup sasl vhost-net" >> /etc/protage/package.use
@@ -30,7 +30,6 @@ cat jabberkey.pem >> jabbercert.pem
 ```
 
 Gentoo has no support for the ejabberd modul mod_admin_extra, so we have to recompile it:
-
 ```bash
 cd /tmp
 svn co https://svn.process-one.net/ejabberd-modules
@@ -39,7 +38,7 @@ cd ejabberd-modules/mod_admin_extra/trunk
 cp ebin/mod_admin_extra.beam /usr/lib64/erlang/lib/ejabberd-2.1.9/ebin/
 ```
 
-last thing, put this ejabberd config into /etc/jabber/ejabberd.cfg and replace FQDN with your fqdn:
+Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace FQDN with your fqdn:
 ```bash
 %%%
 %%%               ejabberd configuration file
@@ -196,13 +195,12 @@ last thing, put this ejabberd config into /etc/jabber/ejabberd.cfg and replace F
 ```
 
 If you now reboot, kvm should be activated, libvirt and ejabberd should be running. You can test it with
-
 ```bash
 /etc/init.d/libvirtd status
 /etc/init.d/ejabberd status
 ```
 
-If everything is running, you can add the admin user to ejabberd (please replace and FQDN and PASSWORD):
+If everything is running, you can add the admin user to ejabberd (please replace FQDN and PASSWORD):
 ```bash
 ejabberdctl register admin FQDN CHOOSEANYNICEANDFANCYPASSWORD
 ```
@@ -233,7 +231,8 @@ archipel-vmparkingnode --jid=admin@bastel-server.fritz.box --password=qwertT1234
 rc-update add archipel default
 ```
 
-Congratulation, you have successfully setup the archipel-agent :) last point, install the client. I use a simple apache on a other server:
+Congratulation, you have successfully setup the archipel-agent :)
+Last point: install the client. I use a simple apache on an other server:
 
 ```bash
 cd /var/www/
