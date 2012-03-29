@@ -207,3 +207,42 @@ If everything is running, you can add the admin user to ejabberd (please replace
 ejabberdctl register admin FQDN CHOOSEANYNICEANDFANCYPASSWORD
 ```
 
+now you can login into the fancy ejaberd webfrontend under http://FQDN:5280/admin
+
+
+Wuhu, now we can start the real archipel installation:
+Archipel needs only the extra packages imaging and numpy. Furthermore, it needs python 2.7 (and not 3.2) with sqlite support
+```bash
+emerge imaging numpy
+eselect python set python2.7
+python-updater
+emerge --depclean
+revdep-rebuild
+echo "dev-lang/python sqlite" >> /etc/portage/package.use
+emerge python:2.7
+easy_install archipel-agent
+```
+
+some post installation things:
+```bash
+archipel-initinstall
+archipel-tagnode --jid=admin@bastel-server.fritz.box --password=qwertT12345 --create
+archipel-rolesnode --jid=admin@bastel-server.fritz.box --password=qwertT12345 --create
+archipel-adminaccounts --jid=admin@bastel-server.fritz.box --password=qwertT12345 --create
+archipel-vmparkingnode --jid=admin@bastel-server.fritz.box --password=qwertT12345 --create
+rc-update add archipel default
+```
+
+Congratulation, you have successfully setup the archipel-agent :) last point, install the client. I use a simple apache on a other server:
+
+```bash
+cd /var/www/
+mkdir archipel
+cd archipel
+wget http://nightlies.archipelproject.org/latest-archipel-client.tar.gz
+gunzip latest-archipel-client.tar.gz
+tar xfv latest-archipel-client.tar
+rm latest-archipel-client.tar
+```
+
+Done, everything should work perfectly. Thanks to primalmotion and moobyFr for their big support. If you have any question, write to me: bastelfreak@bastelfreak.de
