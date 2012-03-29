@@ -17,7 +17,7 @@ If you want to use Archipel and (Open)LDAP, add this to your ejabberd configurat
 
   {mod_shared_roster_ldap,[
     {ldap_base, "dc=mandriva,dc=com"},
-    {ldap_rfilter, "(&(objectClass=posixGroup)(cn=mandriva))"},
+    {ldap_rfilter, "(&(objectClass=posixGroup)(cn=example))"},
     {ldap_filter, ""},
     {ldap_gfilter, "(&(objectClass=posixGroup)(cn=%g))"},
     {ldap_groupdesc, "description"},
