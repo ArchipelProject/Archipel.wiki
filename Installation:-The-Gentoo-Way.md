@@ -13,10 +13,10 @@ revdep-rebuild
 ```
 Next step: set kvm, ejabberd and libvirt flags than install it and put ejabberd/libvirt into autostart:
 ```bash
-echo "app-emulation/libvirt lvm pcap python qemu sasl" >> /etc/protage/package.use
+echo "app-emulation/libvirt lvm pcap python qemu sasl macvtab" >> /etc/protage/package.use
 echo "app-emulation/qemu-kvm qemu-ifup sasl vhost-net" >> /etc/protage/package.use
 echo "net-im/ejabberd mod_irc mod_muc mod_pubsub mod_statsdx" >> /etc/portage/package.use
-emerge libvirt qemu-kvm iptables bridge-utils
+emerge libvirt qemu-kvm iptables bridge-utils dbus
 rc-update add libvirtd default
 rc-update add ejabberd default
 emerge ejabberd
