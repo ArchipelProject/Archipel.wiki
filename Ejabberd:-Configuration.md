@@ -57,7 +57,7 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
   {5281, ejabberd_http, [
              http_bind,
              http_poll,
-             tls,{certfile, "/etc/ejabberd/ejabberd.pem"},
+             tls,{certfile, "/etc/ejabberd/ejabberd.pem"}
                ]}
  ]}.
 
