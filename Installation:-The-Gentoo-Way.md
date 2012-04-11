@@ -1,6 +1,7 @@
 Getting Archipel running under Gentoo is a bit tricky, so I will post a C&P tutorial for you ;)
 
 First step: update Gentoo (you may save this as a bash script)
+
 ```bash
 echo "Syncing portage tree"
 emerge --sync
@@ -12,6 +13,7 @@ echo "Searching for broken libs and packages"
 revdep-rebuild
 ```
 Next step: set kvm, ejabberd and libvirt flags than install it and put ejabberd/libvirt into autostart:
+
 ```bash
 echo "app-emulation/libvirt lvm pcap python qemu sasl macvtab" >> /etc/protage/package.use
 echo "app-emulation/qemu-kvm qemu-ifup sasl vhost-net" >> /etc/protage/package.use
@@ -23,6 +25,7 @@ emerge ejabberd
 ```
 
 Now we have to generate a new ejabberd certificate
+
 ```bash
 openssl req -new -x509 -newkey rsa:1024 -days 3650 -keyout jabberkey.pem -out jabbercert.pem
 openssl rsa -in jabberkey.pem -out jabberkey.pem
@@ -30,6 +33,7 @@ cat jabberkey.pem >> jabbercert.pem
 ```
 
 Gentoo has no support for the ejabberd modul mod_admin_extra, so we have to recompile it:
+
 ```bash
 cd /tmp
 svn co https://svn.process-one.net/ejabberd-modules
@@ -39,6 +43,7 @@ cp ebin/mod_admin_extra.beam /usr/lib64/erlang/lib/ejabberd-2.1.9/ebin/
 ```
 
 Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace FQDN with your fqdn:
+
 ```bash
 %%%
 %%%               ejabberd configuration file
@@ -195,12 +200,14 @@ Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace F
 ```
 
 If you now reboot, kvm should be activated, libvirt and ejabberd should be running. You can test it with
+
 ```bash
 /etc/init.d/libvirtd status
 /etc/init.d/ejabberd status
 ```
 
 If everything is running, you can add the admin user to ejabberd (please replace FQDN and PASSWORD):
+
 ```bash
 ejabberdctl register admin FQDN CHOOSEANYNICEANDFANCYPASSWORD
 ```
@@ -210,6 +217,7 @@ now you can login into the fancy ejaberd webfrontend under http://FQDN:5280/admi
 
 Wuhu, now we can start the real archipel installation:
 Archipel needs only the extra packages imaging and numpy. Furthermore, it needs python 2.7 (and not 3.2) with sqlite support
+
 ```bash
 emerge imaging numpy
 eselect python set python2.7
@@ -222,6 +230,7 @@ easy_install archipel-agent
 ```
 
 some post installation things:
+
 ```bash
 archipel-initinstall
 archipel-tagnode --jid=admin@bastel-server.fritz.box --password=qwertT12345 --create
