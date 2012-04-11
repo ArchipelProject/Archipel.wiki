@@ -43,6 +43,7 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
   {5222, ejabberd_c2s, [
             {certfile, "/etc/ejabberd/ejabberd.pem"},
             {access, c2s},
+            starttls, {certfile, "/etc/ejabberd/ejabberd.pem"},
             {max_stanza_size, 65536000}
                ]},
   {5269, ejabberd_s2s_in, [
