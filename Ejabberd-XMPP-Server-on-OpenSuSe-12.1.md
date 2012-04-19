@@ -69,3 +69,8 @@ root> ejabberdctl register admin yourserver.domain.com password
 ## put ejabberd to autostart on boot
 
 root> chkconfig ejabberd on
+
+## Configuration
+When you are done, please continue to ejabberd configuration:
+
+* [[Continue Ejabberd configuration|Ejabberd: Configuration]]
