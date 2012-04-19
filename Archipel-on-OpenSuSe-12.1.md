@@ -2,9 +2,9 @@ This is the steps to sucessfully install **Archipel **to Running on OpenSuSe 12.
 
 You can  use SuSe Studio to Build your Archipel Linux Distribuition and share.
 
-# Installing ejabbed from Public OpenSuSe 12.1 Repos.
+# Installing ejabberd from Public OpenSuSe 12.1 Repositories.
 
-To install **ERLANG **from Yast add this REPO:
+## To install **ERLANG **from Yast add this REPO:
 
 http://download.opensuse.org/repositories/Education/openSUSE_12.1/
 
