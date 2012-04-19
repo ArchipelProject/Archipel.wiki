@@ -4,6 +4,10 @@ You can  use _SuSeStudio_ to Build your Archipel Linux Distribuition and share.
 
 # Installing ejabberd from Public OpenSuSe 12.1 Repositories.
 
+You will need to install 2 addtional repositories to your Yast configuration Manager
+
+![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
+
 ## To install 'ERLANG' from Yast add this REPO:
 
 http://download.opensuse.org/repositories/Education/openSUSE_12.1/
