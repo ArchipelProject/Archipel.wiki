@@ -31,13 +31,6 @@ Archipel needs the following Ejabberd modules to get working:
 
 **If you need to build them, do the following, otherwise, skip to next part.**
 
-### Install erlang environment
-You must get the erlang development environment
-
-```bash
-    yum install erlang-dev erlang-xmerl erlang-xmlrpc erlang-tools
-```
-
 ### Fetch the soucres
 Get the **entire** ejabberd-module repo:
 
