@@ -18,10 +18,13 @@ http://download.opensuse.org/repositories/server:/messaging/openSUSE_12.1/
 
 ## Apply the extra mods on ejabberd ( see the installation FAQ )
 
-Get the entire ejabberd-module repo:
+Fisrt install 'subversion' from Yast
+
+After get the entire ejabberd-module repo:
 
     cd /usr/local/src
     svn checkout http://svn.process-one.net/ejabberd-modules/
+
 
 Create your self-signed certificates to /etc/ejabberd/ path  ( ejabberd.pem )
 
