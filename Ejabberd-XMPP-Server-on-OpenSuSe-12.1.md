@@ -1,6 +1,6 @@
 This is the steps to sucessfully install **Archipel **to Running on OpenSuSe 12.1 linux distribuition.
 
-You can  use SuSe Studio to Build your Archipel Linux Distribuition and share.
+You can  use _SuSeStudio_ to Build your Archipel Linux Distribuition and share.
 
 # Installing ejabberd from Public OpenSuSe 12.1 Repositories.
 
