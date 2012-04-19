@@ -12,6 +12,17 @@ To install **ejabberd  **add this REPO:
 
 http://download.opensuse.org/repositories/server:/messaging/openSUSE_12.1/
 
+## Simple Use Yast to mark and install ejabberd
+
+
+
+## Apply the extra mods on ejabberd ( see the installation FAQ )
+
+Get the entire ejabberd-module repo:
+
+    cd /usr/local/src
+    svn checkout http://svn.process-one.net/ejabberd-modules/
+
 Create your self-signed certificates to /etc/ejabberd/ path  ( ejabberd.pem )
 
 root> openssl genrsa -out /etc/ejabberd/ejabberd.pem 1024
@@ -20,8 +31,6 @@ root> openssl req -new -key /etc/ejabberd/ejabberd.pem -out /etc/ejabberd/ejabbe
 ## apply permission
 
 root> chown ejabberd:ejabberd  ejabberd.pem
-
-Apply the extra mods on ejabberd ( see the installation FAQ )
 
 ## register your admin account
 
@@ -34,3 +43,4 @@ root> service ejabberd start
 ## put ejabberd to autostart on boot
 
 root> chkconfig ejabberd on
+
