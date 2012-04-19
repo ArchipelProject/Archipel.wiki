@@ -12,7 +12,7 @@ You will need to install 2 addtional repositories to your Yast configuration Man
 
 Click on 'Add' Option
 
-(http://dl.dropbox.com/u/51607851/Archipel/yast3.png)
+!(http://dl.dropbox.com/u/51607851/Archipel/yast3.png)
 
 ![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
 
