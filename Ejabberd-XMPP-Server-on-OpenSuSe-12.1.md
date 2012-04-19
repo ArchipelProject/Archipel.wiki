@@ -14,8 +14,11 @@ Click on 'Add' Option
 
 ![yast](http://dl.dropbox.com/u/51607851/Archipel/yast3.png)
 
-## To install 'ERLANG' from Yast add this REPO:
+Click on "Next" ( Specify URL )
 
+![yast](http://dl.dropbox.com/u/51607851/Archipel/yast4.png)
+
+## To install 'ERLANG' from Yast add this REPO:
 http://download.opensuse.org/repositories/Education/openSUSE_12.1/
 
 ## To install 'ejabberd' add this REPO:
