@@ -32,15 +32,14 @@ root> openssl req -new -key /etc/ejabberd/ejabberd.pem -out /etc/ejabberd/ejabbe
 
 root> chown ejabberd:ejabberd  ejabberd.pem
 
+## start your ejabberd server
+
+root> service ejabberd start
+
 ## register your admin account
 
 root> ejabberdctl register admin yourserver.domain.com password
 
-start your ejabberd server
-
-root> service ejabberd start
-
 ## put ejabberd to autostart on boot
 
 root> chkconfig ejabberd on
-
