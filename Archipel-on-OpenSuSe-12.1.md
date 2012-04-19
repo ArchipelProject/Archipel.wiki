@@ -17,13 +17,13 @@ Create your self-signed certificates to /etc/ejabberd/ path  ( ejabberd.pem )
 root> openssl genrsa -out /etc/ejabberd/ejabberd.pem 1024
 root> openssl req -new -key /etc/ejabberd/ejabberd.pem -out /etc/ejabberd/ejabberd.csr
 
-apply permission
+## apply permission
 
 root> chown ejabberd:ejabberd  ejabberd.pem
 
 Apply the extra mods on ejabberd ( see the installation FAQ )
 
-register your admin account
+## register your admin account
 
 root> ejabberdctl register admin yourserver.domain.com password
 
@@ -31,6 +31,6 @@ start your ejabberd server
 
 root> service ejabberd start
 
-put ejabberd to autostart on boot
+## put ejabberd to autostart on boot
 
 root> chkconfig ejabberd on
