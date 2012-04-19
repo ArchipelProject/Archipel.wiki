@@ -8,6 +8,8 @@ You can  use _SuSeStudio_ to Build your Archipel Linux Distribuition and share.
 
 You will need to install 2 addtional repositories to your Yast configuration Manager
 
+![yast-repo](http://dl.dropbox.com/u/51607851/Archipel/archpell2.png)
+
 ![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
 
 ## To install 'ERLANG' from Yast add this REPO:
