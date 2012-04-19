@@ -8,7 +8,7 @@ You can  use SuSe Studio to Build your Archipel Linux Distribuition and share.
 
 http://download.opensuse.org/repositories/Education/openSUSE_12.1/
 
-To install **ejabberd  **add this REPO:
+## To install **ejabberd  **add this REPO:
 
 http://download.opensuse.org/repositories/server:/messaging/openSUSE_12.1/
 
