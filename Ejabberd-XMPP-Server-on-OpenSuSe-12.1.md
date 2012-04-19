@@ -14,8 +14,6 @@ Click on 'Add' Option
 
 ![yast](http://dl.dropbox.com/u/51607851/Archipel/yast3.png)
 
-![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
-
 ## To install 'ERLANG' from Yast add this REPO:
 
 http://download.opensuse.org/repositories/Education/openSUSE_12.1/
@@ -23,6 +21,10 @@ http://download.opensuse.org/repositories/Education/openSUSE_12.1/
 ## To install 'ejabberd' add this REPO:
 
 http://download.opensuse.org/repositories/server:/messaging/openSUSE_12.1/
+
+Ok your repos has benn added !
+
+![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
 
 ## Simple Use Yast to mark and install ejabberd
 
