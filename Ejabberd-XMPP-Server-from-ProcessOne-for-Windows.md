@@ -187,6 +187,3 @@ Now its time to prepare your Hypervisor nodes with Archipel Agents to communicat
 
 I hope you enjoy, see you folks!
 
-Next FAQ to do..
-
-- Install 'Archipel Gui' on Windows with Nginx with PHP.
