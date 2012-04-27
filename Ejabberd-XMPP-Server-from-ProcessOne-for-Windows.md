@@ -179,10 +179,14 @@ Now open your browser and go to url
 
 http://app.archipelproject.org
 
+Enter your admin and password with format above...
+
 ![app-archipel](http://dl.dropbox.com/u/75505198/archipel/app-archipel.png)
+
+Now its time to prepare your Hypervisor nodes with Archipel Agents to communicate with your new XMPP Server. (See Archipel Agent FAQs );
 
 I hope you enjoy, see you folks!
 
 Next FAQ to do..
 
-- Install Archipel Gui on Windows with Nginx with PHP.
+- Install 'Archipel Gui' on Windows with Nginx with PHP.
