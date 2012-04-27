@@ -12,7 +12,7 @@ http://www.process-one.net/en/news/article/new_ejabberd_windows_installer
 
 Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
 
-Example file[ejabberd.cfg](http://dl.dropbox.com/u/75505198/archipel/ejabberd.cfg)
+Example file:  [ejabberd.cfg](http://dl.dropbox.com/u/75505198/archipel/ejabberd.cfg)
 
 Running Installation ( NNF , next , next finish) 
 
