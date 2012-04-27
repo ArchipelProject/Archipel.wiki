@@ -116,7 +116,7 @@ root> ejabberdctl register admin yourserver.domain.com password
 
 ## put ejabberd to autostart on boot
 
-root> chkconfig ejabberd on
+Open Yast in console and go to option System -> Runlevel Services, and mark ejabberd to start on boot.
 
 ## Configuration
 When you are done, please continue to ejabberd configuration:
