@@ -16,6 +16,16 @@ Current version ( this FAQ ): ejabberd-2.1.10-windows-installer.exe
 
 ![installer](http://dl.dropbox.com/u/75505198/archipel/ejabberd-installer.png)
 
+Installation step-by-step
+
+step 01
+
+Selection your Language, (we recommend English).
+
+![install1](http://dl.dropbox.com/u/75505198/archipel/installer1.png)
+
+
+
 
 ## After install 
 
