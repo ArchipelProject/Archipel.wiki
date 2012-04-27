@@ -18,6 +18,7 @@ Then, follow these instructions:
 * Fedora-like (Fedora, CentOS, RHEL): [[Follow this link|Ejabberd: Preparing-Ejabberd (Fedora-like)]]
 * Gentoo-like : [[Follow this link|Installation: The Gentoo Way]]
 * Debian-like (Debian, Ubuntu): [[Follow this link|Ejabberd: Preparing Ejabberd (Debian Like)]]
+* Windows-like (XP,7,2000,2003,2008): [[Follow this link|https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Windows-Like)]]
 
 ## Archipel installation
 
@@ -45,4 +46,3 @@ Follow these link to continue the installation
 
 * [[Installation: Client]]
 * [[Installation: Agent]]
-
