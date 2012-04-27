@@ -137,7 +137,7 @@ Open the file on your favorite text editor ( like [notepad++](http://www.google.
 
 and see the instructions inside the file;
 
-Basically you will need to change the FQDN and the appointment of certificate file 'serve.pem'.
+Basically you will need to change the FQDN and the appointment of certificate file 'server.pem'.
 
 ![edit](http://dl.dropbox.com/u/75505198/archipel/edit-conf.png)
 
