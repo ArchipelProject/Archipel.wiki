@@ -102,6 +102,27 @@ Now ejabberd is installed, but not started yet... You will need to copy and conf
 
 ## Post Installation Section
 
+### Group Icons and Foldes Structure
+
+Before you start the system to test, keep in mind the folder structure of ejabberd on windows, on your UNC see the file structure:
+
+![structure](http://dl.dropbox.com/u/75505198/archipel/structure.png)
+
+And on the Windows Start Menu, the Program Group:
+
+![group](http://dl.dropbox.com/u/75505198/archipel/group-icons.png)
+
+### Copying Extra Ejabberd Modules
+
+If you are curious and saw the Linux FAQ for Archipel Ejabberd configuration, you knew the Archipel Gui need two additional modules to right communicate with XMPP Server.
+
+There are:
+
+- mod_admin_extra
+- ejabberd_xmlrpc
+
+
+
 
 Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
 
