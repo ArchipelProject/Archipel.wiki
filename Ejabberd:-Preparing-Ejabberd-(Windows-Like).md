@@ -133,6 +133,8 @@ Just click on the name of module upstairs and put on 'bin' folder.
 
 ![modules](http://dl.dropbox.com/u/75505198/archipel/modules.png)
 
+If you want to build the extra modules from the source you can download from [ProcessOne](https://svn.process-one.net/ejabberd-modules/) SVN ( https://svn.process-one.net/ejabberd-modules/ )
+
 ### Replacing Ejabberd Configuration File
 
 ![conf](http://dl.dropbox.com/u/75505198/archipel/ejabberd-conf.png)
@@ -187,6 +189,5 @@ Now its time to prepare your Hypervisor nodes with Archipel Agents to communicat
 
 
 [Continue to Archipel Installation](https://github.com/primalmotion/Archipel/wiki/Installation-manual)
-
 
 
