@@ -147,4 +147,15 @@ Now from the Windows Program Group, start the server.
 
 ![start](http://dl.dropbox.com/u/75505198/archipel/start.png)
 
+Your default browser will be opend with the sucessfully status page.
+
+![start-browser](http://dl.dropbox.com/u/75505198/archipel/start-browser.png)
+
+## Browser Admin Interface
+
+Ejabberd XMPP Server from ProcessOne comes with a nice admin interface.
+
+Click on the link '**admin interface**'
+
+
 
