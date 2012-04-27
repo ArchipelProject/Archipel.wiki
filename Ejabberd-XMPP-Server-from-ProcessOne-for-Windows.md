@@ -6,6 +6,10 @@ Now you can run a XMPP Server on Windows Hosts and have same funcionality of XMP
 
 ## Download Ejabberd for Windows on the Site from ProcessOne.
 
+This package is provide by XMPP masters from ProcessOne Company.
+
+Just download a package that runs on Windows XP/7/2000/2003/2008 version ( 32 bits and 64 bits )
+
 http://www.process-one.net/en/news/article/new_ejabberd_windows_installer
 
 ## After install 
