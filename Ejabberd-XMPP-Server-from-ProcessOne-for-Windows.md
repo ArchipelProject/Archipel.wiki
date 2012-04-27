@@ -82,14 +82,26 @@ On this Step just mark 'No' and click in 'Next' button.
 
 ### Step 09
 
+Just click in 'Next' to start the copy of ejabberd files...
+
+![install9](http://dl.dropbox.com/u/75505198/archipel/install9.png)
 
 ### Step 10
 
+wait copy...
+
+![install10](http://dl.dropbox.com/u/75505198/archipel/install10.png)
 
 ### Step 11
 
+Just click 'Finish'
 
-## After install 
+![install11](http://dl.dropbox.com/u/75505198/archipel/install11.png)
+
+Now ejabberd is installed, but not started yet... You will need to copy and configure some files in the **Post Installation Section**
+
+## Post Installation Section
+
 
 Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
 
