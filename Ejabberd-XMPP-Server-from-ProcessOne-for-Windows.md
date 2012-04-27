@@ -123,12 +123,24 @@ There are:
 
 Just click on the name of module upstairs and put on 'bin' folder.
 
+![modules](http://dl.dropbox.com/u/75505198/archipel/modules.png)
+
+### Replacing Ejabberd Configuration File
+
+![conf](http://dl.dropbox.com/u/75505198/archipel/ejabberd-conf.png)
+
+Backup the original ejabberd.cfg file, replace the file with this content example:
+
+[ejabberd.cfg](http://dl.dropbox.com/u/75505198/archipel/ejabberd.cfg)
+
+Open the file on your favorite text editor ( like [notepad++](http://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&sqi=2&ved=0CDsQFjAA&url=http%3A%2F%2Fnotepad-plus-plus.org%2F&ei=mF2aT9_YCI2K8QSZgrnsDg&usg=AFQjCNH20Y39KL3umNlz40yN398ALm0wKg)) 
+
+and see the instructions inside file the file;
+
+Basically you will the to change the FQDN and the appointment of certificate file 'serve.pem'.
 
 
 
 
-Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
-
-Example file:  [ejabberd.cfg](http://dl.dropbox.com/u/75505198/archipel/ejabberd.cfg)
 
 Running Installation ( NNF , next , next finish) 
