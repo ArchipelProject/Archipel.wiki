@@ -60,13 +60,16 @@ Click in 'Next' button...
 
 ### Step 06
 
-Set your 'admin' yourname of XMPP Server ( ejabberd)
+Set your 'admin' yourname of XMPP Server ( ejabberd), click in 'NEXT'
 
 ![install6](http://dl.dropbox.com/u/75505198/archipel/install6.png)
 
 
 ### Step 07
 
+Set the 'admin' password, click in 'NEXT'
+
+![install7](http://dl.dropbox.com/u/75505198/archipel/install7.png)
 
 ### Step 08
 
