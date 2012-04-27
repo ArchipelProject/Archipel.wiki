@@ -177,7 +177,7 @@ As you can see you have the webadmin to control your XMPP Server
 
 Now open your browser and go to url 
 
-http://app.archipelproject.org
+http://app.archipelproject.org  ( If you preffer you can download and install Gui on your own webServer like apache or iis. )
 
 Enter your admin and password with format above... ( adjust addresses to your enviroment)
 
