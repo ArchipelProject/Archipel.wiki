@@ -157,5 +157,17 @@ Ejabberd XMPP Server from ProcessOne comes with a nice admin interface.
 
 Click on the link '**admin interface**'
 
+Login as admin, but remember to put admin@FQDN
 
+![admin-login](http://dl.dropbox.com/u/75505198/archipel/admin-login.png)
+
+As you can see you have the webadmin to control your XMPP Server
+
+![web-view](http://dl.dropbox.com/u/75505198/archipel/web-ejabberd.png)
+
+I hope you enjoy, see you folks!
+
+Next FAQ to do..
+
+- Install Archipel Gui on Windows with Nginx with PHP.
 
