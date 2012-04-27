@@ -4,6 +4,12 @@
 
 Now you can run a XMPP Server on Windows Hosts and have same funcionality of XMPP for Linux.
 
+The Installation demo Enviroment
+
+Keep in mind: Server IP address 192.168.0.100,  FQDN ( xmpp.deepco.com.br )
+
+okay, lets go...
+
 ## Download Ejabberd for Windows on the Site from ProcessOne.
 
 This package is provide by XMPP masters from ProcessOne Company.
