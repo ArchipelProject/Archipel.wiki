@@ -73,6 +73,12 @@ Set the 'admin' password, click in 'NEXT'
 
 ### Step 08
 
+On this Step just mark 'No' and click in 'Next' button.
+
+( In this FAQ we dont see cluster configuration, but is perfectly possible to setup many XMPP Servers for fault tolerance with ejabberd for Windows, its a nice feature.)
+
+![install8](http://dl.dropbox.com/u/75505198/archipel/install8.png)
+
 
 ### Step 09
 
