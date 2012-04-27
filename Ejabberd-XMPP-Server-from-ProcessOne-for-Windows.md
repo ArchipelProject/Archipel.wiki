@@ -139,5 +139,5 @@ and see the instructions inside the file;
 
 Basically you will need to change the FQDN and the appointment of certificate file 'serve.pem'.
 
-
+![edit](http://dl.dropbox.com/u/75505198/archipel/edit-conf.png)
 
