@@ -22,7 +22,7 @@ Current version ( this FAQ ): ejabberd-2.1.10-windows-installer.exe
 
 ![installer](http://dl.dropbox.com/u/75505198/archipel/ejabberd-installer.png)
 
-Installation step-by-step
+# Installation step-by-step
 
 ### Step 01
 
