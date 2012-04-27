@@ -29,8 +29,7 @@ Ok your repos has benn added !
 
 ![Repos](http://dl.dropbox.com/u/51607851/Archipel/archpell1.png)
 
-## Simple Use Yast to mark and install ejabberd
-
+## Simple Use Yast to mark and install ejabberd, erlang
 
 
 ## Apply the extra mods on ejabberd ( see the installation FAQ )
@@ -42,6 +41,8 @@ After get the entire ejabberd-module repo:
 ## mod_admin_extra and ejabberd_xmlrpc
 
 Archipel needs the following Ejabberd modules to get working:
+
+From the repo ejabberd already come with this two modules, is not need to compile, but if you need follow:
 
 * mod_admin_extra (should be shipped with ejabberd package)
 * ejabberd_xmlrpc (this one is now optional)
@@ -84,7 +85,14 @@ Compile the ebin for the mod_admin_extra module:
 ```
 
 > You may have some warnings like ```Recompile: gen_mod,  gen_mod.erl:176: Warning: the regexp module is deprecated (will be removed in R15A); use the re module instead.```. It's okay.
-## Create your self-signed certificates
+
+## Create your self-signed certificate
+
+On ejabberd configuration file, you need to set the certificate for service authentication...
+
+On the link above have a nice and simple how-to to create certificate for ejabberd too.
+
+http://devsec.org/info/ssl-cert.html
 
 Go to 
 
