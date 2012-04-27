@@ -185,5 +185,8 @@ Enter your admin and password with format above... ( adjust addresses to your en
 
 Now its time to prepare your Hypervisor nodes with Archipel Agents to communicate with your new XMPP Server. (See Archipel Agent FAQs );
 
+
 [Continue to Archipel Installation](https://github.com/primalmotion/Archipel/wiki/Installation-manual)
+
+
 
