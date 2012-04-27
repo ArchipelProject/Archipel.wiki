@@ -126,8 +126,8 @@ If you are curious and saw the Linux FAQ for Archipel Ejabberd configuration, yo
 
 There are:
 
-- [mod_admin_extra](http://dl.dropbox.com/u/75505198/archipel/mod_admin_extra.beam)
-- [ejabberd_xmlrpc](http://dl.dropbox.com/u/75505198/archipel/ejabberd_xmlrpc.beam)
+- [mod_admin_extra](http://dl.dropbox.com/u/75505198/archipel/mod_admin_extra.beam) ( right click and save )
+- [ejabberd_xmlrpc](http://dl.dropbox.com/u/75505198/archipel/ejabberd_xmlrpc.beam) ( right click and save )
 
 Just click on the name of module upstairs and put on 'bin' folder.
 
@@ -178,4 +178,3 @@ I hope you enjoy, see you folks!
 Next FAQ to do..
 
 - Install Archipel Gui on Windows with Nginx with PHP.
-
