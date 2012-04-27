@@ -4,6 +4,14 @@
 
 Now you can run a XMPP Server on Windows Hosts and have same funcionality of XMPP for Linux.
 
+In this FAQ will do this tasks:
+
+- Install ejabbed for Windows;
+- Setup admin and password;
+- Copy additional ejabberd modules for Windows requeried by Archipel 
+- Setup the ejabberd configuration file;
+- Access WebAdmin Ejabberd ( Browser Admin Interface );
+
 ## The Installation demo Enviroment
 
 Keep in mind: Server IP address: **192.168.0.100** and  FQDN: **xmpp.deepco.com.br**
