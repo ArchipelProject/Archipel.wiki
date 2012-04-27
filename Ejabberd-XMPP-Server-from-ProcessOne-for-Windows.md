@@ -14,7 +14,7 @@ http://www.process-one.net/en/news/article/new_ejabberd_windows_installer
 
 Current version ( this FAQ ): ejabberd-2.1.10-windows-installer.exe
 
-![installer](http://dl.dropbox.com/u/75505198/archipel/ejabberd-2.1.10-windows-installer.exe)
+![installer](http://dl.dropbox.com/u/75505198/archipel/ejabberd-installer.png)
 
 
 ## After install 
