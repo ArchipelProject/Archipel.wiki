@@ -173,6 +173,14 @@ As you can see you have the webadmin to control your XMPP Server
 
 ![web-view](http://dl.dropbox.com/u/75505198/archipel/web-ejabberd.png)
 
+## Test your installation
+
+Now open your browser and go to url 
+
+http://app.archipelproject.org
+
+![app-archipel](http://dl.dropbox.com/u/75505198/archipel/app-archipel.png)
+
 I hope you enjoy, see you folks!
 
 Next FAQ to do..
