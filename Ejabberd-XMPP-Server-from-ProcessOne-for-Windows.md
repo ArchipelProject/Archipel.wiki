@@ -179,7 +179,7 @@ Now open your browser and go to url
 
 http://app.archipelproject.org
 
-Enter your admin and password with format above...
+Enter your admin and password with format above... ( adjust addresses to your enviroment)
 
 ![app-archipel](http://dl.dropbox.com/u/75505198/archipel/app-archipel.png)
 
