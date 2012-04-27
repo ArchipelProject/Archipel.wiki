@@ -141,3 +141,10 @@ Basically you will need to change the FQDN and the appointment of certificate fi
 
 ![edit](http://dl.dropbox.com/u/75505198/archipel/edit-conf.png)
 
+## Starting Ejabberd XMPP Server
+
+Now from the Windows Program Group, start the server.
+
+![start](http://dl.dropbox.com/u/75505198/archipel/start.png)
+
+
