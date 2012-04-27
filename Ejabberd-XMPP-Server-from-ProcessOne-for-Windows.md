@@ -18,7 +18,7 @@ Current version ( this FAQ ): ejabberd-2.1.10-windows-installer.exe
 
 Installation step-by-step
 
-step 01
+### Step 01
 
 Selection your Language, (we recommend English).
 
