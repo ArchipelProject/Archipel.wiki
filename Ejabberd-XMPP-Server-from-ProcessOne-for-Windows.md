@@ -135,12 +135,9 @@ Backup the original ejabberd.cfg file, replace the file with this content exampl
 
 Open the file on your favorite text editor ( like [notepad++](http://www.google.com.br/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&sqi=2&ved=0CDsQFjAA&url=http%3A%2F%2Fnotepad-plus-plus.org%2F&ei=mF2aT9_YCI2K8QSZgrnsDg&usg=AFQjCNH20Y39KL3umNlz40yN398ALm0wKg)) 
 
-and see the instructions inside file the file;
+and see the instructions inside the file;
 
-Basically you will the to change the FQDN and the appointment of certificate file 'serve.pem'.
-
-
+Basically you will need to change the FQDN and the appointment of certificate file 'serve.pem'.
 
 
 
-Running Installation ( NNF , next , next finish) 
