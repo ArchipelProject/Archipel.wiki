@@ -24,7 +24,40 @@ Selection your Language, (we recommend English).
 
 ![install1](http://dl.dropbox.com/u/75505198/archipel/installer1.png)
 
+### Step 02
 
+Just click 'Next'
+
+![install2](http://dl.dropbox.com/u/75505198/archipel/install2.png)
+
+### Step 03
+
+Accept the term, and 'Next'
+
+![install3](http://dl.dropbox.com/u/75505198/archipel/install3.png)
+
+### Step 04
+
+
+### Step 05
+
+
+### Step 06
+
+
+### Step 07
+
+
+### Step 08
+
+
+### Step 09
+
+
+### Step 10
+
+
+### Step 11
 
 
 ## After install 
