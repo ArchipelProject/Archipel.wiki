@@ -50,7 +50,7 @@ Set the path of installation, in our example we change to 'L:\ejabberd', click o
 
 ### Step 05
 
-Set your XMPP Server domain, in this example we set the full FQDN of Server 'xmpp.deepco.com.br', and we put this address in the Windows hosts file ( c:\windows\system32\drivers\etc\hosts).
+Set your XMPP Server domain, in this example we set the full FQDN of Server 'xmpp.deepco.com.br', and we put this address in the Windows hosts file ( c:\windows\system32\drivers\etc\hosts). You dont need to edit this file if you have a the server address in DNS Server already configured...
 
 ![hosts-file](http://dl.dropbox.com/u/75505198/archipel/hosts-file.png)
 
