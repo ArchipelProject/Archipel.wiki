@@ -112,14 +112,17 @@ And on the Windows Start Menu, the Program Group:
 
 ![group](http://dl.dropbox.com/u/75505198/archipel/group-icons.png)
 
-### Copying Extra Ejabberd Modules
+### Copying Extra Ejabberd Modules for Windows
 
 If you are curious and saw the Linux FAQ for Archipel Ejabberd configuration, you knew the Archipel Gui need two additional modules to right communicate with XMPP Server.
 
 There are:
 
-- mod_admin_extra
-- ejabberd_xmlrpc
+- [mod_admin_extra](http://dl.dropbox.com/u/75505198/archipel/mod_admin_extra.beam)
+- [ejabberd_xmlrpc](http://dl.dropbox.com/u/75505198/archipel/ejabberd_xmlrpc.beam)
+
+Just click on the name of module upstairs and put on 'bin' folder.
+
 
 
 
