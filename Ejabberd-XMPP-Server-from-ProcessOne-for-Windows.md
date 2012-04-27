@@ -12,6 +12,11 @@ Just download a package that runs on Windows XP/7/2000/2003/2008 version ( 32 bi
 
 http://www.process-one.net/en/news/article/new_ejabberd_windows_installer
 
+Current version ( this FAQ ): ejabberd-2.1.10-windows-installer.exe
+
+![installer](http://dl.dropbox.com/u/75505198/archipel/ejabberd-2.1.10-windows-installer.exe)
+
+
 ## After install 
 
 Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
@@ -19,4 +24,3 @@ Example of 'ejabberd.cfg'  file. ( instructions inside comments of file );
 Example file:  [ejabberd.cfg](http://dl.dropbox.com/u/75505198/archipel/ejabberd.cfg)
 
 Running Installation ( NNF , next , next finish) 
-
