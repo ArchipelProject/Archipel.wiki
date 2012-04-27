@@ -38,9 +38,19 @@ Accept the term, and 'Next'
 
 ### Step 04
 
+Set the path of installation, in our example we change to 'L:\ejabberd', click on 'Next'...
+
+![install4](http://dl.dropbox.com/u/75505198/archipel/install4.png)
 
 ### Step 05
 
+Set your XMPP Server domain, in this example we set the full FQDN of Server 'xmpp.deepco.com.br', and we put this address in the Windows hosts file ( c:\windows\system32\drivers\etc\hosts).
+
+![hosts-file](http://dl.dropbox.com/u/75505198/archipel/hosts-file.png)
+
+![install5](http://dl.dropbox.com/u/75505198/archipel/install5.png)
+
+Click in 'Next' button...
 
 ### Step 06
 
