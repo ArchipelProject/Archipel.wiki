@@ -32,9 +32,11 @@ Ok your repos has benn added !
 
 ## Apply the extra mods on ejabberd ( see the installation FAQ )
 
-Fisrt install 'subversion' from Yast
+NOTE: Ejabberd from OpenSUSE 12.1 repo that you added already comes with the extra modules need to archipel communication.
 
-After get the entire ejabberd-module repo:
+If you want to compile, follow...
+
+Fisrt install 'subversion' from Yast
 
 ## mod_admin_extra and ejabberd_xmlrpc
 
