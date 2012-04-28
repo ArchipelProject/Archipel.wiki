@@ -88,6 +88,8 @@ Compile the ebin for the mod_admin_extra module:
 
 ## Create your self-signed certificate
 
+Ejabberd from OpenSUSE 12.1 not have the server.pem or ejabberd.pem certificate file built-in.
+
 On ejabberd configuration file, you need to set the certificate for service authentication...
 
 On the link above have a nice and simple how-to to create certificate for ejabberd too.
@@ -104,7 +106,7 @@ root> openssl req -new -key /etc/ejabberd/ejabberd.pem -out /etc/ejabberd/ejabbe
 
 ## apply permission
 
-root> chown ejabberd:ejabberd  ejabberd.pem
+root> chown ejabberd:ejabberd  /etc/ejabberd/ejabberd.pem
 
 ## start your ejabberd server
 
