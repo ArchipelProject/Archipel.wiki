@@ -8,7 +8,7 @@ Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANS
 
 You have two options to setup your enviroment:
 
-* [PXE Boot How-To Linux Like]("https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-(Linux-Like)")
+* [PXE Boot How-To Linux Like]('https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-(Linux-Like)')
 * 
 
 
