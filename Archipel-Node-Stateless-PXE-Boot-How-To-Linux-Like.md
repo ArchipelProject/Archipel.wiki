@@ -1,6 +1,6 @@
 ![deploy linux](http://dl.dropbox.com/u/75505198/archipel/deply-by-linux.png)
 
-Note: FAQ in development. ( Want help ? Edit this file )
+Note: Page in progress. ( Want help ? Edit this file )
 
 ### Boot PXE demo:
 
@@ -41,7 +41,7 @@ You have 03 options to mount a remote root file system:
 
 ### Configure PXE Settings
 
-in construction...
+Note: Page in progress. ( Want help ? Edit this file )
 
 ```bash
 DEFAULT menu.c32
@@ -76,4 +76,4 @@ LABEL local
 ## Network shares
 In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
 
-( FAQ in construction... )
+Note: Page in progress. ( Want help ? Edit this file )
