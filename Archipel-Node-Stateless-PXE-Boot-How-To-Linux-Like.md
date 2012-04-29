@@ -1,1 +1,3 @@
+![deploy linux](http://dl.dropbox.com/u/75505198/archipel/deply-by-linux.png)
+
 to be continued...
