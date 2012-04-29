@@ -1,5 +1,7 @@
 ![deploy-windows](http://dl.dropbox.com/u/75505198/archipel/deply-by-windows.png)
 
+Note: FAQ in development. ( Want help ? Edit this file )
+
 # Introduction
 
 To boot your Servers by PXE with ANSOS you will need:
