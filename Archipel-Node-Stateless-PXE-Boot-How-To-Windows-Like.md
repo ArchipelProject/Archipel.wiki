@@ -24,10 +24,10 @@ To boot your Servers by PXE with ANSOS you will need:
 
 In Windows you have two ways to do that
 
-* Use a bundle package with all components include like dhcp, tftp and pxe files.
+* Use a bundle tftp32/64 with all components include like dhcp, tftp and pxe files.
 * Use a dhcp, tftp and pxe from Windows Components ( applies to Windows 2003, 2008 )
 
-## From Bundle Package tftp32/64 
+## From Bundle tftp32/64 
 
 Download the package opensource from http://tftpd32.jounin.net/
 
@@ -43,7 +43,7 @@ Configure options, follow the screenshots:
 
 ![tftp2](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle2.png)![tftp3](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle3.png)
 
-### Configure DHCP Server ( bundle package tftp32 or tftp64 )
+### Configure DHCP Server ( bundle tftp32 or tftp64 )
 
 ![tftp4](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle4.png)
 
@@ -62,14 +62,14 @@ Configure the options:
 
 ### Configure DHCP Server ( Windows Components )
 
-Note: If you choose use the bundle package, this step is not necessary, skip to TFTP Server configuration;
+Note: If you choose use the bundle, this step is not necessary, skip to TFTP Server configuration;
 
 ( in construction ...  )
 
 
 ## Configure TFTP Server
 
-### Configure TFTP Server ( bundle package tftp32 or tftp64 )
+### Configure TFTP Server ( bundle tftp32 or tftp64 )
 
 On the root installation directory of tftp, you need have this files and create some folders:
 
