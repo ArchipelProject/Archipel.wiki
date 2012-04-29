@@ -1,0 +1,1 @@
+![Etherboot](http://rom-o-matic.net/images/etherboot_project_logo.png)
