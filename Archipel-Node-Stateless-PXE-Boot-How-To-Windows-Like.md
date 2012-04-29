@@ -59,7 +59,13 @@ Configure the options:
 * Mark bind dhcp address: to your internal interface will talk with ANSOS node servers.
 
 
+
 ### Configure DHCP Server ( Windows Components )
+
+Note: You you choose to use bundle package, this step is not necessary, skip to TFTP Server configuration;
+
+( in construction ...  )
+
 
 ### Configure TFTP Server
 
