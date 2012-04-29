@@ -78,8 +78,8 @@ On the root installation directory of tftp, you need have this files and create 
 * [memdisk](http://dl.dropbox.com/u/75505198/archipel/memdisk) ( right click, save as )
 * create a subfolder `pxelinux.cfg`
 * create a subfolder `images\ansos`
-* initrd from ANSOS - `initramfs-2.6.32-220.4.2.el6.x86_64.img` put on subfolder `images\ansos` 
-* Vmlinuz from ANSOS - ` vmlinuz-2.6.32-220.4.2.el6.x86_64` put on subfolder `images\ansos` 
+* initrd from ANSOS ISO - `initramfs-2.6.32-220.4.2.el6.x86_64.img` put on subfolder `images\ansos` 
+* Vmlinuz from ANSOS ISO - ` vmlinuz-2.6.32-220.4.2.el6.x86_64` put on subfolder `images\ansos` 
 
 Your tftp directory should be like this:
 
