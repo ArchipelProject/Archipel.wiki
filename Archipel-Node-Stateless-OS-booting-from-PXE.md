@@ -38,8 +38,6 @@ You have two options to setup your enviroment:
 * [PXE Boot How-To Windows Like](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Windows-Like)
 
 
-Document in development...
-
 ### Cool Links
 
 * http://blog.backblaze.com/2009/09/01/petabytes-on-a-budget-how-to-build-cheap-cloud-storage/
