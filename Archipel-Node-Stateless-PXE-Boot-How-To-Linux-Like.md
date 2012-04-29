@@ -37,13 +37,22 @@ menu color tabmsg  	40;37	#88888888 #00000000 none
 menu color sel  	1;37;42	#ffffffff #ff808080 none
 menu color unsel  	1;40;32	#ff00ff00 #00000000 none
 
-# Archipel Boot PXE
-LABEL Archipel Boot PXE
-MENU  Archipel Boot PXE
+MENU TITLE Archipel - The Realtime Orchestrator
+
+# ANSOS Boot PXE
+LABEL ANSOS Boot PXE
+MENU  ANSOS Boot PXE
 LINUX memdisk
 KERNEL vmlinuz-2.6.32-220.4.2.el6.x86_64
 APPEND append initrd=initramfs-2.6.32-220.4.2.el6.x86_64.img vmlinuz0 root=live:CDLABEL=archipel-node-image rootfstype=auto ro liveimg nomodeset check rootflags=ro crashkernel=512-2G:64M,2G-:128M elevator=deadline install quiet rd_NO_LVM stateless=1 rhgb rd_NO_LUKS rd_NO_MD rd_NO_DM BOOTIF=eth0 ip=dhcp hostname=node1 ARCHIPEL_MOUNT_ADDRESS=//ip_smb_server/stateless ARCHIPEL_MOUNT_OPTIONS=user=username,password=password 
+menu separator
 
+# Option to Memory Test
+LABEL Memory Test
+MENU  Memory Test
+LINUX memdisk initrd=imagens/memoria/initrd
+KERNEL imagens/memoria/memtest
+APPEND iso
 
 LABEL local
         MENU LABEL Boot Disco Local
