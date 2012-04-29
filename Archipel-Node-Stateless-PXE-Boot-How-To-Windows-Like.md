@@ -50,7 +50,7 @@ Configure options, follow the screenshots:
 Configure the options:
 
 * IP pool starting address:  `put the initial IP address of wished dhcp range, ex. 192.168.0.200`
-* Size of pool: `put the number of you want ANSOS nodes, example 20, the pool range will be 192.168.0.200-192.168.0.220`
+* Size of pool: `put the number of you want ANSOS nodes, example 10, the pool range will be 192.168.0.200-192.168.0.210`
 * Boot file: `pxelinux.0` `( this file is available [here](http://dl.dropbox.com/u/75505198/archipel/pxelinux.0) )`
 * WINS/DNS Server: `set your internal dns server`
 * Default router: `set your default gateway, ex. your firewall.`
