@@ -2,7 +2,7 @@
 
 Note: Page in progress. ( Want help ? Edit this file )
 
-### Boot PXE demo:
+### ANSOS Boot PXE demo:
 
 ![boot-anim](http://dl.dropbox.com/u/75505198/archipel/boot-pxe.gif)
 
