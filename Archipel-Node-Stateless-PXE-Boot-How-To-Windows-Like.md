@@ -30,12 +30,6 @@ LABEL local
 
 ```
 
-Boot options per host
-
-
-
-## Fix DHCP Leases
-
 ## TFT Server
 
 * initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
