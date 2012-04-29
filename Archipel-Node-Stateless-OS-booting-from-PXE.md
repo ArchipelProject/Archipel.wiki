@@ -18,6 +18,14 @@ No matter what type of server you have for your project with the Archipel, use A
 
 See the requirements FAQ for the minimum hardware to run ANSOS.
 
+### Open Compute Enviroment
+
+A very interesting project that you can join the ANSOS and Archipel is OpenCompute.org, this is a new and more economically feasible for the assembly of a datacenter.
+
+![open-compute](http://dl.dropbox.com/u/75505198/archipel/opencompute.png)
+
+* See http://opencompute.org/
+
 ## Overview
 
 ![overview](http://dl.dropbox.com/u/75505198/archipel/overview.png)
