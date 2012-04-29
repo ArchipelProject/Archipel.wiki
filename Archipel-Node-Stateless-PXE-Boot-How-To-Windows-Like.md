@@ -62,7 +62,7 @@ Configure the options:
 
 ### Configure DHCP Server ( Windows Components )
 
-Note: You you choose to use bundle package, this step is not necessary, skip to TFTP Server configuration;
+Note: If you choose use the bundle package, this step is not necessary, skip to TFTP Server configuration;
 
 ( in construction ...  )
 
