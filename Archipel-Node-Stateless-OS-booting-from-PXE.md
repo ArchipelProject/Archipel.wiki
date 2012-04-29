@@ -4,11 +4,15 @@ Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANS
 
 ![no-devices](http://dl.dropbox.com/u/75505198/archipel/no-devices.png)
 
-# Servers Deployment Options
+## Overview
+
+![overview](http://dl.dropbox.com/u/75505198/archipel/overview.png)
+
+## Servers Deployment Options
 
 ![Servers-options](http://dl.dropbox.com/u/75505198/archipel/servers-options.png)
 
-# Choosing PXE Platform
+### Choosing PXE Platform
 
 You have two options to setup your enviroment:
 
