@@ -18,6 +18,7 @@ You have two options to setup your enviroment:
 
 Document in development...
 
-### Links
+### Cool Links
 
+http://blog.backblaze.com/2009/09/01/petabytes-on-a-budget-how-to-build-cheap-cloud-storage/
 http://www.caringo.com/products/CAStor.html
