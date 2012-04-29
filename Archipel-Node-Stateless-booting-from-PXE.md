@@ -4,6 +4,8 @@ Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANS
 
 ![no-devices](http://dl.dropbox.com/u/75505198/archipel/no-devices.png)
 
+# Choosing PXE Platform
+
 You have two options to setup your enviroment:
 
 * PXE Server How-To Infra-Structure in Linux-like
