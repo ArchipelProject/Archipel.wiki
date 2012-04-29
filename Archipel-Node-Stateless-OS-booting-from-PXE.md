@@ -8,7 +8,7 @@ Yes, the servers that will run the Hypervisor with ANSOS need not have hard disk
 
 ## Servers Deployment Options
 
-No matter what type of server you have for your project with the Archipel, use ANSOS as Hypervisor allows you to use a range of server options without the need they have hard drives. The servers need to have at least one network card compatible with pxe boot.
+No matter what type of server you have for your project with the Archipel, use ANSOS as Hypervisor allows you to use a range of server options without the need they have hard drives and cd-roms or dvd-roms. The servers need to have at least one network card compatible with pxe boot.
 
 ![Servers-options](http://dl.dropbox.com/u/75505198/archipel/servers-options.png)
 
