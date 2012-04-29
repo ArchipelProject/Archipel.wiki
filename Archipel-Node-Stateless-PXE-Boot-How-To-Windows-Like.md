@@ -20,14 +20,14 @@ To boot your Servers by PXE with ANSOS you will need:
 * Configure PXE Settings
 * Configure mount point to ANSOS per host settings ( host identification and VM Guests archives )
 
-## Configurations
+# Configurations
 
 In Windows you have two ways to do that
 
 * Use a bundle package with all components include like dhcp, tftp and pxe files.
 * Use a dhcp, tftp and pxe from Windows Components ( applies to Windows 2003, 2008 )
 
-### From Bundle Package tftp32/64 
+## From Bundle Package tftp32/64 
 
 Download the package opensource from http://tftpd32.jounin.net/
 
@@ -67,14 +67,14 @@ Note: If you choose use the bundle package, this step is not necessary, skip to 
 ( in construction ...  )
 
 
-### Configure TFTP Server
+## Configure TFTP Server
 
 * initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
 * Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64
 
-### Define your ANSOS remote rootfs
+## Define your ANSOS remote rootfs
 
-APPEND Options for rootfs
+### Appending Options for rootfs
 
 You have 03 options to mount a remote root file system:
 
