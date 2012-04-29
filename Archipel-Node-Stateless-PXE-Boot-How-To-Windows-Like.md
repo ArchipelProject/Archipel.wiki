@@ -2,6 +2,10 @@
 
 Note: FAQ in development. ( Want help ? Edit this file )
 
+Screenshot: PXE Menu Boot
+
+![boot2](http://dl.dropbox.com/u/75505198/archipel/boot2.png)
+
 # Introduction
 
 To boot your Servers by PXE with ANSOS you will need:
