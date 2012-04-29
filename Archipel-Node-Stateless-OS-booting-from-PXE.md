@@ -16,7 +16,7 @@ No matter what type of server you have for your project with the Archipel, use A
 * Open Compute Servers
 * any other...
 
-See the requirement FAQ for the minimum hardware to run ANSOS.
+See the requirements FAQ for the minimum hardware to run ANSOS.
 
 ## Overview
 
