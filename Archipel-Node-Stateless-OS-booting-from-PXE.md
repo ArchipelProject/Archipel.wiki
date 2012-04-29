@@ -36,6 +36,4 @@ Document in development...
 
 * http://blog.backblaze.com/2009/09/01/petabytes-on-a-budget-how-to-build-cheap-cloud-storage/
 
-* http://www.caringo.com/products/CAStor.html
-
 * http://opencompute.org/
