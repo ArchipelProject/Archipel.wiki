@@ -9,14 +9,16 @@ To boot your Servers by PXE with ANSOS you will need:
 * Configure PXE Settings
 * Configure mount point to per host ANSO settings
 
-## Configure DHCP Server
+## Configurations
 
-## Configure TFTP Server
+### Configure DHCP Server
+
+### Configure TFTP Server
 
 * initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
 * Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64
 
-## Configure PXE Settings
+### Configure PXE Settings
 
 in construction...
 
