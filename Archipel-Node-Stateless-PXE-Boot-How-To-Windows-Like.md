@@ -100,7 +100,7 @@ You have 03 options to mount a remote root file system:
 
 ### Configure PXE Settings
 
-Inside the pxelinux.cfg folder on tftp32/64, create a file called `default` then copy and paste:
+Inside the pxelinux.cfg folder on tftp32/64, create a file called `default` then copy and paste the menu code on  the box above. 
 
 obs: some values must be set, you will see how to on section: `Configure mount point to ANSOS per host settings` on this FAQ.
 
