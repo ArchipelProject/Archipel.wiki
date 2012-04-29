@@ -2,7 +2,7 @@
 
 Note: FAQ in development. ( Want help ? Edit this file )
 
-# Boot PXE Animation:
+#@ Boot PXE demo:
 
 ![boot-anim](http://dl.dropbox.com/u/75505198/archipel/boot-pxe.gif)
 
