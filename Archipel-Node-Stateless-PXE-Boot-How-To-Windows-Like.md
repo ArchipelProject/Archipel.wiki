@@ -153,7 +153,7 @@ Inside this folder, create the subfolders
 
 ![folders](http://dl.dropbox.com/u/75505198/archipel/share-folders.png)
 
-and put the file [archipel-mount-post](http://dl.dropbox.com/u/75505198/archipel/archipel-mount-post) on `script` subfolder. ( edit the file to your needs ).
+and put the file [archipel-mount-post](http://dl.dropbox.com/u/75505198/archipel/archipel-mount-post) on `scripts` subfolder. ( edit the file to your needs ).
 
 ```
 #!/bin/bash
