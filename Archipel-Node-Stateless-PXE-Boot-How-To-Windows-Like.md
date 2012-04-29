@@ -141,6 +141,11 @@ LABEL local
 ### Configure mount point to ANSOS per host settings
 
 ## Network shares
+
 In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
 
-( FAQ in construction... )
+You can create this Share on the same Windows server that you install the TFTP, DHCP Servers.Dont forget to set a exclusive user and password to ANSOS mount the share automatically.
+
+To more detail about the setting per host, open the [FAQ](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
+
+...
