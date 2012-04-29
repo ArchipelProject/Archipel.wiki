@@ -22,7 +22,22 @@ To boot your Servers by PXE with ANSOS you will need:
 
 ## Configurations
 
-### Configure DHCP Server
+In Windows you have two ways to do that
+
+* Use a bundle package with all components include like dhcp, tftp and pxe files.
+* Use a dhcp, tftp and pxe from Windows Components ( applies to Windows 2003, 2008 )
+
+### From Bundle Package tftp32/64 
+
+Download and install the package opensource from http://tftpd32.jounin.net/
+
+Choose 32 or 64 bits:  tftpd__ standard edition (installer)
+
+Install
+
+### Configure DHCP Server ( bundle package tftp32 or tftp64 )
+
+### Configure DHCP Server ( Windows Components )
 
 ### Configure TFTP Server
 
