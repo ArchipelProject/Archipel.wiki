@@ -142,9 +142,17 @@ LABEL local
 
 ## Network shares
 
-In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
+In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share. So first of all, create a folder on a server named `stateless`:
+
+Inside this folder, create the subfolders 
+
+![folders](http://dl.dropbox.com/u/75505198/archipel/share-folders.png)
+
+and put the file [archipel-mount-post](http://dl.dropbox.com/u/75505198/archipel/archipel-mount-post) on `script` subfolder.
 
 You can create this Share on the same Windows server that you install the TFTP, DHCP Servers.Dont forget to set a exclusive user and password to ANSOS mount the share automatically.
+
+[archipel-mount-post](http://dl.dropbox.com/u/75505198/archipel/archipel-mount-post)
 
 To more detail about the setting per host, open the [FAQ](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
 
