@@ -1,5 +1,9 @@
 ![deploy linux](http://dl.dropbox.com/u/75505198/archipel/deply-by-linux.png)
 
+Screenshot: PXE Menu Boot
+
+![boot2](http://dl.dropbox.com/u/75505198/archipel/boot2.png)
+
 Note: FAQ in development. ( Want help ? Edit this file )
 
 # Introduction
