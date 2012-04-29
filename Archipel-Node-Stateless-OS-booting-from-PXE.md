@@ -10,6 +10,12 @@ No matter what type of server you have for your project with the Archipel, use A
 
 ![Servers-options](http://dl.dropbox.com/u/75505198/archipel/servers-options.png)
 
+* Commodity Servers
+* Slim Servers
+* Blade Server
+*
+
+
 ## Overview
 
 ![overview](http://dl.dropbox.com/u/75505198/archipel/overview.png)
