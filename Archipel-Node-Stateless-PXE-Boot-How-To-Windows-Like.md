@@ -29,11 +29,22 @@ In Windows you have two ways to do that
 
 ### From Bundle Package tftp32/64 
 
-Download and install the package opensource from http://tftpd32.jounin.net/
+Download the package opensource from http://tftpd32.jounin.net/
 
 Choose 32 or 64 bits:  tftpd__ standard edition (installer)
 
-Install
+Select a directory and Install the package.
+
+Open TFTP Admin Interface
+
+![tftp-admin](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle1.png)
+
+Configure options, follow the screenshots:
+
+![tftp2](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle2.png)![tftp3](http://dl.dropbox.com/u/75505198/archipel/tfpd-bundle3.png)
+
+
+
 
 ### Configure DHCP Server ( bundle package tftp32 or tftp64 )
 
