@@ -12,9 +12,11 @@ No matter what type of server you have for your project with the Archipel, use A
 
 * Commodity Servers
 * Slim Servers
-* Blade Server
-*
+* Blade Servers
+* Open Compute Servers
+* any other...
 
+See the requirement FAQ for the minimum hardware to run ANSOS.
 
 ## Overview
 
