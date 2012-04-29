@@ -7,7 +7,7 @@ To boot your Servers by PXE with ANSOS you will need:
 * Configure a DHCP Server
 * Configure a TFTP Server
 * Configure PXE Settings
-* Configure mount point to per host ANSO settings
+* Configure mount point to ANSOS per host settings
 
 ## Configurations
 
@@ -50,6 +50,6 @@ LABEL local
 
 ```
 
-### Configure mount point to per host ANSO settings
+### Configure mount point to ANSOS per host settings
 
 ( FAQ in construction... )
