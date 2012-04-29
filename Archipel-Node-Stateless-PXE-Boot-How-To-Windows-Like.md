@@ -52,4 +52,7 @@ LABEL local
 
 ### Configure mount point to ANSOS per host settings
 
+## Network shares
+In order to store data, and be able to conserve information across reboot, AN needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
+
 ( FAQ in construction... )
