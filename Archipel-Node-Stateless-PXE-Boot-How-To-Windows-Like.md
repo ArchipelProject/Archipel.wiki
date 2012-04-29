@@ -100,7 +100,15 @@ You have 03 options to mount a remote root file system:
 
 ### Configure PXE Settings
 
-in construction...
+Inside the pxelinux.cfg folder on tftp32/64, create a file called `default` then copy and paste:
+
+obs: some values must be set, you will see how to on section: `Configure mount point to ANSOS per host settings` on this FAQ.
+
+* hostname=node1
+* ARCHIPEL_MOUNT_ADDRESS=//ip_smb_server/stateless 
+* ARCHIPEL_MOUNT_OPTIONS=user=username,password=password
+
+
 
 ```bash
 DEFAULT menu.c32
