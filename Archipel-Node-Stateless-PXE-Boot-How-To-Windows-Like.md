@@ -41,7 +41,7 @@ LABEL local
 
 ```
 
-## TFT Server
+## TFTP Server
 
 * initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
 * Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64
