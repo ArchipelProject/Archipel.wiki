@@ -75,6 +75,7 @@ On the root installation directory of tftp, you need have this files and create 
 
 * [pxelinux.0](http://dl.dropbox.com/u/75505198/archipel/pxelinux.0) ( right click, save as )
 * [menu.c32](http://dl.dropbox.com/u/75505198/archipel/menu.c32) ( right click, save as )
+* [memdisk](
 * create a subfolder `pxelinux.cfg`
 * create a subfolder `images\ansos`
 * initrd from ANSOS - `initramfs-2.6.32-220.4.2.el6.x86_64.img` put on subfolder `images\ansos` 
