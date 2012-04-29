@@ -81,6 +81,9 @@ On the root installation directory of tftp, you need have this files and create 
 * initrd from ANSOS - `initramfs-2.6.32-220.4.2.el6.x86_64.img` put on subfolder `images\ansos` 
 * Vmlinuz from ANSOS - ` vmlinuz-2.6.32-220.4.2.el6.x86_64` put on subfolder `images\ansos` 
 
+Your tftp directory should be like this:
+
+![tftp-dir](http://dl.dropbox.com/u/75505198/archipel/tftp-dir.png)
 
 ### Configure TFTP Server ( Windows Components )
 
