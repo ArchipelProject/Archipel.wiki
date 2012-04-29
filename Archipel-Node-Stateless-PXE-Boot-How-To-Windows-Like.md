@@ -1,8 +1,10 @@
 ![deploy-windows](http://dl.dropbox.com/u/75505198/archipel/deply-by-windows.png)
 
-![boot-anim](http://dl.dropbox.com/u/75505198/archipel/boot-pxe.gif)
-
 Note: FAQ in development. ( Want help ? Edit this file )
+
+# Boot PXE Animation:
+
+![boot-anim](http://dl.dropbox.com/u/75505198/archipel/boot-pxe.gif)
 
 Screenshot: PXE Menu Boot
 
