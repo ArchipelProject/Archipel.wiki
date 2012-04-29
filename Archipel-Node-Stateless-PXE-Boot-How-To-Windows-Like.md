@@ -1,3 +1,5 @@
+![deploy-windows](http://dl.dropbox.com/u/75505198/archipel/deply-by-windows.png)
+
 ## Setting DHCP Server
 
 ## Setting PXE Menu
