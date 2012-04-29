@@ -16,8 +16,8 @@ To boot your Servers by PXE with ANSOS you will need:
 
 * Configure a DHCP Server
 * Configure a TFTP Server
-* Configure PXE Settings
 * Define your ANSOS remote rootfs
+* Configure PXE Settings
 * Configure mount point to ANSOS per host settings ( host identification and VM Guests archives )
 
 ## Configurations
@@ -28,6 +28,16 @@ To boot your Servers by PXE with ANSOS you will need:
 
 * initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
 * Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64
+
+### Define your ANSOS remote rootfs
+
+APPEND Options for rootfs
+
+You have 03 options to mount a remote root file system:
+
+* smb shares mount point
+* iscsi
+* nfs
 
 ### Configure PXE Settings
 
@@ -60,17 +70,6 @@ LABEL local
 
 
 ```
-
-### Define your ANSOS remote rootfs
-
-APPEND Options for rootfs
-
-You have 03 options to mount a remote root file system:
-
-* smb shares mount point
-* iscsi
-* nfs
-
 
 ### Configure mount point to ANSOS per host settings
 
