@@ -155,6 +155,15 @@ Inside this folder, create the subfolders
 
 and put the file [archipel-mount-post](http://dl.dropbox.com/u/75505198/archipel/archipel-mount-post) on `script` subfolder. ( edit the file to your needs ).
 
+```
+#!/bin/bash
+echo "IP.IP.IP.IP xmpp_host.domain.com" >> /etc/hosts
+REMOTE_FS="//your_smb_server/vms"
+if [[ ! -n $(mount | grep "$REMOTE_FS") ]]; then
+    mount -t cifs -o password=root $REMOTE_FS /vm
+fi
+```
+
 You can create this Share on the same Windows server that you install the TFTP, DHCP Servers.Dont forget to set a exclusive user and password to ANSOS mount the share automatically.
 
 To more detail about the setting per host, open the [FAQ](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
