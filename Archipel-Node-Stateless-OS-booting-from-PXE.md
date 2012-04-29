@@ -32,6 +32,10 @@ A very interesting project that you can join the ANSOS and Archipel is OpenCompu
 
 ![overview](http://dl.dropbox.com/u/75505198/archipel/overview.png)
 
+To more details about architecture e concepts of Archipel Enviroment read this FAQ:
+
+[Architecture & Concepts](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts)
+
 ### Choosing PXE Platform
 
 You have two options to setup your enviroment:
