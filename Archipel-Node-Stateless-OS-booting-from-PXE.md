@@ -2,7 +2,7 @@
 
 Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANSOS) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use.
 
-![no-devices](http://dl.dropbox.com/u/75505198/archipel/no-devices.png)
+![no-devices](http://dl.dropbox.com/u/75505198/archipel/no-devices_2.png)
 
 Yes, the servers that will run the Hypervisor with ANSOS need not have hard disks, thus allowing a greater flexibility of exchange servers and high availability. Nodes with ANSOS be responsible only for processing virtual machines. As you already know that virtuas machines are just files, they need not necessarily coexist in the same server hypervisor.
 
