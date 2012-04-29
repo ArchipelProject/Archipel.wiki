@@ -6,5 +6,7 @@ You have two options to setup your enviroment:
 
 * PXE Server How-To Infra-Structure in Linux-like
 * PXE Server How-to Infra-Structure in Windows-like
-.
+
+
+
 Document in development...
