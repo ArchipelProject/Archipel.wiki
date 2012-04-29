@@ -28,6 +28,12 @@ To boot your Servers by PXE with ANSOS you will need:
 
 in construction...
 
+### APPEND Options for /root
+
+* smb shares mount point
+* iscsi
+* nfs
+
 ```bash
 DEFAULT menu.c32
 PROMPT 0
