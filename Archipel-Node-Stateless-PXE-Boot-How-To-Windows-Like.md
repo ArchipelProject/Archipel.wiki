@@ -1,6 +1,6 @@
 ![deploy-windows](http://dl.dropbox.com/u/75505198/archipel/deply-by-windows.png)
 
-Note: FAQ in development. ( Want help ? Edit this file )
+Note: Page in progress. ( Want help ? Edit this file )
 
 ### Boot PXE demo:
 
@@ -87,11 +87,11 @@ Your tftp directory should be like this:
 
 ### Configure TFTP Server ( Windows Components )
 
-( in construction ...  )
+Note: Page in progress. ( Want help ? Edit this file )
 
 ## Define your ANSOS remote rootfs
 
-( in construction ...  )
+Note: Page in progress. ( Want help ? Edit this file )
 
 ### Appending Options for rootfs
 
@@ -101,7 +101,7 @@ You have 03 options to mount a remote root file system:
 * iscsi
 * nfs
 
-( in construction ...  )
+Note: Page in progress. ( Want help ? Edit this file )
 
 ### Configure PXE Settings
 
