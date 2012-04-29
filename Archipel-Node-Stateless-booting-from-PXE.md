@@ -8,8 +8,8 @@ Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANS
 
 You have two options to setup your enviroment:
 
-* PXE Server How-To Infra-Structure in Linux-like
-* PXE Server How-to Infra-Structure in Windows-like
+* PXE Server How-To Infra-Structure for ANSOS (Linux-like)
+* PXE Server How-to Infra-Structure for ANSOS (Windows-like)
 
 
 
