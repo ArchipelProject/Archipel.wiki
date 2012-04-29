@@ -13,6 +13,7 @@ To boot your Servers by PXE with ANSOS you will need:
 * Configure a DHCP Server
 * Configure a TFTP Server
 * Configure PXE Settings
+* Define your ANSOS remote rootfs
 * Configure mount point to ANSOS per host settings
 
 ## Configurations
@@ -27,12 +28,6 @@ To boot your Servers by PXE with ANSOS you will need:
 ### Configure PXE Settings
 
 in construction...
-
-### APPEND Options for /root
-
-* smb shares mount point
-* iscsi
-* nfs
 
 ```bash
 DEFAULT menu.c32
@@ -61,6 +56,17 @@ LABEL local
 
 
 ```
+
+### Define your ANSOS remote rootfs
+
+APPEND Options for rootfs
+
+You have 03 options to mount a remote root file system:
+
+* smb shares mount point
+* iscsi
+* nfs
+
 
 ### Configure mount point to ANSOS per host settings
 
