@@ -168,5 +168,5 @@ You can create this Share on the same Windows server that you install the TFTP, 
 
 To more detail about the setting per host, open the [Page](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
 
-Read more about the benefits of ANSOS via pxe boot.
+Read [more](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-OS-booting-from-PXE) about the benefits of ANSOS via pxe boot.
 ...
