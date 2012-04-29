@@ -1,5 +1,12 @@
 ![deploy-windows](http://dl.dropbox.com/u/75505198/archipel/deply-by-windows.png)
 
+To boot your Servers by PXE with ANSOS you will need:
+
+* Configure a DHCP Server
+* Configure a TFTP Server
+* Configure PXE Settings
+* Configure mount point to per host ANSO settings
+
 ## Setting DHCP Server
 
 ## Setting PXE Menu
