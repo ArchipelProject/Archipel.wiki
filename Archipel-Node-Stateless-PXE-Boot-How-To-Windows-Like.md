@@ -14,7 +14,7 @@ To boot your Servers by PXE with ANSOS you will need:
 * Configure a TFTP Server
 * Configure PXE Settings
 * Define your ANSOS remote rootfs
-* Configure mount point to ANSOS per host settings
+* Configure mount point to ANSOS per host settings ( host identification and VM Guests archives )
 
 ## Configurations
 
