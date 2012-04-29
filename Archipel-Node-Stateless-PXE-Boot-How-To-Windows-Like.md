@@ -87,8 +87,11 @@ Your tftp directory should be like this:
 
 ### Configure TFTP Server ( Windows Components )
 
+( in construction ...  )
 
 ## Define your ANSOS remote rootfs
+
+( in construction ...  )
 
 ### Appending Options for rootfs
 
@@ -97,6 +100,8 @@ You have 03 options to mount a remote root file system:
 * smb shares mount point
 * iscsi
 * nfs
+
+( in construction ...  )
 
 ### Configure PXE Settings
 
