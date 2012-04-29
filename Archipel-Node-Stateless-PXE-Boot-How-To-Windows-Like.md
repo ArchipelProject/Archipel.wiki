@@ -58,7 +58,7 @@ Configure the options:
 * Domain Name: `put the internal domain name of your network`
 * Mark bind dhcp address: `to your internal interface will talk with ANSOS node servers.`
 
-
+Start the services.
 
 ### Configure DHCP Server ( Windows Components )
 
