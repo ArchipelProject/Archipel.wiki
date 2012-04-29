@@ -166,6 +166,6 @@ fi
 
 You can create this Share on the same Windows server that you install the TFTP, DHCP Servers.Dont forget to set a exclusive user and password to ANSOS mount the share automatically.
 
-To more detail about the setting per host, open the [FAQ](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
+To more detail about the setting per host, open the [Page](https://github.com/primalmotion/Archipel/wiki/ANSOS:-Archipel-Node-Stateless-OS) on Generic Archipel Configuration section.
 
 ...
