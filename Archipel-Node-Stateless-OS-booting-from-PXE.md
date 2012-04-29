@@ -4,6 +4,8 @@ Archipel Node [Stateless](http://en.wikipedia.org/wiki/Stateless_server) OS (ANS
 
 ![no-devices](http://dl.dropbox.com/u/75505198/archipel/no-devices.png)
 
+Yes, the servers that will run the Hypervisor with ANSOS need not have hard disks, thus allowing a greater flexibility of exchange servers and high availability. Nodes with ANSOS be responsible only for processing virtual machines.
+
 ## Servers Deployment Options
 
 No matter what type of server you have for your project with the Archipel, use ANSOS as Hypervisor allows you to use a range of server options without the need they have hard drives. The servers need to have at least one network card compatible with pxe boot.
