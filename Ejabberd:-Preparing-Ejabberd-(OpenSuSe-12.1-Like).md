@@ -2,6 +2,10 @@
 
 Here is the steps to sucessfully install Ejabberd to running on OpenSuSe 12.1 linux distribuition.
 
+![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example.jpg)
+
+For more detail about architeture read this page.
+
 # Installing ejabberd from Public OpenSuSe 12.1 Repositories.
 
 You will need to install 2 addtional repositories to your Yast configuration Manager
