@@ -16,7 +16,7 @@ You need to add some modules in ejabberd (```mod_admin_extra``` and (OPTIONAL no
 Then, follow these instructions:
 
 * Fedora-like (Fedora, CentOS, RHEL): [[Follow this link|Ejabberd: Preparing-Ejabberd (Fedora-like)]]
-* Gentoo-like : [[Follow this link|Installation: The Gentoo Way]]
+* Gentoo-like : [[Follow this link|Ejabberd: Preparing Ejabberd (Gentoo Like)]]
 * Debian-like (Debian, Ubuntu): [[Follow this link|Ejabberd: Preparing Ejabberd (Debian Like)]]
 * OpenSUSE-like (11.4, 12.1): [[Follow this link|https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(OpenSuSe-12.1-Like)]]
 * Windows-like (XP,7,2000,2003,2008): [[Follow this link|https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Windows-Like)]]
