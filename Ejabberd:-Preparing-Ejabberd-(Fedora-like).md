@@ -1,4 +1,4 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![fedora](http://dl.dropbox.com/u/75505198/archipel/fedora-logo.jpg)
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png)![fedora](http://dl.dropbox.com/u/75505198/archipel/fedora-logo.jpg)
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
