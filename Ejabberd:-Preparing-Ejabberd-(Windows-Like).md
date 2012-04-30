@@ -1,5 +1,13 @@
 ![XMPP](http://dl.dropbox.com/u/75505198/archipel/xmmp-on-windows.png)
 
+Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
+
+Here is the steps to sucessfully install Ejabberd to running on Windows Operating System.
+
+![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-windows.jpg)
+
+For more detail about architeture and concepts read [this](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts) page.
+
 # Installing and configure Ejabberd XMPP Server from ProcessOne.
 
 Now you can run a XMPP Server on Windows Hosts and have same funcionality of XMPP for Linux.
@@ -189,5 +197,4 @@ Now its time to prepare your Hypervisor nodes with Archipel Agents to communicat
 
 
 [Continue to Archipel Installation](https://github.com/primalmotion/Archipel/wiki/Installation-manual)
-
 
