@@ -1,6 +1,12 @@
-## Install Ejabberd
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![opensuse](http://dl.dropbox.com/u/51607851/Archipel/fedora-logo.png)
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
+
+Here is the steps to sucessfully install Ejabberd to running on Fedora linux distribuition.
+
+![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-fedora.jpg)
+
+## Install Ejabberd
 
 If you're using Fedora, ejabberd is part of the standard repository. But if you are on CentOS/RHEL, you need first to add EPEL (Extra Packages for Enterprise Linux).
 
