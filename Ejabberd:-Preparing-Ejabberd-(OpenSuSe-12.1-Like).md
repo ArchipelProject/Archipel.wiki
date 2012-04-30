@@ -4,7 +4,7 @@ Here is the steps to sucessfully install Ejabberd to running on OpenSuSe 12.1 li
 
 ![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example.jpg)
 
-For more detail about architeture read this page.
+For more detail about architeture and concepts read [this](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts) page.
 
 # Installing ejabberd from Public OpenSuSe 12.1 Repositories.
 
