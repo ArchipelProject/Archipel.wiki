@@ -1,6 +1,8 @@
 Thanks for choosing Archipel and welcome to the installation manual!
 This page will explain how to install Archipel, from the nightly build or from the sources.
 
+![example-master](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-master.jpg)
+
 ## General tasks
 
 This part describes how to install needed stuff for Archipel.
