@@ -1,10 +1,12 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![opensuse](http://dl.dropbox.com/u/51607851/Archipel/fedora-logo.png)
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![fedora](http://dl.dropbox.com/u/75505198/archipel/fedora-logo.jpg)
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
 Here is the steps to sucessfully install Ejabberd to running on Fedora linux distribuition.
 
 ![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-fedora.jpg)
+
+For more detail about architeture and concepts read [this](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts) page.
 
 ## Install Ejabberd
 
