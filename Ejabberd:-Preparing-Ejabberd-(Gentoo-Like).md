@@ -8,6 +8,8 @@ Here is the steps to sucessfully install Ejabberd to running on Gentoo linux dis
 
 For more detail about architeture and concepts read [this](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts) page.
 
+# Installing ejabberd on Gentoo
+
 Getting Archipel running under Gentoo is a bit tricky, so I will post a C&P tutorial for you ;)
 
 First step: update Gentoo (you may save this as a bash script)
