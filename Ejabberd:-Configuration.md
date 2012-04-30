@@ -1,6 +1,6 @@
 # Preparing Ejabberd
 
-On Docs Pages of Archipel Project you have simple how-tos to prepare you Ejabberd XMPP Server on distros:
+On Docs Pages of Archipel Project we have simple how-tos to prepare you Ejabberd XMPP Server on distros:
 
 * [Ejabberd: Preparing Ejabberd (Debian Like)](https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Debian-Like))
 * [Ejabberd: Preparing Ejabberd (Fedora like)](https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Fedora-like))
