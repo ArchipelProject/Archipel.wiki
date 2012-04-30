@@ -1,4 +1,4 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![opensuse](http://dl.dropbox.com/u/51607851/Archipel/debianlogo.jpg)
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![debian](http://dl.dropbox.com/u/75505198/archipel/debian-logo.jpg)
 
 ## Install ejabberd
 
