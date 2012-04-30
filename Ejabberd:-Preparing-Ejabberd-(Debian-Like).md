@@ -2,7 +2,7 @@
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
-Here is the steps to sucessfully install Ejabberd to running on debian linux distribuition.
+Here is the steps to sucessfully install Ejabberd to running on debian (yes ubuntu is debian) linux distribuition.
 
 ![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-debian.jpg)
 
