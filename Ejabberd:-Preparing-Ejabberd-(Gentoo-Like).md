@@ -1,4 +1,4 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![opensuse](http://dl.dropbox.com/u/51607851/Archipel/gentoo-logo.jpg)
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![gentoo](http://dl.dropbox.com/u/75505198/archipel/gentoo-logo.jpg)
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
