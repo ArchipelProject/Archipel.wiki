@@ -1,3 +1,13 @@
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![opensuse](http://dl.dropbox.com/u/51607851/Archipel/gentoo-logo.jpg)
+
+Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
+
+Here is the steps to sucessfully install Ejabberd to running on Gentoo linux distribuition.
+
+![xmpp-example.jpg](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-gentoo.jpg)
+
+For more detail about architeture and concepts read [this](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts) page.
+
 Getting Archipel running under Gentoo is a bit tricky, so I will post a C&P tutorial for you ;)
 
 First step: update Gentoo (you may save this as a bash script)
