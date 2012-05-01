@@ -93,6 +93,8 @@ After sucessfull installation, you can run a ```archipel-test-xmppserver``` scri
 
 ![test2](http://dl.dropbox.com/u/75505198/archipel/agent-test2.jpg)
 
+The script performe 10 connection commands with your XMPP Server ( ejabberd ):
+
 ![test3](http://dl.dropbox.com/u/75505198/archipel/agent-test3.jpg)
 
 ## Update Archipel Agent
