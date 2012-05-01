@@ -228,3 +228,6 @@ now you can login into the fancy ejaberd webfrontend under http://FQDN:5280/admi
 
 
 Done, everything should work perfectly. Thanks to primalmotion and moobyFr for their big support. If you have any question, write to me: bastelfreak@bastelfreak.de
+
+> [[Continue Archipel installation|Installation manual]]
+
