@@ -38,6 +38,8 @@ To more details about architecture and concepts of Archipel Enviroment read this
 
 ### Choosing PXE Platform
 
+Note: Boot PXE applies only into a local Datacenter enviroment, because this method depends of local DHCP service.
+
 You have two options to setup your enviroment:
 
 * [PXE Boot How-To Linux Like](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Linux-Like)
