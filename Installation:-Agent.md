@@ -1,3 +1,5 @@
+![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png)
+
 This part will guide you through the installation of the agent.
 
 ## Prerequisites
