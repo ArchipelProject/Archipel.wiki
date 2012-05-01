@@ -85,6 +85,15 @@ The logs will be printed into ```/var/log/archipel/archipel.log```. To be comple
 
 You should see at least an entry like ```hypervisor@your.fqdn.com```
 
+### Testing communication
+
+After sucessfull installation, you can run a ```archipel-test-xmppserver``` script to performe some checks.
+
+![test1](http://dl.dropbox.com/u/75505198/archipel/agent-test.jpg)
+
+![test2](http://dl.dropbox.com/u/75505198/archipel/agent-test2.jpg)
+
+![test3](http://dl.dropbox.com/u/75505198/archipel/agent-test3.jpg)
 
 ## Update Archipel Agent
 
