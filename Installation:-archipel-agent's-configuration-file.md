@@ -106,10 +106,11 @@ module_loading_policy       = restrictive
 #
 [VCARD]
 orgname     = TrivialDev
+orgunit     = Dev
 userid      = contact@trivialdev.com
 locality    = Paris
 url         = http://archipelproject.org
-
+categories  = Archipel
 
 
 #
