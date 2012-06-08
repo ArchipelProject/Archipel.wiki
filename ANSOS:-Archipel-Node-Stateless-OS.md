@@ -19,7 +19,7 @@ Or you can [[Build it from source|ANSOS: Build]]
 You need an ejabberd server up and running, configured for [[Archipel|installation-manual]].
 
 ## Network shares
-In order to store data, and be able to conserve information across reboot, AN needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
+In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
 
 ```bash
 mkdir -p /stateless/{config,logs,qemu,lib,scripts}
@@ -187,7 +187,7 @@ libvirt_nw_filters_path                     = /etc/libvirt/nwfilter
 
 All the `@HOSTNAME@` occurrences will be replaced by the actual hostname of the hypervisor.
 
-> **NOTE:** The `[DEFAULT]` section **DO NOT** translate tokens like `@HOSTNAME@`. Do not use any token in it.
+> **NOTE:** The `[DEFAULT]` section **DOES NOT** translate tokens like `@HOSTNAME@`. Do not use any token in it.
 
 ## Specific Archipel configuration
 In addition to the general configuration file, you can create as many files as you have hypervisors. It will override the general options value. By default, you must define this file as `/stateless/config/archipel.HOSTNAME.conf`.
