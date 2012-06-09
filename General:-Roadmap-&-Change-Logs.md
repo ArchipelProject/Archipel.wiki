@@ -234,7 +234,7 @@ This page describe the roadmap of the project
     FIX: archipel-importvirtual that doesn't generate a XMPP password
     NEW: Add archipel-commandsbytags: allow to send chat commands to tagged entities
 
-## Beta 3.2 Change Log
+## Beta 3.2 MARS Change Log
 
 ### XMPP Bus (StropheCappuccino)
     FIX: Handle gently the case where LPCrashReporter is active if any
@@ -252,7 +252,7 @@ This page describe the roadmap of the project
 ### XMPPServer
     FIX: Bug preventing users to be displayed if user continue to use XMLRPC API mode.
 
-## Beta 3.1 Change Log
+## Beta 3.1 MARS Change Log
 
 ### XMPP Bus (StropheCappuccino)
     FIX: Bug preventing to properly decode archived objects from XMPP Storage.
@@ -274,7 +274,7 @@ This page describe the roadmap of the project
     NEW: It is possible to continue to use ejabberd-xmlrpc to get shared roster group working (temporary)
     NEW: Add a preference to use or not the GUI for SRG.
 
-## Beta 3 Change Log
+## Beta 3 MARS Change Log
 
 ### XMPP Bus (StropheCappuccino)
     FIX: Bug preventing to properly disconnect
@@ -375,7 +375,7 @@ This page describe the roadmap of the project
     NEW: add localize.py that allows to make differencial localization sync
 
 
-## Beta 2 Change Log
+## Beta 2 JUPITER Change Log
 
 ### XMPP:
     NEW: support for managing XMPP accounts
@@ -489,3 +489,7 @@ This page describe the roadmap of the project
 ### Groups:
     NEW: GroupManagement module displays VMs of itself and all of its sub group hierarchy
     NEW: Support for grouped live migration
+
+
+## Beta 1 SATURN 
+First Public Release
