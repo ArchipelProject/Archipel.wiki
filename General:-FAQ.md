@@ -73,3 +73,7 @@ Follow those 5 steps :
 * service archipel restart 
 
 It should work now.
+
+#### Snapshoting a disk is taking hours
+
+You need to change the cache mode of your drives to "None" in the virtual machine definition. This is mostly due to a bug in some version of Libvirt
