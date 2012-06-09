@@ -1,3 +1,4 @@
+
 This page describe the roadmap of the project
 
 # Version 1.0 _(in progress)_
@@ -12,11 +13,372 @@ This page describe the roadmap of the project
 
 # Betas
 
+## Beta 5 MOON Change Log
+
+### XMPP Bus (StropheCappuccino)
+    FIX: Tons of bugs on managing the roster pushes
+    NEW: Support for Affiliations management in TNPubsub
+    NEW: Support for Subscription management in TNPubsub
+
+### GUI Core
+    FIX: Dead keyboard shortcuts
+    FIX: Fix crash when using CMD+SHIFT+F or using menu 'Search Entity'. (crash 74)
+    FIX: Improve permission center performances
+    FIX: Lot of work on performances improvements
+    FIX: Module loading procedure has been cleaned for better performances
+    FIX: Problems with non coherent data in roster when using drag and drop
+    FIX: Reduce memory footprint by mutualizing shared images
+    FIX: Remove all duplicate stanza sending (increase overall responsivness)
+    FIX: Remove dead outlets
+    FIX: Support for TB storage size approximation
+    FIX: TNModule API has been cleaned for better performances
+    NEW: Add contextual menu on right click from roster
+    NEW: Add controls to ask/remove subscription
+    NEW: Allow to delete several contacts and / or groups at the same time
+    NEW: Display commit number in status bar
+    NEW: Display the namespace and the action in case of error
+    NEW: Fancy graphical effect while module are loading
+    NEW: Preference to choose the default scrollers style, overlay or legacy
+    NEW: Toolbar module are now completely full screen (hide roster)
+    NEW: Updated version of Cappuccino
+    NEW: Updated version of GrowlCappuccino
+    NEW: Updated version of LPKit
+    NEW: Updated version of StropheCappuccino
+    NEW: Updated version of TNKit
+    NEW: Updated version of VNCCappuccino
+
+
+### Agent Core
+    FIX: Dead thread block
+    FIX: Do not preconfigure if archipel.conf is already existing
+    FIX: Hypervisor status not updated when waking up virtual machines
+    FIX: Monster bug in hook unregistration API
+    NEW: Add a new hook triggered when all plugins are loaded
+    NEW: archipelcore.pubsub now supports managing affiliation
+    NEW: archipelcore.scriptutils to provides convenient methods to scripters
+    NEW: buildAgent can now build RPMs with support for dependencies
+    NEW: buildAgent has now --livecd option to build ANSOS
+    NEW: buildAgent has now a log file
+    NEW: buildAgent has now an option --uninstall to clean everything
+    NEW: Dynamic admin accounts support
+    NEW: Only propose to manage persistent domains
+    NEW: Support for multiple configuration files
+    NEW: Support for Stateless Node mode (see ANSOS)
+    NEW: Support for sync adding/retracting pubsub items
+  
+
+### Module AutoGroup
+    NEW: Allow auto grouping when using XML RPC API
+    NEW: Possible to create separate groups for hypervisors and VMs
+
+
+### Module Conference
+    FIX: Conference is now a fullscreen module
+    FIX: Fix a bug when double clicking on conference table. close #349, close #345, close #347
+
+
+### Module Controls
+    FIX: Better error handling
+    FIX: Live migration can sometimes fail for no reasons
+    NEW: Origin hypervisor will check some basic information about the destination to avoid failure
+    NEW: Support for SSH Based migration
+
+
+### Module Creation
+    FIX: Double click on VM in the list from an hypervisor selects it if already in roster. close #364
+    FIX: Fix crash when double clicking in an empty part of the vm table (crash #307)
+    FIX: Update <description/> tag when managing a virtual machine
+    FIX: VMs are sorted by name
+    NEW: Set DND status when cloning a vm
+
+
+### Module Definition
+    FIX: Improve support of Libvirt OS API in model
+    FIX: Use rtl8139 as default NIC model
+    NEW: Full support for character devices in the model
+    NEW: Preliminary support for using SPICE graphic devices
+    NEW: Support for Direct Kernel Booting in model
+    NEW: Support for full Libvirt Clock API in model
+    NEW: Support for full Libvirt Host Dev API in model
+    NEW: Support for HU keymap
+    NEW: Support for macvtap based nic
+    NEW: Support for per vm or per NIC bandwidth limitation
+    NEW: Support Libvirt Video API in model. close #406
+
+
+### Module Drives
+    NEW: Support for drives 'transient', 'shareable', 'readonly'
+    NEW: python-magic is now embedded right in the module to avoid building problems 
+
+
+### Module Health
+    NEW: Result of stats is now comptuped in a web worker (thread)
+    NEW: Display amount of shared memory
+    NEW: Log table is now more readable
+    FIX: Wrong units
+    FIX: Do not floor the value pushed in datasets. close #379
+  
+
+### Module Maps
+    FIX: Fix a crash when map view is removed will asking for locations. #310
+
+
+### Module Networks
+    FIX: Popover is not closed when changing tab
+    FIX: Module not loaded if unable to find the nwfilter folder path
+    NEW: Support for macvtap based networks
+
+
+### Module Permission
+    NEW: Lazy loading of the XMPP users (support virtually unlimited number of accounts)
+
+
+### Module VMParking
+    NEW: It is possible to delete permanently a parked VM
+    NEW: It is possible to edit the XML definition of a parked VM
+    NEW: It is possible to park and vm's definition and upark it to the same/another hypervisor
+    NEW: Support for chat command 'park', 'unpark' and 'list'
+
+
+### Module VNC
+    FIX: Fix error in WebSocket proxy introduced by removing stop() method
+    FIX: When you stop a VM, all opened external VNC screen are also closed
+    NEW: Better FR layout support
+
+
+### Module XMPP Server
+    FIX: Code refactoring
+    NEW: Lazy loading of the XMPP users (support virtually unlimited number of accounts)
+    NEW: Support for lazy loading API
+    NEW: support for live admin account addition/deletion
+
+
+### Toolchain
+    FIX: ./buildArchipel now takes care of the new Cappuccino's bootstrap
+    NEW: archipel-adminaccountsnode to add/remove/list admin accounts in dedicated pubsub
+    NEW: archipel-command to send raw stanza to archipel entities
+    NEW: archipel-vmparkingnode tool to manage the VMParking
+    NEW: Git revision is set when building
+    NEW: runarchipel support for --list-modules
+
+## Beta 4 VESTA Change Log
+
+### XMPP Bus (StropheCappuccino)
+    FIX: Improve some APIs
+
+### GUI Core
+    FIX: Crash like Javascript Array (-1) out of bounds
+    FIX: Crash when accessing an entity in DND mode
+    FIX: Crash when pressing ESC from the filter field
+    FIX: Crash when trying to expand a contact
+    FIX: Drastically improve performances of Avatar manager (with a platform wide caching system)
+    FIX: Fix a modal conflict with preferences window
+    FIX: Fix all cradhes when clicking on modules' menu from main menu
+    FIX: Improve crash reporting allowing upper level exception catching
+    FIX: Improve disconnection process
+    FIX: Improve module loading (fix crash that can happens when using Archipel in other locale than english)
+    FIX: Remove all zombie popovers
+    NEW: Allow multiple selection in roster (and create a temporary group)
+    NEW: Allow to define new entity types directly in info.plist
+    NEW: Guess the BOSH service according to the JID when not saved
+    NEW: New documentation theme
+    NEW: New module API to allow module requesting to be visible
+    NEW: New shared Push Center: improve push performances by n where n is the number of loaded modules
+    NEW: Support for setting additional admins accounts without need to rebuild GUI
+    NEW: Update version of Cappuccino
+    NEW: Update version of TNKit
+
+### Module Controls
+    FIX: A bug preventing toolbar control buttons to work sometimes
+    NEW: Allow to disable screenshot feature in archipel.conf (to avoid a monster libvirt bug in 0.9.5, 0.9.6)
+
+### Module Creation
+    NEW: Support for managing/unmanaging libvirt domain (like a better archipel-importvirtual)
+
+### Module Definition
+    FIX: New API for determining if VM is defined or not. (do not rely on error anymore)
+    FIX: Wrong domain type and wrong emulator used sometimes
+    NEW: Allow to add up to 255 CPUs for virtual machines
+    NEW: Allow to see the XML description of a running virtual machine
+    NEW: Allow vertical scrolling for definition controls
+    NEW: Support for vdX buses
+
+### Module Drives
+    FIX: Support Debian for recognizing types of drives
+    NEW: Support for 'x86 boot sector' files as raw disks
+    NEW: Use python-magic to get the type of files
+
+### Module Health
+    NEW: Display the libvirt hypervisor driver version of the hypervisor
+    NEW: Display the libvirt version of the hypervisor
+
+### Module Networks
+    NEW: Manual XML editor for networks
+    NEW: Support for inbound/outbound bandwidth limitation
+    NEW: Support for using macvtap interfaces
+    NEW: Use out shiny model system
+
+### Module VNC
+    FIX: Problem with Firefox and their new websocket implementation
+    NEW: New version of websocket proxy
+    NEW: Support for enabling websocet debug mode (archipel.conf)
+    NEW: Support for norwegian and UK keymaps
+    NEW: Update noVNC
+
+### Module XMPP Server
+    NEW: GUI feedback for commands (success or error)
+
+### Platform request
+    NEW: Add explicit error if ejabberd doesn't support needed feature
+
+### Toolchain
+    FIX: archipel-importvirtual that doesn't generate a XMPP password
+    NEW: Add archipel-commandsbytags: allow to send chat commands to tagged entities
+
+## Beta 3.2 Change Log
+
+### XMPP Bus (StropheCappuccino)
+    FIX: Handle gently the case where LPCrashReporter is active if any
+
+### GUI Core
+    FIX: If for some reasons Archipel is unable to parse the stored XMPP preferences, ask for reseting them instead of crashing
+
+### Virtual Machine Definition
+    FIX: Controls stay graphically in disabled mode
+    FIX: Problem drive having no sources
+
+### Virtual Machine Drives
+    FIX: Preventing to double click on the drives in some part of the data view
+
+### XMPPServer
+    FIX: Bug preventing users to be displayed if user continue to use XMLRPC API mode.
+
+## Beta 3.1 Change Log
+
+### XMPP Bus (StropheCappuccino)
+    FIX: Bug preventing to properly decode archived objects from XMPP Storage.
+
+### GUI Core
+    NEW: Some new handy developer methods in TNModule.
+
+### Virtual Machine Definition
+    FIX: Crash occurring when trying to add a drive in some occasions
+
+### Virtual Machine Drives
+    FIX: Crash occurring when trying to create a drive in some occasions
+
+### Virtual Machine VNC
+    NEW: Gently warn about web socket problem instead of crashing
+
+### XMPPServer
+    NEW: ejabberd-xmlrpc is no longer required.
+    NEW: It is possible to continue to use ejabberd-xmlrpc to get shared roster group working (temporary)
+    NEW: Add a preference to use or not the GUI for SRG.
+
+## Beta 3 Change Log
+
+### XMPP Bus (StropheCappuccino)
+    FIX: Bug preventing to properly disconnect
+    FIX: Memory leak with handler registrar
+    FIX: Timer in Strophe.js never stopped even when disconnected
+    NEW: New API to allow to change current user password
+
+### Agent
+    FIX: Registering for a hook method that doesn't exist don't make agent crash
+    NEW: Add conf token for setting a custom migration URI
+    NEW: Add conf token for vCard informations
+    NEW: Add conf token for xmpppy_debug
+    NEW: Add conf token to prevent using block device
+    NEW: Allow to store permission file to a custom directory
+    NEW: Improve 501 error logging
+    NEW: Update the websocket proxy for noVNC
+
+### GUI Core
+    FIX: Bug preventing to remove user in some case
+    FIX: Update performances of roster retrieval
+    NEW: Add history for Growl notifications
+    NEW: Add preference to deactivate the XMPP traffic LEDs
+    NEW: Add preference to hide offline contacts
+    NEW: Add vCard information in property view
+    NEW: All creation/edition/addition window are now CPPopovers (soon merged in Cappuccino)
+    NEW: Allow users to change their XMPP password from the GUI
+    NEW: Autorize more than one admin account in GUI plist
+    NEW: Drastically lower code size using Xcode
+    NEW: French translation (still in progress)
+    NEW: German translation (still in progress)
+    NEW: Hint window appear when your roster is empty to guide beginner
+    NEW: Improve 501 error logging
+    NEW: Localization support!
+    NEW: Module loading revamped (user experience boosted)
+    NEW: Preference window is now a sheet
+    NEW: Rewrite all GUI files from cib (Atlas) to xib (Xcode)
+    NEW: Support for module with Type "General" that are loaded when no entity is selected
+    NEW: Tons of GUI updates
+    NEW: Usage of Mac OS X Lion-like scroll views
+    NEW: Use TNSwipeView for the property view
+    NEW: Use TNTabView instead of iTunesTabView
+    NEW: Visual feedback on module status
+
+### Hypervisor Health
+    FIX: Performance improvments
+    NEW: Support for network usage
+    NEW: Use CPLevelIndicator for disks usage
+
+### Hypervisor Networks
+    FIX: Define network only when save clicked
+    FIX: Do not set <ip> when no IP and no netmask is given 
+    NEW: Great new UI that displays all network information in the table
+    NEW: Support for Autostart networks
+
+### Hypervisor VM Creation
+    NEW: Allow to set a custom name for clones
+
+### Virtual Machine Appliances
+    FIX: improve error handling when packaging/unpackaging
+    NEW: Support for chat commands
+    NEW: Support for not gzipped xvm2
+
+### Virtual Machine Controls
+    NEW: Display a full size screenshot of the virtual machine screen (needs libvirt >= 0.9.1)
+    NEW: Display a tumbnail screenshot of the virtual machine screen (needs libvirt >= 0.9.1)
+
+### Virtual Machine Definition
+    FIX: Using Archipel to redefine domains with custom XML token doesn't remove them
+    NEW: GUI optimized
+    NEW: Set custom IP/Port for VNC
+    NEW: Support for Block I/O tunning
+    NEW: Support for deactivating VNC
+    NEW: Support for libvirt network filter
+    NEW: Support for Memory tuning
+    NEW: Total rewrote of the module. Usaing a robust model
+    NEW: Do not use masking view when VM is running. Just make controls disabled
+
+### Virtual Machine Drives
+    NEW: Improve GUI
+    NEW: Support for using golden QCOW2 drives
+
+### Virtual Machine VNC
+    FIX: Improve the push system
+    FIX: Memory leak with Safari on Lion
+    FIX: Problem with frame buffer messed up sometimes
+
+### Scheduler
+    FIX: Do not crash if retoring a job with past execution time
+    FIX: Support for APScheduler 1 and 2
+
+### User Chat
+    NEW: new sound for in and out messages
+    NEW: Revamped messageboard
+
+### Toolchain
+    NEW: add a pull.sh script that update Archipel repo and all submodules
+    NEW: add archipel-testxmppserver to ensure ejabberd server configuration is OK
+    NEW: add localize.py that allows to make differencial localization sync
+
+
 ## Beta 2 Change Log
 
-### Changelog - Archipel Beta 2
-
-#### XMPP:
+### XMPP:
     NEW: support for managing XMPP accounts
     NEW: support for nested groups
     NEW: support for putting entities in several groups
@@ -24,7 +386,7 @@ This page describe the roadmap of the project
     NEW: support for shared roster groups
     NEW: use the Cappuccino runloop in strophejs
 
-#### Agent:
+### Agent:
     FIX: avoid virtual machine name collision
     FIX: better startup error catching
     FIX: cloning
@@ -43,7 +405,7 @@ This page describe the roadmap of the project
     NEW: packaged using python eggs
     NEW: runarchipel -v displays all the versions of plugins
 
-#### Client:
+### Client:
     FIX: complete responder chains
     FIX: loading module drastically improved (sequential loading)
     NEW: add classes that handles localization
@@ -57,7 +419,7 @@ This page describe the roadmap of the project
     NEW: usage of tooltips on all controls
     NEW: tabs in iTunesTabView are now scrollable if needed
 
-#### VNC:
+### VNC:
     FIX: vnc events are pushed from the agents
     NEW: external VNC window autoresize itself according to the remote display
     NEW: external VNC window has now a toolbar with controls
@@ -65,16 +427,16 @@ This page describe the roadmap of the project
     NEW: support for DE keymap
     NEW: support for fullscreen of VNC view (needs really recent webkit version)
 
-#### Chat:
+### Chat:
     NEW: greatly improve vocabulary of entities (almost all actions can be done using chat)
     NEW: rewrite the TNMessageBoard to use sexy bubbles and usage of variable row height CPTableView
     NEW: support for external chat window
 
-#### Controls:
+### Controls:
     NEW: add visual feedback when live adjusting memory
     NEW: allow to destroy a virtual machine from the controls module
 
-#### Definition:
+### Definition:
     FIX: when adding a new drive or nic, open the editor panel
     NEW: add preferences for every type of informations in the definition
     NEW: handle hypervisor with no capabilities
@@ -83,16 +445,16 @@ This page describe the roadmap of the project
     NEW: rewrite of the GUI
     NEW: support for drive cache mode
 
-#### Drives:
+### Drives:
     FIX: converting drives updates the definition if they are attached
     FIX: path to qemu-img is now configurable
     NEW: support for non sparse drives in qcow2 format
 
-#### VMCast:
+### VMCast:
     FIX: tons of small bugs
     NEW: use progress bar to display download status
 
-#### Health:
+### Health:
     FIX: color chars in log are stripped
     FIX: more accurate memory usage informations
     FIX: never ask stats in parallel
@@ -103,28 +465,28 @@ This page describe the roadmap of the project
     NEW: drastically improve performances
     NEW: support for network usage statistics
 
-#### Cloud:
+### Cloud:
     NEW: support for computing platform to generate score to decide to hanle a platform request or not (need ejabberd patch https://support.process-one.net/browse/EJAB-1347)
     NEW: support for platform request (need ejabberd patch https://support.process-one.net/browse/EJAB-1347)
 
-#### Permissions:
+### Permissions:
     NEW: display all servers users in a nice outline view
     NEW: drop SQLObject, use SQLAlchemy
     NEW: rewrite the GUI
 
-#### Geolocalization
+### Geolocalization
     FIX: pass in manual mode automatically if unable to connect to ip location service
 
-#### Migration:
+### Migration:
     FIX: use the ipaddr/hostname instead of resource for sending libvirt_uri
 
-#### Networking:
+### Networking:
     NEW: isolated mode
     NEW: forward the real list of hypervisors NICs
 
-#### Snapshot:
+### Snapshot:
     NEW: it is now possible to use snapshoting features on a shutdowned virtual machine
 
-#### Groups:
+### Groups:
     NEW: GroupManagement module displays VMs of itself and all of its sub group hierarchy
     NEW: Support for grouped live migration
