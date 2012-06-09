@@ -1,12 +1,11 @@
-
 This page describe the roadmap of the project
 
 # Version 1.0 _(in progress)_
 
 * Support Libvirt Storage API
-* ***[done]*** Add internationalization system 
-* ***[done]*** Packaging
-* ***[done]*** Externalize ArchipelServer and its modules to python eggs
+* Support for a new type of Agent to manage the whole platform (accounting, overall statistics, etc)
+* GUI Performances Optimization
+* Code Refactoring on Agent and Client
 * ***[progress]*** Translations
 * ***[progress]*** Documentation
 
