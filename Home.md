@@ -41,9 +41,3 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 
 ## Miscellaneous
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VM
-
-
-# Team
-
-* Antoine Mercadal (primalmotion) : Lead developer
-* Franck Villaume (nerville) : Contributor
