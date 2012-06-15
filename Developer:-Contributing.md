@@ -20,14 +20,14 @@ You have skills in python or Cappuccino (or Cocoa, as the framework is very simi
 ## Fork me!
 First of all you need to fork Archipel's official repository. You'll need a github account to do this. Then you can clone your fork to your computer.
 ```bash
-    git clone git@github.com:primalmotion/Archipel.git
+    git clone https://github.com/ArchipelProject/Archipel.git
 ```
 
 ## Add upstream repository
 You'll also want to be able to update your copy from the official repo. So let's add the upstream repo:
 ```bash
      cd Archipel
-     git remote add upstream git://github.com/primalmotion/Archipel.git
+     git remote add upstream https://github.com/ArchipelProject/Archipel.git
 ```
 Now you should have two remote repositories:
 ```bash
@@ -97,4 +97,3 @@ We'll review the code, eventually merge it in the upstream repo. Then you'll be 
 
 * You should fetch master quite often
 * Always create a topic branch from the master branch
-
