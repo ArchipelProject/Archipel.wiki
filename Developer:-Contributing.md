@@ -97,3 +97,4 @@ We'll review the code, eventually merge it in the upstream repo. Then you'll be 
 
 * You should fetch master quite often
 * Always create a topic branch from the master branch
+* **DO NOT** work on master branch
