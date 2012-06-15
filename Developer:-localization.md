@@ -60,8 +60,8 @@ You can use this [[TextMate snippet|Developer: TextMate Localization Snippets]] 
 When you are done, you need to generate the strings file. And as we are cool guy we have added a tool in ArchipelClient root directory name localize that will do all the work for you (extract, inject if needed, and merge strings file):
 
 ```bash
-cd /ArchipelClient/ModulesSources/MyModule/
-../../localize --routine=CPBundleLocalizedString
+cd /ArchipelClient/
+./buildArchipel -l --modules=MyModule
 ```
 
 Ignore eventual warnings. Then at the end of the script, you will have some new files in ```xx.lproj``` folders:
