@@ -101,8 +101,7 @@ Now, open the strings files and do the real translation work.
 Changes in CIBNAME.strings must be reinjected in the cib file. To do this, simply rerun :
 
 ```bash
-cd /ArchipelClient/ModulesSources/MyModule/
-../../localize --routine=CPBundleLocalizedString
+./buildArchipel -l --modules=MyModule
 ```
 
 
