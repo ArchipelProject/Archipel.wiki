@@ -19,7 +19,7 @@ ejabberdctl stop
 rm -rf /var/lib/ejabberd/*
 rm -rf /opt/ejabberd-X.X.X/var/lib/ejabberd/*
 rm -rf /opt/ejabberd-X.X.X/database/ejabberd@localhost/*
-ejabberd start
+ejabberdctl start
 ejabberdctl register admin FQDN password
 ejabberdctl register userA FQDN password
 ...
