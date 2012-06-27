@@ -1,12 +1,12 @@
 ## Note to Debian or any Debian-based distro (yes Ubuntu is debian) users
 
-Guys, we don't exactly know why it seems to be so hard for you to drop the default ejabberd.cfg packaged by Debian. But it seems it badly hurts your feelings. We are sorry, but the default Debian ejabberd.cfg is a configuration for basic **chat server** (which is great for a chat server). Archipel needs more advanced options to be a real **full XMPP server**. So please, ``rm /etc/ejabberd/ejabberd.cfg``, copy the following sample in a new file named ``/etc/ejabberd/ejabberd.cfg``, and replace the occurrence of ``FQDN`` by your actual FQDN (and also eventually update the path of the TLS certificate). Please, stop trying to adapt the default config file because most of the time, you miss several tokens and it makes Archipel sad. If you really can't remove the original file for sentimental reasons, rename it to ``ejabberd.cfg.orig``. Then, later, you will be able to print it, frame it, and cherish it until the rest of your life :)
+Guys, we don't exactly know why it seems to be so hard for you to drop the default ejabberd.cfg packaged by Debian. But it seems it badly hurts your feelings. We are sorry, but the default Debian ejabberd.cfg is a configuration for basic **chat server** (which is very great for a chat server). Archipel needs more advanced options to be a **full XMPP server**. So please, ``rm /etc/ejabberd/ejabberd.cfg``, copy the following sample in a new file named ``/etc/ejabberd/ejabberd.cfg``, and replace the occurrence of ``FQDN`` by your actual FQDN (and also eventually update the path of the TLS certificate). Please, stop trying to adapt the default config file because most of the time, you miss several tokens and it makes Archipel sad. If you really can't remove the original file for sentimental reasons, rename it to ``ejabberd.cfg.orig``. Then, later, you will be able to print it, frame it, and cherish it until the rest of your life :)
 
 ## Configuration
 
 **Important note**: If you can't start ejabberd with this config file, this is mainly because something is wrong with your module installation, and Archipel will certainly not work.
 
-This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the host file of your platform
+This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name. If you have not access to a DNS, you need to add in all the `/etc/hosts` files of your platform
 
     X.X.X.X    your.fqdn.com
 
