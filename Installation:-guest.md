@@ -1,3 +1,4 @@
+## Installation
 You can install all modules in your guest os to be able to run runarchipelguest script, but only archipel-core is needed for archipel-guest. so to have a clean install you can do:
 
 `cd /path/to/ArchipelAgent/`
@@ -9,3 +10,10 @@ You can install all modules in your guest os to be able to run runarchipelguest 
 `cd ../archpel-gurst`
 
 `python setup.py install`
+
+
+## Connectivity
+
+Archipel automatically creates management interface (slirp) for the guest, this interface is not visible in virtual machine's virtual nic tab. 
+
+Guest OS is able to retrieve hostname and domainname from slirp's internal dhcp server. 
