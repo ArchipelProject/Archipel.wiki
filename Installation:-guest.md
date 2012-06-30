@@ -1,4 +1,4 @@
-## Installation
+## Installation on guest os
 You can install all modules in your guest os to be able to run runarchipelguest script, but only archipel-core is needed for archipel-guest. so to have a clean install you can do:
 
 `cd /path/to/ArchipelAgent/`
@@ -11,6 +11,10 @@ You can install all modules in your guest os to be able to run runarchipelguest 
 
 `python setup.py install`
 
+## Installation on host
+just enable plugin in [MODULES] section of /etc/archipel/archipel.conf by adding:
+
+`virtualmachineguestagent = True`
 
 ## Connectivity
 
