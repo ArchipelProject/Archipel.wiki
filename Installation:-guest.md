@@ -7,7 +7,7 @@ You can install all modules in your guest os to be able to run runarchipelguest 
 
 `python setup.py install`
 
-`cd ../archpel-gurst`
+`cd ../archpel-guest`
 
 `python setup.py install`
 
