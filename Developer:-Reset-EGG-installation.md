@@ -2,7 +2,7 @@ Sometimes, you may want to clean up your Archipel agent installation. Easy Insta
 
 ## Flush the pth file
 
- * Open ```/usr/lib/python2.X/site-packages/easy-install.pth```
+ * Open `easy-install.pth` (usually under ```/usr/lib/python2.X/site-packages``` or ```/usr/local/lib/python2.X/dist-packages```)
  * Remove all lines containing ```archipel``` word
 
 ## Cleanup eggs
