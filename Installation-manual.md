@@ -42,7 +42,7 @@ You can be notified when a new Nightly is published by using this RSS Feed:
 
 Then you can clone the repo. You'll need a recent version of Git (at least 1.6.5) to download all submodules properly.
 
-    git clone git://github.com/primalmotion/Archipel.git
+    git clone git://github.com/ArchipelProject/Archipel.git
 
 ### Installing the application
 
