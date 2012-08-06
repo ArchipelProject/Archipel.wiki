@@ -493,5 +493,5 @@ libvirt_nw_filters_path     = /etc/libvirt/nwfilter
 [VMPARKING]
 
 # path for shared parking database file
-database                    = %(archipel_folder_data)s/shared_parking.sqlite3
+database                    = %(archipel_folder_lib)s/shared_parking.sqlite3
 ```
