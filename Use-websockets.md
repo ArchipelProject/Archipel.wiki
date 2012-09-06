@@ -4,15 +4,13 @@ In the latest revision of Archipel, StropheCappuccino has now support for WebSoc
 > I tried, but this is not working yet for some reasons
 
 ## Use node-xmpp-bosh
-node-xmpp-bosh is a BOSH proxy that supports web socket. It is fast and pretty stable. 
+[node-xmpp-bosh](https://github.com/dhruvbird/node-xmpp-bosh) is a BOSH proxy that supports web socket. It is fast and pretty stable. 
 
 ### Update ejabberd.cfg
-First of all you need to update ejabberd.cfg in order to remove the BOSH listener:
 
-comment out this portion:
+First of all you need to update ejabberd.cfg in order to remove the BOSH listener. To do so, comment out this portion:
 
 ```erlang
-
   %%{5280, ejabberd_http, [
   %%           http_bind,
   %%           http_poll,
@@ -20,25 +18,27 @@ comment out this portion:
   %%             ]}
 ```
 
-Then restart ejabberd.
+> you can also change the port to something else if you like
+
+Then restart ejabberd:
 
 ```bash
 ejabberdctl restart
 ```
 
-
 ### Install Node.js
 
-You will obviously need to install Node.js. Please follow this instructions according to your distributions:
+You will obviously need to install Node.js. [Please follow these instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager) according to your distributions:
 
-https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
-
-Then you will need several NPM packages:
+Then, you will need several NPM packages and stuff:
 
 ```bash
 yum install expat-devel
 npm install ltx underscore log4js eventpipe node-expat dns-srv tav ws
 ```
+
+> if you have some errors, just read them carefully, you mostly miss some development packages
+
 
 ### Install node-xmpp-bosh
 
@@ -66,6 +66,6 @@ cd /usr/local/src/node-xmpp-bosh
 
 ## Connect using WebSocket with Archipel.
 
-Be sure you are using the latest master. Then for the bosh service, instead of using `http://fqdn:5280/http-bind`, use `ws://fqdn:5280`
+Be sure you are using the latest master. Then for the BOSH service, instead of using `http://fqdn:5280/http-bind`, use `ws://fqdn:5280`
 
 Voilà!
