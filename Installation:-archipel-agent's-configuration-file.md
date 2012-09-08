@@ -78,8 +78,9 @@ xmpp_pubsub_server          = pubsub.%(xmpp_server)s
 archipel_root_admins        = admin@%(xmpp_server)s
 
 # the ip of this machine. It can be :
-# - auto : the IP if found using a Internet request.
+# - auto : the IP if found using a Internet request. Beware of static hosts entry on your system.
 # - X.X.X.X : manual ip
+# - FQDN
 machine_ip                  = auto
 
 # if set to True, XMPP layer uses avatars
