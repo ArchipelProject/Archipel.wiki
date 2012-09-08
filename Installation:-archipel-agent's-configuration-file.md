@@ -8,7 +8,7 @@ When installing ArchipelAgent and running archipel-initinstall, the default conf
 * ```xmpp_server```: You must enter the hostname of you ejabberd server (don't use IP)
 * ```xmpp_pubsub_server```: You **MUST** leave the ```pubsub.``` prefix, **this does not need to be resolvable**
 * ```archipel_root_admins```: If you have more than one admin, you can add their JID, separated by comas
-* ```machine_ip```: By default, this parameter is set to ```auto```. But most of the time, you should enter the IP of the hypervisor manually. For locahost, you must specify 127.0.0.1.  A resolvable domain may also be specified here.
+* ```machine_ip```: By default, this parameter is set to ```auto```. But most of the time, you should enter the IP of the hypervisor manually or the resolvable hostname (fqdn). If you leave auto, pay attention to your /etc/hosts to avoid 127.0.x.1 static resolution.
 * ```hypervisor_xmpp_jid```: This is the JID of the hypervisor. It must be unique over the platform.
 * ```qemu_img_bin_path```: The path of ```qemu-img``` binary. Check this is correct
 * ```own_vmcast_url```: [OPTIONAL] Set the a correct URL. It's up to you to serve VMCast's rss.xml file
