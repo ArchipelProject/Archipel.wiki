@@ -1,4 +1,4 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png)
+![logo](http://archipelproject.org/Images/logo.png)
 
 This part will guide you through the installation of the agent.
 
