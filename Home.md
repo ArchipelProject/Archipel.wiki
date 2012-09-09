@@ -1,6 +1,6 @@
 # Archipel, future ready orchestrator
 
-[[http://archipelproject.org/wp-content/uploads/manual/archipel_pres.png|gui]]
+[[http://archipelproject.org/Images/logo.png]]
 
 #### In a nutshell
 Archipel is a solution to manage and supervise virtual machines. No matter if you have a few locally on your computer or thousands through data centers, Archipel is a central solution to manage them all. You can use all libvirt-supported virtualization engines like KVM, Xen, OpenVZ or VMWare. You can perform all basic virtualization commands and many other things like live migration, VMCasts, packages, etc.
