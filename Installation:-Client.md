@@ -139,7 +139,7 @@ to go.
 
 ### Common Erros
 
-`(pipe) too many open files` : Try to increase your ulimit -n value (related ton open file) with `ulimit -n 512`.
+`(pipe) too many open files` : Try to increase your ulimit -n value (related to open file numbers) with `ulimit -n 512`.
 
 ***
 > [[Back to Installation Manual|Installation manual]]
