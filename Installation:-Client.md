@@ -137,6 +137,9 @@ The builded version of Archipel Client is available to your export path. Just pu
 HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready
 to go.
 
+### Common Erros
+
+`(pipe) too many open files` : Try to increase your ulimit -n value (related ton open file) with `ulimit -n 512`.
+
 ***
 > [[Back to Installation Manual|Installation manual]]
-
