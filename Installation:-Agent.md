@@ -121,7 +121,7 @@ Just go to your repository clone and perform:
 > You may want in certain circumstances also run ```archipel-initinstall``` if configuration file changed, but most of the time, you should not need to run this script again
 
 ### HOWTO run archipel not as root
-[Here is a small HOWTO](https://github.com/primalmotion/Archipel/wiki/Installation-serviceuser) with steps how to run Archipel as a not-root user.
+[Here is a small HOWTO](https://github.com/ArchipelProject/Archipel/wiki/Installation-serviceuser) with steps how to run Archipel as a not-root user.
 
 ***
 > [[Back to Installation Manual|Installation manual]]
