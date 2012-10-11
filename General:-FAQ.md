@@ -77,3 +77,9 @@ It should work now.
 #### Snapshoting a disk is taking hours
 
 You need to change the cache mode of your drives to "None" in the virtual machine definition. This is mostly due to a bug in some version of Libvirt
+
+#### The hypervisor is blocked with "trying to recover libvirt connection"
+
+There is some errors while talking to the libvirt: look in ```/var/log/archipel-startup.log``` for libvirt errors.
+
+Verify you have installed qemu-kvm for example...
