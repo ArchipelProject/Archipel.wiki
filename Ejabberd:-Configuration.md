@@ -28,7 +28,7 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
 %%%   ================
 %%%   SERVED HOSTNAMES
 
-%% CHANGE THIS
+%% CHANGE FQDN to your FQDN
 {hosts, ["FQDN"]}.
  
 
@@ -88,7 +88,7 @@ WARNING: some file paths need to be tweaked to match your ejabberd install
 %%%   ====================
 %%%   ACCESS CONTROL LISTS
 
-%% CHANGE THIS
+%% CHANGE FQDN to your FQDN
 {acl, admin, {user, "admin", "FQDN"}}.
 {acl, local, {user_regexp, ""}}.
 
