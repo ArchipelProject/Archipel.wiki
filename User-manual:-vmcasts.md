@@ -69,7 +69,7 @@ http {
         server_name  _;
         location / {
             root   /vm/vmcasts/;
-            index  rss.xml
+            index  rss.xml;
         }
     }
 }
