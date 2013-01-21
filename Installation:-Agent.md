@@ -18,6 +18,10 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * libvirt python bindings
  * subversion (sometimes needed to install some eggs dependencies)
 
+If you want to build from sources you need some extra packages :
+ * gcc
+ * python-devel
+
 ## Installation 
 
 You can choose between these two installation procedure
