@@ -1,4 +1,4 @@
-![logo](http://archipelproject.org/wp-content/themes/ArchipelWPTemplate/img/archipel.png) ![debian](http://dl.dropbox.com/u/75505198/archipel/debian-logo.jpg)
+![debian](http://dl.dropbox.com/u/75505198/archipel/debian-logo.jpg)
 
 Archipel needs ejabberd as XMPP server (at the moment only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
