@@ -95,9 +95,9 @@ You should see at least an entry like ```hypervisor@your.fqdn.com```
 
 ### Testing communication
 
-After sucessfull installation, you can run the ```archipel-test-xmppserver``` script to performe some checks.
+After sucessfull installation, you can run the ```archipel-testxmppserver``` script to performe some checks :
 
-![test1](http://dl.dropbox.com/u/75505198/archipel/agent-test.jpg)
+    # archipel-testxmppserver --jid=admin@FQDN --password=YOURPASSWORD
 
 ![test2](http://dl.dropbox.com/u/75505198/archipel/agent-test2.jpg)
 
