@@ -105,6 +105,9 @@ The script will perform 10 connection commands with your XMPP Server ( ejabberd 
 
 ![test3](http://dl.dropbox.com/u/75505198/archipel/agent-test3.jpg)
 
+Note : If you don't use ejabberd xmlrpc module, the last two tests will fail (xmlrpc and admin_extra). But 
+don't worry, you can continue the installation process.
+
 ## Update Archipel Agent
 
 ### Update PyPi installation
