@@ -191,17 +191,20 @@ WARNING: some file paths need to be tweaked to match your ejabberd install.
 You then can start Ejabberd with the following command:
 
 ```bash
-    ejabberdctl start
+ejabberdctl start
 ```
 
 Wait 10 seconds and check if it is started:
 
 ```bash
-/opt/sbin/ejabberdctl status
+ejabberdctl status
 > The node ejabberd@FQDN is started with status: started
 > ejabberd 2.1.8 is running in that node
 ```
 
+If you are getting `Failed RPC connection to the node ejabberd@localhost: nodedown`, modify your /etc/ejabberd/ejabberdctl.conf:
+
+    ERLANG_NODE=ejabberd@FQDN
 
 ## Register an admin account 
 You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```):
