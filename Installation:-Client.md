@@ -1,7 +1,8 @@
 ## Installing from the nightlies
 
-Archipel client is full Javascript. It doesn't need any back end, database, php, java or anything else. To install it, 
-Just uncompress the archive into a HTTP server directory, and access it with your browser.
+Archipel client is full Javascript. It doesn't need any back end, database, php, java or anything else. To install it, just uncompress the archive into a HTTP server directory, and access it with your browser.
+
+If are having problems with your browser, you can start an embedded HTTP server with `python -m SimpleHTTPServer` or `python -m http.server` and access Archipel via http://localhost:8000/.
 
 
 ## Installing from the sources
@@ -137,7 +138,7 @@ The builded version of Archipel Client is available to your export path. Just pu
 HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready
 to go.
 
-### Common Erros
+### Common Errors
 
 `(pipe) too many open files` : Try to increase your ulimit -n value (related to open file numbers) with `ulimit -n 512`.
 
