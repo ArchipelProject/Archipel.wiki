@@ -40,6 +40,27 @@ This tool allow to create and configure the needed PubSub "/archipel/roles" node
 
 You should use the admin account to create this node.
 
+## archipel-vmrequestnode
+
+> This tool is a future feature and works only with a [patched ejabberd](https://support.process-one.net/browse/EJAB-1347).
+
+This tool creates the needed pubsub node to handle "New VM" button in the UI.
+
+
+    Usage: archipel-vmrequestnode [options]
+
+    Options:
+      -h, --help            show this help message and exit
+      -j user@domain, --jid=user@domain
+                            set the JID to use
+      -p 123456, --password=123456
+                            set the password associated to the JID
+      -P pubsub.domain, --pubsubserver=pubsub.domain
+                            set the pubsubserver to use. if not given it will be
+                            pubsub.[jid.getDomain()]
+      -c, --create          create the node
+      -d, --delete          delete the node
+
 ## archipel-vmparkingnode
 
 > This tool will be removed in the next release of Archipel and is already outdated in master source
