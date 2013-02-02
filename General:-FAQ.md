@@ -83,3 +83,7 @@ You need to change the cache mode of your drives to "None" in the virtual machin
 There is some errors while talking to the libvirt: look in ```/var/log/archipel-startup.log``` for libvirt errors.
 
 Verify you have installed qemu-kvm for example...
+
+#### I granted 'all' permissions to hypervisor for a user but they still can't do anything
+
+Restart Archipel agent on the hypervisor. This bug happens sometimes after calling `archipel-xxxnode --create` commands.
