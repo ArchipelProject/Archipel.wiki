@@ -46,7 +46,8 @@ Then you can clone the repo. You'll need a recent version of Git (at least 1.6.5
 
 ### Installing the application
 
-Follow these link to continue the installation
+To get up and running with Archipel, you will need to install the agent in your web server. Follow this link : [[Installation: Client]]
 
-* [[Installation: Client]]
-* [[Installation: Agent]]
+To set up your hypervisors, you have 2 options :
+  * You can install Archipel Agent in your existing hypervisor(s) : [[Installation: Agent]]
+  * You can boot your hypervisors with [[Archipel Node Stateless OS | ANSOS: Archipel Node Stateless OS]], provided and officially supported by the Archipel project. These are stateless Linux environments booting via your network. It is the most convenient way to set up a large number of Archipel hypervisors.
