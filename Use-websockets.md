@@ -1,4 +1,4 @@
-In the latest revision of Archipel, StropheCappuccino has now support for WebSocket to connect to XMPP. This is faster and cleaner that the standard BOSH system. This manual will explain how to setup web socket capable ejabberd server.
+In the latest revision of Archipel, StropheCappuccino has now support for WebSocket to connect to XMPP. This makes Archipel client incredibly fast and can be used instead of the slow BOSH system that is used by default. This manual will explain how to setup web socket capable ejabberd server.
 
 ## Use Ejabberd module
 > I tried, but this is not working yet for some reasons
