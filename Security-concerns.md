@@ -1,5 +1,7 @@
 This page will document all security concerns related to Archipel. It's a must-read if Archipel is going to be used by more people than just you.
 
+This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own IP and real domain - no /etc/hosts hacking please. We assume XMPP server runs on a different machine.
+
 ## "define" and "xmldesc" permissions on the virtual machine
 
 Untrusted user should not be given the "define" permission. It allows user to edit the XML descriptor of the virtual machine where they can set **all** they want. In worst case, local disk on host (e.g. /dev/sda) can be mounted read-only to virtual machine and all the data can be read.
@@ -55,8 +57,33 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 ## Encrypted VNC
 
-TBD
+KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - listen on 127.0.0.1 only. Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser.
+
+![VNC listen port](http://upload.nowaker.net/nwkr/1361104001_vnc-listen.png)
+
+```bash
+% netstat -ant | grep -i listen
+tcp        0      0 127.0.0.1:5907          0.0.0.0:*               LISTEN     
+tcp        0      0 0.0.0.0:6907            0.0.0.0:*               LISTEN     
+```
+
+Archipel agent is given a sample VNC certificate by default but you should not use it as everyone has got the same. Replace it with yours in `/etc/archipel/archipel.conf` for each agent and ensure only SSL is used:
+
+```
+vnc_certificate_file = /etc/archipel/your-cert.pem
+vnc_only_ssl = True
+```
+
+When using a trusted certificate, make sure that the VNC URL Archipel client connects to matches the domain from certificate. While it doesn't cause any security holes, it will prevent any warnings about untrusted certificates from appearing. The easiest way is to check it in the web browser console (Ctrl+Shift+J in Chrome). If the domain is wrong, change it to `machine_ip = example.com` in archipel.conf (don't be fooled by the property name).
+
+```
+2013-02-17 13:01:49.721 Cappuccino [info]: VNC: connecting to example.com:6907  using SSL: true (checkRate: 217, FBURate: 1413)
+```
 
 ## Running Archipel agent as non-root
 
 TBD. Please read page [[Installation-serviceuser]] for instructions.
+
+## Misc
+
+- [StartSSL](https://www.startssl.com/) provides signed certificates free of charge.
