@@ -57,9 +57,9 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 ## Encrypted VNC
 
-KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - listen on 127.0.0.1 only. Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser.
+KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - listen on 127.0.0.1 only. Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser. Every VNC should be password-protected as well.
 
-![VNC listen port](http://upload.nowaker.net/nwkr/1361104001_vnc-listen.png)
+![VNC listen port](http://upload.nowaker.net/nwkr/1361105011_vnc-listen.png)
 
 ```bash
 % netstat -ant | grep -i listen
