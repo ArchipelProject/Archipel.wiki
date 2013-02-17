@@ -2,6 +2,8 @@ This page will document all security concerns related to Archipel. It's a must-r
 
 This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own IP and real domain - no /etc/hosts hacking please. We assume XMPP server runs on a different machine.
 
+If there's anything more that needs to be covered in this article, feel free to include it or contact Nowaker on freenode/#archipel.
+
 ## "define" and "xmldesc" permissions on the virtual machine
 
 Untrusted user should not be given the "define" permission. It allows user to edit the XML descriptor of the virtual machine where they can set **all** they want. In worst case, local disk on host (e.g. /dev/sda) can be mounted read-only to virtual machine and all the data can be read.
@@ -59,7 +61,7 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - listen on 127.0.0.1 only. Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser. Every VNC should be password-protected as well.
 
-![VNC listen port](http://upload.nowaker.net/nwkr/1361105011_vnc-listen.png)
+![VNC listen port](http://upload.nowaker.net/nwkr/1361105125_vnc-listen.png)
 
 ```bash
 % netstat -ant | grep -i listen
