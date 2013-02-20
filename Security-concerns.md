@@ -18,7 +18,7 @@ There is also `enable_block_device_access` setting in /etc/archipel/archipel.con
 
 ## Encrypted XMPP
 
-All XMPP traffic on ports 5222, 5269 and 5280 should be encrypted. If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well.
+All XMPP traffic on ports 5222, 5269 and 5280 should be encrypted.
 
 User needs to remember changing the BOSH proxy URL when accessing Archipel client for the first time. "https" should be used, not "http". (e.g. https://xmpp.example.com:5280/http-bind)
 
@@ -26,11 +26,7 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 ```
 {listen, [
-  %% If you have compiled the ejabberd-xmlrpc, uncomment the following line
-  {4560, ejabberd_xmlrpc, [
-    starttls,
-    {certfile, "/etc/ejabberd/cert.pem"}
-  ]},
+  {4560, ejabberd_xmlrpc, []},
 
   {5222, ejabberd_c2s, [
     {access, c2s},
@@ -42,6 +38,7 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
   {5269, ejabberd_s2s_in, [
     {max_stanza_size, 65536000}
   ]},
+
   {5280, ejabberd_http, [
     http_bind,
     http_poll,
@@ -56,6 +53,12 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 {s2s_default_policy, allow}.    
 {s2s_certfile, "/etc/ejabberd/cert.pem"}.
 ```
+
+## Encrypted XML-RPC @ XMPP 
+
+If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL.
+
+TBD
 
 ## Encrypted VNC
 
