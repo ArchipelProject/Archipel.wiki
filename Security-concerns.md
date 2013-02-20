@@ -56,9 +56,29 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 ## Encrypted XML-RPC @ XMPP 
 
-If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL.
+If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL yet so we must use some 3rd party software for proxying traffic, eg. nginx.
 
-TBD
+First, in listen section we set ejabberd_xmlrpc to listen on localhost only:
+```
+{listen, [
+  {{4560, "127.0.0.1"}, ejabberd_xmlrpc},
+(...)
+```
+Next, configure nginx to proxy all XML-RPC traffic to ejabbert_xmlrpc. Traffic from hypervisors will by encrypted.
+```
+http {
+  server  {
+    listen 1.2.3.4:4560;
+    ssl on;
+    ssl_certificate /etc/ejabberd/cert.pem;
+    ssl_certificate_key /etc/ejabberd/cert.key;
+    location / {
+      proxy_pass http://localhost:4560;
+      proxy_set_header  X-Real-IP  $remote_addr;
+      }
+  }
+}
+```
 
 ## Encrypted VNC
 
