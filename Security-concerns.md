@@ -1,6 +1,6 @@
 This page will document all security concerns related to Archipel. It's a must-read if Archipel is going to be used by more people than just you.
 
-This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own IP and real domain - no /etc/hosts hacking please. We assume XMPP server runs on a different machine.
+This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own public IP and a real domain - no /etc/hosts hacking please. We assume XMPP server runs on a different machine.
 
 If there's anything more that needs to be covered in this article, feel free to include it or contact Nowaker on freenode/#archipel.
 
