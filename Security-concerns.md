@@ -22,7 +22,7 @@ All XMPP traffic on ports 5222, 5269 and 5280 should be encrypted.
 
 User needs to remember changing the BOSH proxy URL when accessing Archipel client for the first time. "https" should be used, not "http". (e.g. https://xmpp.example.com:5280/http-bind)
 
-Use this **draft** ejabberd config to encrypt all channels. (This has not yet been confirmed by my security auditor, I will update when it's confirmed.)
+Use this ejabberd config to encrypt all channels but XML-RPC. We have analyzed all the traffic from/to XMPP server with `tcpdump` and it's proved safe.
 
 ```
 {listen, [
@@ -56,15 +56,14 @@ Use this **draft** ejabberd config to encrypt all channels. (This has not yet be
 
 ## Encrypted XML-RPC @ XMPP 
 
-If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL yet so we must use some 3rd party software for proxying traffic, eg. nginx.
+If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL so we must use some 3rd party software as proxy. We will use nginx here.
 
-First, in listen section we set ejabberd_xmlrpc to listen on localhost only:
+We tell ejabberd_xmlrpc to listen on localhost only in ejabberd.cfg:
 ```
 {listen, [
   {{4560, "127.0.0.1"}, ejabberd_xmlrpc},
-(...)
 ```
-Next, configure nginx to proxy all XML-RPC traffic to ejabbert_xmlrpc. Traffic from hypervisors will by encrypted.
+Then we configure nginx to proxy all XML-RPC traffic to ejabberd_xmlrpc.
 ```
 http {
   server  {
@@ -75,11 +74,12 @@ http {
     location / {
       proxy_pass http://localhost:4560;
       proxy_set_header  X-Real-IP  $remote_addr;
-      }
+    }
   }
 }
 ```
-Finally, we can modify archipel-agent to support XML-RCP over SSL. Here comes the patch for archipelagentxmppserver/xmppserver_xmlrpc.py (on our servers in /usr/lib/python2.7/site-packages/):
+Finally, we have to modify Archipel agent to support XML-RCP over SSL. Here comes the patch for archipelagentxmppserver/xmppserver_xmlrpc.py file. It's located in /usr/lib/python2.7/site-packages/ on our server but locations may differ.
+
 ```
 46c46
 <         self.xmlrpc_call        = "http://%s:%s@%s:%s/" % (self.xmlrpc_user, self.xmlrpc_password, self.xmlrpc_host, self.xmlrpc_port)
@@ -87,7 +87,7 @@ Finally, we can modify archipel-agent to support XML-RCP over SSL. Here comes th
 >         self.xmlrpc_call        = "https://%s:%s@%s:%s/" % (self.xmlrpc_user, self.xmlrpc_password, self.xmlrpc_host, self.xmlrpc_port)
 ```
 
-And for archipel-testxmppserver (on our servers in /usr/bin/):
+And for archipel-testxmppserver (/usr/bin/):
 ```
 238c238
 <     xmlrpc_call         = "http://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
@@ -97,8 +97,9 @@ And for archipel-testxmppserver (on our servers in /usr/bin/):
 <     xmlrpc_call         = "http://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
 ---
 >     xmlrpc_call         = "https://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
-
 ```
+
+This change makes XML-RPC traffic SSL secured.
 
 ## Encrypted VNC
 
