@@ -103,7 +103,11 @@ This change makes XML-RPC traffic SSL secured.
 
 ## Encrypted VNC
 
-KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - listen on 127.0.0.1 only. Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser. Every VNC should be password-protected as well.
+KVM runs an unencrypted VNC for a virtual machine if told so in VM XML descriptor. That connections are unencrypted and you should not be exposed to the Internet, that is - set it to listen on 127.0.0.1 only.
+
+Archipel agent runs an encrypted proxy for each VNC on a 69xx port. They should listen on 0.0.0.0 so it's open for connections from the browser. But still, every VNC should be password-protected as well. Leaving VNC without a password makes your tty console freely exposed to the Internet, and you can connect to it with any [NoVNC web client](http://kanaka.github.com/noVNC/noVNC/vnc.html).
+
+Perfectly shaped VNC configuration should look like this in the UI:
 
 ![VNC listen port](http://upload.nowaker.net/nwkr/1361105125_vnc-listen.png)
 
@@ -113,7 +117,7 @@ tcp        0      0 127.0.0.1:5907          0.0.0.0:*               LISTEN
 tcp        0      0 0.0.0.0:6907            0.0.0.0:*               LISTEN     
 ```
 
-Archipel agent is given a sample VNC certificate by default but you should not use it as everyone has got the same. Replace it with yours in `/etc/archipel/archipel.conf` for each agent and ensure only SSL is used:
+Archipel agent is given a sample VNC certificate by default but you should not use it as everyone has got the same. Replace it with yours in `/etc/archipel/archipel.conf` VNC section for each agent and ensure only SSL is used:
 
 ```
 vnc_certificate_file = /etc/archipel/your-cert.pem
