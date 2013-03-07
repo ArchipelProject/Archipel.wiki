@@ -26,7 +26,7 @@ Use this ejabberd config to encrypt all channels but XML-RPC. We have analyzed a
 
 ```
 {listen, [
-  {4560, ejabberd_xmlrpc},
+  {4560, ejabberd_xmlrpc, []},
 
   {5222, ejabberd_c2s, [
     {access, c2s},
