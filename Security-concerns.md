@@ -61,7 +61,7 @@ If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network,
 We tell ejabberd_xmlrpc to listen on localhost only in ejabberd.cfg:
 ```
 {listen, [
-  {{4560, "127.0.0.1"}, ejabberd_xmlrpc},
+  {{4560, "127.0.0.1"}, ejabberd_xmlrpc, []},
 ```
 Then we configure nginx to proxy all XML-RPC traffic to ejabberd_xmlrpc.
 ```
