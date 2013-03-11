@@ -78,27 +78,13 @@ http {
   }
 }
 ```
-Finally, we have to modify Archipel agent to support XML-RCP over SSL. Here comes the patch for archipelagentxmppserver/xmppserver_xmlrpc.py file. It's located in /usr/lib/python2.7/site-packages/ on our server but locations may differ.
+Finally, we have to modify Archipel agent configuration to support XML-RCP over SSL. 
 
 ```
-46c46
-<         self.xmlrpc_call        = "http://%s:%s@%s:%s/" % (self.xmlrpc_user, self.xmlrpc_password, self.xmlrpc_host, self.xmlrpc_port)
----
->         self.xmlrpc_call        = "https://%s:%s@%s:%s/" % (self.xmlrpc_user, self.xmlrpc_password, self.xmlrpc_host, self.xmlrpc_port)
+# XMLRPC API ONLY : Use SSL for xmlrpc, need a ssl proxy as
+# xmlrpc module does'nt hanle SSL. Read more information on the wiki
+xmlrpc_sslonly		= True
 ```
-
-And for archipel-testxmppserver (/usr/bin/):
-```
-238c238
-<     xmlrpc_call         = "http://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
----
->     xmlrpc_call         = "https://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
-255c255
-<     xmlrpc_call         = "http://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
----
->     xmlrpc_call         = "https://%s:%s@%s:%s/" % (xmlrpc_user, xmlrpc_password, xmlrpc_host, xmlrpc_port)
-```
-
 This change makes XML-RPC traffic SSL secured.
 
 ## Encrypted VNC
