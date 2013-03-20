@@ -68,10 +68,11 @@ migration_uri                               = qemu+ssh://@HOSTNAME@/system
 module_loading_policy                       = restrictive
 
 [VCARD]
-orgname                                     = Your Company
-userid                                      = contact@yourcompany.com
-locality                                    = Paris
-url                                         = http://archipelproject.org
+orgname                                     = Archipel Corp.
+orgunit                                     = Developers
+userid                                      = Antoine Mercadal
+locality                                    = San Francisco
+categories                                  = default
 
 [HYPERVISOR]
 hypervisor_xmpp_jid                         = @HOSTNAME@@%(xmpp_server)s
@@ -169,6 +170,7 @@ database                                    = %(archipel_folder_lib)s/@HOSTNAME@
 use_xmlrpc_api                              = False
 xmlrpc_host                                 = %(xmpp_server)s
 xmlrpc_port                                 = 4560
+xmlrpc_sslonly                              = False
 xmlrpc_user                                 = admin
 xmlrpc_password                             = password
 auto_group                                  = False
