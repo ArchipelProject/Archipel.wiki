@@ -233,7 +233,7 @@ Now you have a ready to use platform, boot your virtual machine with the ANSOS i
 You *MUST* append the following kernel parameters. Configure them as you like:
 
 ```
-BOOTIF=eth0 ip=dhcp hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stateless ARCHIPEL_MOUNT_OPTIONS=user=user,password=password
+BOOTIF=eth0 hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stateless ARCHIPEL_MOUNT_OPTIONS=user=user,password=password
 ```
 
 The hypervisor will boot. You will feel some love.
