@@ -105,13 +105,4 @@ Finally you can put entities and other groups in it by drag and drop:
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.50.08.PNG]]
 
-
-## Renaming entities
-
-You can't change the real name of an entity once it has been created. But you can set a nickname for each entities. It will only be visible by you.
-
-Select the entity you want to change the nickname. It will display the properties view at the bottom of the roster (if not, click on the bottom left arrow button in the roster's button bar). Then select the name, and change it. Type enter to validate your change:
-
-[[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.48.31.PNG]]
-
 > More to come...
