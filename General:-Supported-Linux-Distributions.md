@@ -21,5 +21,6 @@ Archipel Agent is known to run well on :
  * ArchLinux
  * Mandriva
  * CentOS 6
+ * Slackware 13.37
 
 And certainly more. If you get it to work on a Linux that is not listed here, please add it.
