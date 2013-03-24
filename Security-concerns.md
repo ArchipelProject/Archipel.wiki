@@ -120,6 +120,15 @@ When using a trusted certificate, make sure that the VNC URL Archipel client con
 
 TBD. Please read page [[Installation-serviceuser]] for instructions.
 
+## Kerberos
+
+A Kerberos-based operation mode of Archipel is good for the following reasons:
+- no more passwords stored in clear-text
+- there are a few scenarios where there is communication between 2 hypervisors which totally bypass the permission system, this could be abused
+- Archipel already uses SASL, SASL has a Kerberos mode of operation
+- ejabberd also supports kerberos, even though it needs to be compiled separately
+- ...
+
 ## Misc
 
 - [StartSSL](https://www.startssl.com/) provides signed certificates free of charge.
