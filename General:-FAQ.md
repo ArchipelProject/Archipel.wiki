@@ -14,7 +14,7 @@ You can use :
 * Chrome (All platform)
 * Safari (Mac OS)
 * Firefox (All platform)
-* ReKong
+* ReKonq
 
 #### I use Internet Explorer and X doesn't seems to work
 Are you kidding ?
