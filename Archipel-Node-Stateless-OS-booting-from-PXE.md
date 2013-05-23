@@ -34,7 +34,7 @@ A very interesting project that you can join the ANSOS and Archipel is OpenCompu
 
 To more details about architecture and concepts of Archipel Enviroment read this Page:
 
-[Architecture & Concepts](https://github.com/primalmotion/Archipel/wiki/Architecture-&-Concepts)
+[Architecture & Concepts](https://github.com/ArchipelProject/Archipel/wiki/Architecture-&-Concepts)
 
 ### Choosing PXE Platform
 
@@ -42,8 +42,8 @@ Note: Boot PXE applies only into a local Datacenter enviroment, because this met
 
 You have two options to setup your enviroment:
 
-* [PXE Boot How-To Linux Like](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Linux-Like)
-* [PXE Boot How-To Windows Like](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Windows-Like)
+* [PXE Boot How-To Linux Like](https://github.com/ArchipelProject/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Linux-Like)
+* [PXE Boot How-To Windows Like](https://github.com/ArchipelProject/Archipel/wiki/Archipel-Node-Stateless-PXE-Boot-How-To-Windows-Like)
 
 
 ### Cool Links
