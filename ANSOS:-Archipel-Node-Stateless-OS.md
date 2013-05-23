@@ -228,7 +228,7 @@ It is **REQUIRED** to mount the data folder to `/vm`. Note that the ANSOS filesy
 
 # Starting your nodes
 
-Now you have a ready to use platform, boot your virtual machine with the ANSOS iso (from a USB stick, a DVD-ROM, a partition, from [PXE](https://github.com/primalmotion/Archipel/wiki/Archipel-Node-Stateless-OS-booting-from-PXE), whatever).
+Now you have a ready to use platform, boot your virtual machine with the ANSOS iso (from a USB stick, a DVD-ROM, a partition, from [PXE](https://github.com/ArchipelProject/Archipel/wiki/Archipel-Node-Stateless-OS-booting-from-PXE), whatever).
 
 You *MUST* append the following kernel parameters. Configure them as you like:
 
