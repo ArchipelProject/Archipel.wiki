@@ -1,4 +1,4 @@
-## Note to Debian or any Debian-based distro (yes Ubuntu is debian) users
+## Note to Debian-based distro (yes Ubuntu is debian) users
 
 Guys, we don't exactly know why it seems to be so hard for you to drop the default ejabberd.cfg packaged by Debian. But it seems it badly hurts your feelings. We are sorry, but the default Debian ejabberd.cfg is a configuration for basic **chat server** (which is very great for a chat server). Archipel needs more advanced options to be a **full XMPP server**. So please, ``rm /etc/ejabberd/ejabberd.cfg``, copy the following sample in a new file named ``/etc/ejabberd/ejabberd.cfg``, and replace the occurrence of ``FQDN`` by your actual FQDN (and also eventually update the path of the TLS certificate). Please, stop trying to adapt the default config file because most of the time, you miss several tokens and it makes Archipel sad. If you really can't remove the original file for sentimental reasons, rename it to ``ejabberd.cfg.orig``. Then, later, you will be able to print it, frame it, and cherish it until the rest of your life :)
 
@@ -191,6 +191,32 @@ Generate your self-signed certificate if you don't have any.
 
 ## Start Ejabberd
 
+### For modern Debian-based distros
+In the Debian system, ejabberdctl is used for controlling the already running ejabberd process.  The proper way to start ejabberd in these distros is (often run as root):
+
+```bash
+/etc/init.d/ejabberd start
+```
+
+or
+
+```bash
+service ejabberd start
+```
+
+Stopping and restarting follow the same method. On Debian systems, the ejabberdctl script itself has no start command.  
+
+When using the ejabberdctl script, if you receive a response that says, `Failed RPC connection to the node ejabberd@localhost: nodedown`, try running the script as root (prefixing the command with sudo).
+
+You can check that ejabberd is started and working with (often run as root):
+
+```bash
+ejabberdctl status
+> The node ejabberd@FQDN is started with status: started
+> ejabberd 2.1.10 is running in that node
+```
+
+### For older Debian-based distros
 You then can start Ejabberd with the following command:
 
 ```bash
