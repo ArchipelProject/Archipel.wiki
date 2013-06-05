@@ -46,7 +46,7 @@ Then you can clone the repo. You'll need a recent version of Git (at least 1.6.5
 
 ### Installing the application
 
-To get up and running with Archipel, you will need to install the agent in your web server. Follow this link : [[Installation: Client]]
+To get up and running with Archipel, you will need to install the client in your web server. Follow this link : [[Installation: Client]]
 
 To set up your hypervisors, you have 2 options :
   * You can install Archipel Agent in your existing hypervisor(s) : [[Installation: Agent]]
