@@ -210,7 +210,7 @@ geolocalization             = False
 
 ## The Post Script
 
-The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be red from `/stateless/scripts/archipel-mount-post`.
+The post-script will be executed after ANSOS initialization, just before starting the actual Archipel process. By default, the script will be read from `/stateless/scripts/archipel-mount-post`.
 
  This script should contain at least the the mount command for the data files:
 
