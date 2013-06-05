@@ -6,24 +6,9 @@ Guys, we don't exactly know why it seems to be so hard for you to drop the defau
 
 **Important note**: If you can't start ejabberd with this config file, this is mainly because something is wrong with your module installation, and Archipel will certainly not work.
 
-This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. Note you have to replace all ```FQDN``` by your accessible fully qualified domain name manually or with:
+This sample file contains the ejabberd configuration needed for Archipel. It is not ready for production, but allows you to quickly start playing with Archipel. 
 
-    sed -i 's/FQDN/your.fqnd.com/' /etc/ejabberd/ejabberd.cfg
-
-If you have not access to a DNS, you need to add in all the `/etc/hosts` files of your platform:
-
-    X.X.X.X    your.fqdn.com
-
-Generate your self-signed certificate if you don't have any. 
-
-**Important note**: Be sure to enter your FQDN when asked for "Common Name (e.g. server FQDN or YOUR name)".
-
-    openssl req -new -x509 -newkey rsa:1024 -days 3650 -keyout /etc/ejabberd/privkey.pem -out /etc/ejabberd/ejabberd.pem
-    openssl rsa -in /etc/ejabberd/privkey.pem -out /etc/ejabberd/privkey.pem
-    cat /etc/ejabberd/privkey.pem >> /etc/ejabberd/ejabberd.pem
-    rm /etc/ejabberd/privkey.pem
-
-WARNING: some file paths need to be tweaked to match your ejabberd install.
+WARNING: some file paths may need to be tweaked to match your ejabberd install.
 
 ```erlang
 %%%
@@ -187,6 +172,22 @@ WARNING: some file paths need to be tweaked to match your ejabberd install.
  ]}.
 ```
 
+Note you have to replace all ```FQDN``` by your accessible fully qualified domain name manually or with:
+
+    sed -i 's/FQDN/your.fqnd.com/' /etc/ejabberd/ejabberd.cfg
+
+If you have not access to a DNS, you need to add in all the `/etc/hosts` files of your platform:
+
+    X.X.X.X    your.fqdn.com
+
+Generate your self-signed certificate if you don't have any. 
+
+**Important note**: Be sure to enter your FQDN when asked for "Common Name (e.g. server FQDN or YOUR name)".
+
+    openssl req -new -x509 -newkey rsa:1024 -days 3650 -keyout /etc/ejabberd/privkey.pem -out /etc/ejabberd/ejabberd.pem
+    openssl rsa -in /etc/ejabberd/privkey.pem -out /etc/ejabberd/privkey.pem
+    cat /etc/ejabberd/privkey.pem >> /etc/ejabberd/ejabberd.pem
+    rm /etc/ejabberd/privkey.pem
 
 ## Start Ejabberd
 
