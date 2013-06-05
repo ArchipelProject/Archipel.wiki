@@ -40,7 +40,7 @@ It will open the Preferences window:
 
  * **Welcome page URL**: The URL of the page that will be displayed when no entity is selected
  * **Module loading delay time**: The time to wait before actually loading a module when an entity is selected.
- * **BOSH Resource**: The XMPP ressource to use. It can be whatever you want. Just keep in mind that a JID cannot be connect several times with the same resource.
+ * **BOSH Resource**: The XMPP resource to use. It can be whatever you want. Just keep in mind that a JID cannot be connect several times with the same resource.
  * **Language**: The language of the user interface (need to reload of the application)
  * **Use animation**: Use eye candy animations
  * **XMPP Monitoring**: Enable the traffic LED activity (it decreases performances)
