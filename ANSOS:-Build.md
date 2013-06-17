@@ -27,7 +27,7 @@ mkdir -p $BASEDIR/{BUILD,BUILDROOT,RPMS,SOURCES,SPECS,SRPMS}
 Then be sure all dependencies are installed:
 
 ```bash
-yum install livecd-tools appliance-tools-minimizer rpm-build createrepo make automake autoconf sudo wget
+yum install livecd-tools appliance-tools-minimizer rpm-build createrepo make automake autoconf sudo wget tar
 ```
 
 > NOTE: In CentOS mode, your need to install the [[EPEL|http://fedoraproject.org/wiki/EPEL]] repository and `appliance-tools-minimizer` will not be available
