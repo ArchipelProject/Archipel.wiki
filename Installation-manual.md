@@ -3,13 +3,14 @@ This page will explain how to install Archipel, from the nightly build or from t
 
 ![example-master](http://dl.dropbox.com/u/75505198/archipel/xmpp-example-master.jpg)
 
-## General tasks
+## Central services
 
-This part describes how to install needed stuff for Archipel.
+Archipel requires some central services to be available. They do not have to be running on the same machine.
 
-#### Get ejabberd
+### ejabberd (XMPP server)
+
 You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at least 2.1.6.
-At this time, Archipel only supports ejabberd as XMPP server. This server can then use S2S to connect to other kind of XMPP server if you need.
+At this time, Archipel only supports ejabberd as XMPP server. If you want to integrate your setup in an existing XMPP environment, you can use S2S to connect to other kind of XMPP server.
 Use ejabberd 2.1.X (or you want to configure multi XMPP server 2.1.6+)
 
 #### Configure ejabberd
@@ -23,6 +24,15 @@ Then, follow these instructions:
 * OpenSUSE-like (11.4, 12.1): [[Follow this link|https://github.com/ArchipelProject/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(OpenSuSe-12.1-Like)]]
 * Windows-like (XP,7,2000,2003,2008): [[Follow this link|https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Windows-Like)]]
 
+### Central agent (nightlies only)
+
+Optionally, install this small Python daemon to unlock some extra Archipel functionality, such as Platform Requests.
+
+[[Follow this link|Central agent]] for installation instructions.
+
+### Archipel Client hosting
+
+The client is a self-contained Web application. You can deliver it through your web server of choice, or you can skip this totally and use [[our hosted version|http://app.archipelproject.org]].
 
 ## Archipel installation
 
