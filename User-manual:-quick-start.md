@@ -86,7 +86,7 @@ Once the virtual machine has been initialized, you must answer to its _subscript
 
 [[http://dl.dropbox.com/u/7451919/Archipel%20Manual%20Arts/Screenshot%202011-05-20%20%C3%A0%2013.47.52.PNG]]
 
-Then the virtual machine will appear in your roster in a _Not defined_ status. The virtual machine is now ready to be configured.
+Then the virtual machine will appear in your roster in a _Not defined_ status. The virtual machine is now ready to be configured. Create and connect a virtual hard drive, connect an ISO image, or add whatever other media you may need, and your virtual machine will be ready to boot. Don't forget to configure a NIC if you need network connectivity on the VM.
 
 ## Creating a group
 
