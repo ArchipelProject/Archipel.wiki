@@ -12,10 +12,12 @@ It is an autonomous entity which you can start anywhere you want (typically, in 
 Archipel central agent is a new entity which must be considered as beta state for now.
  
 ## Installation
+
+It is recommended to install central agent on the same server that runs ejabberd. But it could be anywhere else (i.e. one of your hypervisors).
  
 ### From published package on pypi (will be available when beta7 is out)
  
-As root, run on your hypervisor :
+As root, run :
  
     easy_install archipel-central-agent
  
