@@ -10,7 +10,7 @@ If you are having problems with your browser, you can start an embedded HTTP ser
 Installation of Archipel GUI from source is a little bit more tricky. Follow the next steps carefully
 
 ### Prerequisites
-This part will guide you through the installation of the client (the web GUI)
+This part will guide you through the installation of the client (the web GUI).
 The only prerequisites for building Archipel Client are:
 
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after; you don't need Java to use Archipel.)
