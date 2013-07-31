@@ -6,7 +6,7 @@
 
 ## Needed XEPs
 
-Ejabberd is not a strong prerequesites, but we have found that for now, it is the only one that implements correctly the needed XEPs. For info, Archipel requires a correct implementation of the following:
+Ejabberd is not a strong prerequesite, but we have found that for now, it is the only one that correctly implements the needed XEPs. For info, Archipel requires a correct implementation of the following:
 
 ```
 * XEP-0020:	Feature Negotiation
@@ -23,4 +23,4 @@ Ejabberd is not a strong prerequesites, but we have found that for now, it is th
 * XEP-0206:	XMPP Over BOSH
 ```
 
-Without these minimal version, the system **will** go wrong...
+Without these minimal versions, the system **will** have problems...
