@@ -1,1 +1,1 @@
-#REDIRECT [[General: FAQ]]
+See [[General: FAQ]]
