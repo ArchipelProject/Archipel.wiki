@@ -3,6 +3,7 @@
 * libvirtd : 0.8.8 +
 * ejabberd : 2.1.6 - 2.1.11
     * there is a known bug with 2.1.13, see #825
+* See also [[Installation: Agent]] and [[Installation: Client]].
 
 ## Needed XEPs
 
