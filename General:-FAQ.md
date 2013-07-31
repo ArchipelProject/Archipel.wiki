@@ -65,7 +65,7 @@ Also note that the VNC connections are initiated from your browser using a webso
 #### I can take a snapshot but when I try reverting vm doesn't come back
 If you are using centos 6.0 (http://lists.centos.org/pipermail/centos-virt/2011-October/002649.html), taking a snapshot through the binary savevm isn't supported with version 0.8.1 of libvirt. You can either wait for the release of centos 6.1, or use the Continuous Realease repo and benefit from libvirt 0.8.7. Have a look here: http://lists.centos.org/pipermail/centos-announce/2011-September/018078.html
 
-Follow those 5 steps:
+Follow these 5 steps:
 
 * yum install centos-release-cr
 * add "priority 1" at the end of /etc/yum.repos.d/CentOS-CR.repo
