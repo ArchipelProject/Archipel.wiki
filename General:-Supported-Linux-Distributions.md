@@ -1,6 +1,6 @@
 ## Archipel GUI
 
-Archipel GUI is known to work on :
+Archipel GUI is known to work with:
 
  * Safari / Webkit
  * Google Chrome / Chromium
@@ -12,7 +12,7 @@ Archipel GUI is known to work on :
 
 ## Archipel Agent
 
-Archipel Agent is known to run well on :
+Archipel Agent is known to run well on:
 
  * Fedora
  * Ubuntu 10.10 / 11.04 / 12.04 / 13.04
