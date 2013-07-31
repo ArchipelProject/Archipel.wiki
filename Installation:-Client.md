@@ -7,14 +7,14 @@ If you are having problems with your browser, you can start an embedded HTTP ser
 
 ## Installing from the sources
 
-Installation of Archipel GUI from source is a little bit more tricky. Follow the next steps carefully
+Installation of Archipel GUI from source is a little bit more tricky. Follow the next steps carefully.
 
 ### Prerequisites
 This part will guide you through the installation of the client (the web GUI).
 The only prerequisites for building Archipel Client are:
 
  * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after; you don't need Java to use Archipel.)
- * a real web browser (forget IE it forgets us).
+ * a real web browser (forget IE, it forgets us).
  * unzip
  * python
 
@@ -26,7 +26,7 @@ Bootstrap is the script that will build everything necessary for Archipel Client
 
 The bootstrap will first check to make sure all of Archipel's submodules are initialized. (If you just cloned the repository, they aren't.) So it will start to run ```git submodule update --init```. This has to be done in the same directory in which you ran `git clone`.
 
-After that, you can enter the ArchipelClient folder, and run `./bootstrap`
+After that, you can enter the ArchipelClient folder, and run `./bootstrap`.
 
     ##############################################################################
     #                                                                            #
