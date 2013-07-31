@@ -1,33 +1,32 @@
 ## Installing from the nightlies
 
-Archipel client is full Javascript. It doesn't need any back end, database, php, java or anything else. To install it, just uncompress the archive into a HTTP server directory, and access it with your browser.
+Archipel client (Archipel GUI) is entirely JavaScript. It doesn't need any back end, database, PHP, Java or anything else. To install it, just decompress the archive into an HTTP server directory, and access it with your browser.
 
-If are having problems with your browser, you can start an embedded HTTP server with `python -m SimpleHTTPServer` or `python -m http.server` and access Archipel via http://localhost:8000/.
+If you are having problems with your browser, you can start an embedded HTTP server with `python -m SimpleHTTPServer` or `python -m http.server` and access Archipel via http://localhost:8000/.
 
 
 ## Installing from the sources
 
-Installation of Archipel GUI from the source is a little bit more tricky. Follow the next steps carefully
+Installation of Archipel GUI from source is a little bit more tricky. Follow the next steps carefully
 
 ### Prerequisites
 This part will guide you through the installation of the client (the web GUI)
 The only prerequisites for building Archipel Client are:
 
- * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after, you don't need Java to use Archipel)
- * a real WebBrowser (forget IE it forgets us).
+ * SUN's JDK or OpenJDK. (don't panic, java is only needed by the Cappuccino build tools, you can remove it after; you don't need Java to use Archipel.)
+ * a real web browser (forget IE it forgets us).
  * unzip
  * python
 
 ### Bootstrap
 
-Bootstrap is the script that will build all needed things for archipel client.
+Bootstrap is the script that will build everything necessary for Archipel Client.
 
 #### Submodules initialization
 
-The bootstrap will first checks if all Archipel's submodules are initialized. While you just cloned the
-repository, they aren't. So it will start to run ```git submodule update --init```. This has to be done where you have made `git clone`
+The bootstrap will first check to make sure all of Archipel's submodules are initialized. (If you just cloned the repository, they aren't.) So it will start to run ```git submodule update --init```. This has to be done in the same directory in which you ran `git clone`.
 
-After that, you can enter the ArchipelClient, and run `./bootstrap`
+After that, you can enter the ArchipelClient folder, and run `./bootstrap`
 
     ##############################################################################
     #                                                                            #
@@ -51,15 +50,15 @@ After that, you can enter the ArchipelClient, and run `./bootstrap`
 
      * Continue ? [y/n] :
 
-When this is ok, ```bootstrap``` won't ask you to update submodules as it will have touched a
-file named ```.submodules_initialized```. If you want to retry sync, just remove this file and run
-```bootstrap``` again
+When this is done, ```bootstrap``` won't ask you to update submodules as it will have touched a
+file named ```.submodules_initialized```. If you want to sync again, just remove this file and rerun
+```bootstrap```.
 
 #### Configuration of the build
 
-```bootstrap``` will ask you if you want to build all necessary Frameworks, apply the
+```bootstrap``` will ask you if you want to build all necessary frameworks, apply the
 Cappuccino frameworks and export the release as a flattened ready-to-run web application.
-You should say ```yes``` to all questions.
+You should answer ```yes``` to all questions.
 
 
     ##############################################################################
@@ -105,7 +104,7 @@ You should say ```yes``` to all questions.
 
 #### Building
 
-When you confirm the build starts :
+When you confirm, the build starts:
 
     * Do you confirm ? [y/n] :
     * Building Cappuccino
@@ -134,13 +133,12 @@ When you confirm the build starts :
     * Continue ? [y/n] :
 
 #### You are done with Archipel Client
-The builded version of Archipel Client is available to your export path. Just put it in a
-HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready
-to go.
+The built version of Archipel Client is available in your export path. Just put it in a
+HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready to go.
 
 ### Common Errors
 
-`(pipe) too many open files` : Try to increase your ulimit -n value (related to open file numbers) with `ulimit -n 512`.
+`(pipe) too many open files`: Try to increase your ulimit -n value (related to open file numbers) with `ulimit -n 512`.
 
 ***
 > [[Back to Installation Manual|Installation manual]]
