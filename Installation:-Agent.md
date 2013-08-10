@@ -37,7 +37,10 @@ Assuming you have a clone of the repo:
     # cd /path/to/clone/ArchipelAgent/
     # ./buildAgent -d
 
-> **IMPORTANT NOTE (2011/10/20)**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler xmpppy sqlalchemy numpy  python-magic
+> **NOTE 1**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler xmpppy sqlalchemy numpy  python-magic
+
+> **NOTE 2**: If you want to encrypt XMPP communication using SSL, you need a more recent version of xmpppy. To install it from source :
+    sudo pip install git+git://github.com/normanr/xmpppy.git
 
 ## Post install things
 
