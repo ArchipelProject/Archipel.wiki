@@ -23,7 +23,7 @@ Are you kidding?
 501 error means "Not Implemented". This is because your agent can't process the request (i.e. your request has not been caught by any XMPP handlers). There are several reasons:
 
 * One of the agent's modules has not been loaded for some reason. Carefully read the beginning of archipel.log to track down ```ERROR``` messages in the early initialization process. Most of these errors are due to missing configuration tokens.
-* Otherwise, you are not up to date. Even if you think you are, you are not. Try to [[Reset EGG installation]].
+* Otherwise, you are not up to date. Even if you think you are, you are not. Try to [[Developer: Reset EGG installation]].
 
 #### I have a "XMLNotWellFormed" error when connecting to the server on Ubuntu
 Install the xmpppy package with easy_install, the package in Ubuntu is too old.
