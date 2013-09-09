@@ -51,7 +51,7 @@ cd /tmp
 svn co https://svn.process-one.net/ejabberd-modules
 cd ejabberd-modules/mod_admin_extra/trunk
 ./build.sh
-cp ebin/mod_admin_extra.beam /usr/lib64/erlang/lib/ejabberd-2.1.9/ebin/
+cp ebin/mod_admin_extra.beam /usr/lib64/erlang/lib/ejabberd-*/ebin/
 ```
 
 Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace FQDN with your fqdn:
