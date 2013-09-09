@@ -30,7 +30,7 @@ Next step: set kvm, ejabberd and libvirt flags than install it and put ejabberd/
 echo "app-emulation/libvirt lvm pcap python qemu sasl macvtab" >> /etc/portage/package.use
 echo "app-emulation/qemu vhost-net" >> /etc/portage/package.use
 echo "net-im/ejabberd mod_irc mod_muc mod_pubsub mod_statsdx" >> /etc/portage/package.use
-emerge libvirt qemu iptables bridge-utils dbus
+emerge libvirt qemu iptables bridge-utils dbus subversion
 rc-update add libvirtd default
 emerge ejabberd
 rc-update add ejabberd default
@@ -39,9 +39,11 @@ rc-update add ejabberd default
 Now we have to generate a new ejabberd certificate
 
 ```bash
+cd /tmp
 openssl req -new -x509 -newkey rsa:1024 -days 3650 -keyout jabberkey.pem -out jabbercert.pem
 openssl rsa -in jabberkey.pem -out jabberkey.pem
 cat jabberkey.pem >> jabbercert.pem
+cp jabbercert.pem /etc/jabber/ejabberd.pem 
 ```
 
 Gentoo has no support for the ejabberd modul mod_admin_extra, so we have to recompile it:
@@ -53,7 +55,6 @@ cd ejabberd-modules/mod_admin_extra/trunk
 ./build.sh
 cp ebin/mod_admin_extra.beam /usr/lib64/erlang/lib/ejabberd-*/ebin/
 ```
-
 Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace FQDN with your fqdn:
 
 ```bash
@@ -85,7 +86,7 @@ Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace F
   %% {4560, ejabberd_xmlrpc, []},
 
   {5222, ejabberd_c2s, [
-            {certfile, "/etc/ejabberd/ejabberd.pem"},
+            {certfile, "/etc/jabber/ejabberd.pem"},
             {access, c2s},
             {max_stanza_size, 65536000}
                ]},
@@ -106,7 +107,7 @@ Last thing: put this ejabberd config into /etc/jabber/ejabberd.cfg and replace F
 {route_subdomains, s2s}.
 {s2s_use_starttls, true}.
 {s2s_default_policy, allow}.    
-{s2s_certfile, "/etc/ejabberd/ejabberd.pem"}.
+{s2s_certfile, "/etc/jabber/ejabberd.pem"}.
 
 
 %%%   ==============
