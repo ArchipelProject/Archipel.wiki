@@ -26,8 +26,8 @@ To boot your Servers by PXE with ANSOS you will need:
 
 ### Configure TFTP Server
 
-* initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img
-* Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64
+* initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img (In newer ISO's it is initrd0.img)
+* Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64 (In newer ISO's it is vmlinuz0)
 
 ### Define your ANSOS remote rootfs
 
