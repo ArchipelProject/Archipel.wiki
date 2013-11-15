@@ -35,8 +35,9 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
 
 {listen,
  [
+
   %% If you have compiled the ejabberd-xmlrpc, uncomment the following line
-  %% {4560, ejabberd_xmlrpc, []},
+  %%{4560, ejabberd_xmlrpc, [{access_commands, [{xmlrpcaccess, all, []}]}]},
 
   {5222, ejabberd_c2s, [
             {access, c2s},
@@ -44,18 +45,22 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
             {certfile, "/etc/ejabberd/ejabberd.pem"},
             {max_stanza_size, 65536000}
                ]},
+
   {5269, ejabberd_s2s_in, [
             {max_stanza_size, 65536000}
                ]},
+
+  %% BOSH service
   {5280, ejabberd_http, [
              http_bind,
-             http_poll,
-             web_admin
+             http_poll
                ]},
+
   %% Make a SSL version of the BOSH service
   {5281, ejabberd_http, [
              http_bind,
              http_poll,
+             web_admin,
              tls,{certfile, "/etc/ejabberd/ejabberd.pem"}
                ]}
  ]}.
@@ -94,12 +99,12 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
 %% if you HAVE NOT compiled ejabberd-xmlrpc module, you
 %% Need to declare all your hypervisors as ejabberd admin
 %% The hypervisor JID is defined in archipel.conf. By default it
-%% it is hypervisor@FQDN 
+%% it is hypervisor@FQDN.
+%% You can also use archipel-ejabberdadmin tool to add them 
+%% directly to the ejabberd database.
 
-{acl, admin, {user, "hypervisor", "FQDN"}}.
+%% {acl, admin, {user, "hypervisor", "FQDN"}}.
 %% {acl, admin, {user, "hypervisor-x", "FQDN"}}.
-%% {acl, admin, {user, "hypervisor-n", "FQDN"}}.
-
 
 %%%   ============
 %%%   ACCESS RULES
@@ -107,7 +112,7 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
 {access, max_user_sessions, [{10, all}]}.
 {access, local, [{allow, local}]}.
 {access, c2s, [{deny, blocked}, {allow, all}]}.
-{access, c2s_shaper, [{none, admin}, {none, all}]}.
+{access, c2s_shaper, [{none, admin}, {fast, all}]}.
 {access, s2s_shaper, [{fast, all}]}.
 {access, announce, [{allow, admin}]}.
 {access, configure, [{allow, admin}]}.
@@ -115,6 +120,7 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
 {access, muc, [{allow, all}]}.
 {access, muc_create, [{allow, local}]}.
 {access, pubsub_createnode, [{allow, all}]}.
+{access, xmlrpcaccess, [{allow, admin}]}.
 
 
 %%%   ================
