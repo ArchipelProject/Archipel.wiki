@@ -3,7 +3,7 @@ Archipel central agent is an optional module which enables advanced features of 
 For example :
  
 - track the state of your hypervisors
-- when an hypervisor gets online or becomes unavailable, start its VMs somewhere else
+- when an hypervisor gets offline or becomes unavailable, start its VMs somewhere else
 - [TODO] high availability support
 - [TODO] platform statistics and accounting
  
