@@ -43,18 +43,29 @@ Finalize the installation by typing :
     archipel-central-agent-initinstall -x your_ejabberd_server_FQDN
  
 ## Configuring your agents
+
+### Hypervisor Agents
  
 You need to configure your archipel agents to communicate with the central agent.
  
 For this, in your agent, edit /etc/init.d/archipel.conf, and in the modules section, set "centraldb" and "vmparking" to True.
+
+### Central Agent
  
 The configuration file for the central agent is in /etc/archipel/archipel-central-agent.conf
  
 You can adjust the following parameters :
  
 #### Distibuted mode
- 
-centralagent parameter can be set to "auto" or "force".
+
+```
+[CENTRALAGENT]
+# centralagent can be :
+#  - auto (default) : will be central agent if there is none already started
+#  - force : will be central agent (be careful to configure only one of your hypervisors this way)
+centralagent               = auto
+```
+
  
 "auto" is the default mode. In this mode, the central agent listens to a pubsub to check that another central agent is not in operation before launching. This way, you can create 2 central agents in order to make it highly available.
  
@@ -62,4 +73,9 @@ If you are sure you only want one central agent, you can switch "centralagent" p
  
 #### Central DB
  
-The central agent stores all the platform information in a sqlite file. The default is to put it in the "vms" folder.
+The central agent stores all the platform information in a sqlite file.
+
+```
+# location of the central agent database. Must be readable by all central agent instances.
+database                   = %(archipel_folder_lib)s/central_db.sqlite3
+```
