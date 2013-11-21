@@ -50,6 +50,26 @@ You need to configure your archipel agents to communicate with the central agent
  
 For this, in your agent, edit /etc/init.d/archipel.conf, and in the modules section, set "centraldb" and "vmparking" to True.
 
+```
+[MODULES]
+
+action_scheduler            = True
+centraldb                   = True
+geolocalization             = True
+hypervisor_health           = True
+hypervisor_network          = True
+hypervisor_vmcasts          = True
+iphone_notification         = False
+oomkiller                   = True
+snapshoting                 = True
+storage                     = True
+virtualmachine_appliance    = True
+vnc                         = True
+xmppserver                  = True
+vmparking                   = True  # needs centraldb to be activated
+
+```
+
 ### Central Agent
  
 The configuration file for the central agent is in /etc/archipel/archipel-central-agent.conf
@@ -79,3 +99,5 @@ The central agent stores all the platform information in a sqlite file.
 # location of the central agent database. Must be readable by all central agent instances.
 database                   = %(archipel_folder_lib)s/central_db.sqlite3
 ```
+
+[TBC for shared storage db]
