@@ -22,6 +22,12 @@ As root, run :
     easy_install archipel-central-agent
  
 ### From source :
+
+First install the dependencies witch easy_install
+
+    easy_install sqlalchemy xmpppy
+
+Next proceed to installation
  
     cd clone_of_archipel_repo/ArchipelAgent
     ./buildCentralAgent -d
