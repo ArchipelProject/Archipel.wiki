@@ -237,6 +237,8 @@ ejabberdctl status
 > ejabberd 2.1.8 is running in that node
 ```
 
+### Failed RPC connection troubles
+
 If you are getting `Failed RPC connection to the node ejabberd@localhost: nodedown`, modify your /etc/ejabberd/ejabberdctl.conf:
 
     ERLANG_NODE=ejabberd@FQDN
