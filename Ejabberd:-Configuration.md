@@ -241,6 +241,36 @@ If you are getting `Failed RPC connection to the node ejabberd@localhost: nodedo
 
     ERLANG_NODE=ejabberd@FQDN
 
+**Note :** ejabberdctl command will try to reach the epmd daemon listening to localhost as defined in /etc/ejabberd/ejabberdctl.conf by default.
+
+```
+#.
+#' INET_DIST_INTERFACE: IP address where this Erlang node listens other nodes
+#
+# This communication is used by ejabberdctl command line tool,
+# and in a cluster of several ejabberd nodes.
+#
+# Default: 127.0.0.1
+#
+#INET_DIST_INTERFACE=127.0.0.1
+```
+
+So the command first tries to resolve hostname via inet:gethostbyname, and gets hosts FQDN and public IP via dns (since /etc/resolv.conf have "search" line). Then it tries to connect to epmd port on that public IP, but as epmd is listening only on 127.0.0.1 it will failed. 
+
+In this case, you will have to add an entry to your /etc/hosts file :
+
+```
+127.0.0.1    FQDN ShortName
+```
+
+example : 
+
+```
+127.0.0.1    archipel.local archipel
+```
+
+It is not recommended to make the epmd daemon listening on 0.0.0.0 (or don't forget to add iptables rules).
+
 ## Register an admin account 
 You need to register a XMPP admin account (if you want archipel to work out of the box, just name it ```admin```):
 
