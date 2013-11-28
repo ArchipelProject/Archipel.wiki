@@ -78,9 +78,9 @@ xmpp_pubsub_server          = pubsub.%(xmpp_server)s
 archipel_root_admins        = admin@%(xmpp_server)s
 
 # the ip of this machine. It can be :
-# - auto : the IP if found using a Internet request. Beware of static hosts entry on your system.
+# - auto : the IP if found using a Internet request.
+# - gateway_interface : Using ip address configured on default gateway interface
 # - X.X.X.X : manual ip
-# - FQDN
 machine_ip                  = auto
 
 # if set to True, XMPP layer uses avatars
@@ -100,16 +100,19 @@ libvirt_uri                 = qemu:///system
 # - restrictive: you need to explicitely declare what modules to load in MODULES
 module_loading_policy       = restrictive
 
-
+# [OPTIONAL] This parameters makes Archipel able to run in stateless mode.
+# stateless mode needs some kernel parameters. please read the documentation (which is not available now :)
+# about it, or leave it set to False
+stateless_node              = False
 
 #
-# Random VCARD information
+# VCARD information - They CANNOT be empty
 #
 [VCARD]
-orgname     = TrivialDev
+orgname     = Archipel Corp
 orgunit     = Dev
-userid      = contact@trivialdev.com
-locality    = Paris
+userid      = contact@archipelproject.org
+locality    = San Francisco
 url         = http://archipelproject.org
 categories  = Archipel
 
@@ -131,7 +134,7 @@ hypervisor_xmpp_password    = PARAM_HYPERVISOR_PASSWORD
 # the hostname is used
 hypervisor_name             = auto
 
-# the sqlite3 db file to store hypervirsor informations
+# the sqlite3 db file to store hypervisor informations
 hypervisor_database_path    = %(archipel_folder_lib)s/hypervisor.sqlite3
 
 # the default avatar to use for hypervisor, relative to
@@ -174,6 +177,7 @@ maximum_lock_time               = 1
 vm_permissions_database_path    = /permissions.sqlite3
 
 # if set to false, all space in virtual machine names will be replaced by a '-'
+# note that for xen backend this option has no effect as xen does'nt handle spaces in names.
 allow_blank_space_in_vm_name    = True
 
 # [OPTIONAL] this will allow to block access to block devices
@@ -235,6 +239,7 @@ xmpppy_debug                = False
 [MODULES]
 
 action_scheduler            = True
+centraldb                   = False
 geolocalization             = True
 hypervisor_health           = True
 hypervisor_network          = True
@@ -246,8 +251,7 @@ storage                     = True
 virtualmachine_appliance    = True
 vnc                         = True
 xmppserver                  = True
-platformrequest             = False
-vmparking                   = True
+vmparking                   = False  # needs centraldb to be activated
 
 
 ###############################################################################
@@ -346,10 +350,10 @@ repository_path             = %(archipel_folder_data)s/repo
 temp_path                   = %(archipel_folder_data)s/tmp
 
 # the name of vmcast
-own_vmcast_name             = Local VM casts of $HOSTAME
+own_vmcast_name             = Local VM casts of $HOSTNAME
 
 # vmcast description
-own_vmcast_description      = This is the own vmcast feed of the hypervisor $HOSTAME
+own_vmcast_description      = This is the own vmcast feed of the hypervisor $HOSTNAME
 
 # hypervisor VMCast UUID (must be unique for entire plateform)
 own_vmcast_uuid             = %(archipel_general_uuid)s
@@ -422,9 +426,9 @@ database                    = %(archipel_folder_lib)s/scheduler.sqlite3
 [XMPPSERVER]
 
 # choose the if you wan to use the XMLRPC API to manage
-# the XMPP Server administration. Note that using XMLRPC
+# Shared Roster Groups. Note that using XMLRPC
 # API need to compile and install ejabberd_xmlrpc module
-# If it is set to False, we will use the XMPP API
+# If it is set to False, Shared Roster Group management will be disabled
 use_xmlrpc_api      = False
 
 # XMLRPC API ONLY: The ejabberd XMLRPC server host
@@ -433,11 +437,9 @@ xmlrpc_host         = %(xmpp_server)s
 # XMLRPC API ONLY: The ejabberd XMLRPC server port
 xmlrpc_port         = 4560
 
-# XMLRPC API ONLY: The ejabberd XMLRPC server admin account
-xmlrpc_user         = admin
-
-# XMLRPC API ONLY: The ejabberd XMLRPC server admin password
-xmlrpc_password     = password
+# XMLRPC API ONLY : Use SSL for xmlrpc, need a ssl proxy as
+# xmlrpc module does'nt hanle SSL. Read more information on the wiki
+xmlrpc_sslonly      = False
 
 # [OPTIONAL] if set to True, all new virtual machines will be added automatically
 # in a shared roster group named like auto_group_name
@@ -449,6 +451,7 @@ auto_group          = False
 # in the same group, just use the same name
 auto_group_name_virtualmachines     = All Virtual Machines
 auto_group_name_hypervisors         = All Hypervisors
+auto_group_name_users               = All Users
 
 
 # [OPTIONAL] this define what kind of entities will be automatically added
@@ -476,7 +479,7 @@ vnc_only_ssl                = False
 # Not tha websocket activation will be logged on STDOUT (not in archipel.log)
 # You will need to launch 'runarchipel' manually, or remove the /dev/null
 # redirection in Archipel init script
-vnc_enable_websocket_debug  = True
+vnc_enable_websocket_debug  = False
 
 
 
@@ -488,11 +491,11 @@ vnc_enable_websocket_debug  = True
 # path for libvirt network filters
 libvirt_nw_filters_path     = /etc/libvirt/nwfilter
 
-#
-# PARKING module configuration
-#
-[VMPARKING]
 
-# path for shared parking database file
-database                    = %(archipel_folder_lib)s/shared_parking.sqlite3
+#
+# CENTRALDB module configuration
+#
+[CENTRALDB]
+# jid (without domain) of the central agent
+central_agent_jid            = centralagent@%(xmpp_server)s
 ```
