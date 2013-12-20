@@ -4,6 +4,16 @@ This tutorial assumes you are running Archipel in production environment. Thus, 
 
 If there's anything more that needs to be covered in this article, feel free to include it or contact Nowaker on freenode/#archipel.
 
+## XMLRPC is currently broken in Archipel. DISABLE IT.
+
+XMLRPC is wide open to anyone, even anonymous. If you enabled it, please disable it:
+
+```
+  %% {4560, ejabberd_xmlrpc, []},
+```
+
+Refer to [#1001](https://github.com/ArchipelProject/Archipel/pull/1001) for more information.
+
 ## "define" and "xmldesc" permissions on the virtual machine
 
 Untrusted user should not be given the "define" permission. It allows user to edit the XML descriptor of the virtual machine where they can set **all** they want. In worst case, local disk on host (e.g. /dev/sda) can be mounted read-only to virtual machine and all the data can be read.
