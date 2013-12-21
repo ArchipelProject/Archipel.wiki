@@ -4,7 +4,7 @@ This tutorial assumes you are running Archipel in production environment. Thus, 
 
 If there's anything more that needs to be covered in this article, feel free to include it or contact Nowaker on freenode/#archipel.
 
-## XMLRPC is currently broken in Archipel. DISABLE IT.
+## XML-RPC.
 
 XMLRPC is wide open to anyone, even anonymous. If you enabled it, please disable it:
 
@@ -36,8 +36,6 @@ Use this ejabberd config to encrypt all channels but XML-RPC. We have analyzed a
 
 ```
 {listen, [
-  {4560, ejabberd_xmlrpc, []},
-
   {5222, ejabberd_c2s, [
     {access, c2s},
     starttls,
@@ -64,9 +62,9 @@ Use this ejabberd config to encrypt all channels but XML-RPC. We have analyzed a
 {s2s_certfile, "/etc/ejabberd/cert.pem"}.
 ```
 
-## Encrypted XML-RPC @ XMPP 
+## XML-RPC @ XMPP 
 
-If using ejabberd_xmlrpc and the hypervisors are not inside the trusted network, port 4560 should be encrypted as well. However, ejabberd_xmlrpc module does not support SSL so we must use some 3rd party software as proxy. We will use nginx here.
+Enabling XML-RPC allows anyone on the Internet to control your XMPP server, which is far from what you want to achieve. If you want XML-RPC in Archipel you should encrypt all XML-RPC traffic. You should also allow only your hypervisors' IPs to interact with XML-RPC. However, ejabberd_xmlrpc module supports neither SSL nor IP whitelists, so we must use some 3rd party software as proxy. We will use nginx here.
 
 We tell ejabberd_xmlrpc to listen on localhost only in ejabberd.cfg:
 ```
@@ -83,7 +81,10 @@ http {
     ssl_certificate_key /etc/ejabberd/cert.key;
     location / {
       proxy_pass http://localhost:4560;
-      proxy_set_header  X-Real-IP  $remote_addr;
+      proxy_set_header X-Real-IP $remote_addr;
+      allow 1.2.3.4;
+      allow 2.3.4.5;
+      deny all;
     }
   }
 }
@@ -95,7 +96,7 @@ Finally, we have to modify Archipel agent configuration to support XML-RCP over 
 # xmlrpc module does'nt hanle SSL. Read more information on the wiki
 xmlrpc_sslonly		= True
 ```
-This change makes XML-RPC traffic SSL secured.
+This change makes XML-RPC traffic SSL secured and available only to the hypervisors.
 
 ## Encrypted VNC
 
