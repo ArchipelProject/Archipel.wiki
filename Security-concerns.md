@@ -6,7 +6,7 @@ If there's anything more that needs to be covered in this article, feel free to 
 
 Changelog:
 
-- 2013-12-21 - XML-RPC security vulnerability resolved, follow [these instructions](#safe-and-encypted-xml-rpc--xmpp)
+- 2013-12-21 - XML-RPC security vulnerability resolved, follow [these instructions](https://github.com/ArchipelProject/Archipel/wiki/Security-concerns#safe-and-encypted-xml-rpc--xmpp)
 - 2013-12-20 - XML-RPC security vulnerability found, XML-RPC should be temporarily disabled before a fix is developed
 
 ## "define" and "xmldesc" permissions on the virtual machine
