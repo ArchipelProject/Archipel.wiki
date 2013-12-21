@@ -4,15 +4,9 @@ This tutorial assumes you are running Archipel in production environment. Thus, 
 
 If there's anything more that needs to be covered in this article, feel free to include it or contact Nowaker on freenode/#archipel.
 
-## XML-RPC.
+Changelog:
 
-XMLRPC is wide open to anyone, even anonymous. If you enabled it, please disable it:
-
-```
-  %% {4560, ejabberd_xmlrpc, []},
-```
-
-Refer to [#1001](https://github.com/ArchipelProject/Archipel/pull/1001) for more information.
+- 2013-12-21 - XML-RPC security vulnerability resolved, follow [https://github.com/ArchipelProject/Archipel/wiki/_preview#xml-rpc--xmpp](these instructions)
 
 ## "define" and "xmldesc" permissions on the virtual machine
 
