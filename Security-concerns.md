@@ -6,7 +6,7 @@ If there's anything more that needs to be covered in this article, feel free to 
 
 Changelog:
 
-- 2013-12-21 - XML-RPC security vulnerability resolved, follow [https://github.com/ArchipelProject/Archipel/wiki/_preview#xml-rpc--xmpp](these instructions)
+- 2013-12-21 - XML-RPC security vulnerability resolved, follow [these instructions](https://github.com/ArchipelProject/Archipel/wiki/_preview#xml-rpc--xmpp)
 
 ## "define" and "xmldesc" permissions on the virtual machine
 
