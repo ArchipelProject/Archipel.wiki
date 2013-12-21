@@ -6,7 +6,7 @@ If there's anything more that needs to be covered in this article, feel free to 
 
 Changelog:
 
-- 2013-12-21 - XML-RPC security vulnerability resolved, follow [these instructions](https://github.com/ArchipelProject/Archipel/wiki/_preview#xml-rpc--xmpp)
+- 2013-12-21 - XML-RPC security vulnerability resolved, follow [these instructions](#xml-rpc--xmpp)
 - 2013-12-20 - XML-RPC security vulnerability found, XML-RPC should be temporarily disabled before a fix is developed
 
 ## "define" and "xmldesc" permissions on the virtual machine
@@ -57,7 +57,7 @@ Use this ejabberd config to encrypt all channels but XML-RPC. We have analyzed a
 {s2s_certfile, "/etc/ejabberd/cert.pem"}.
 ```
 
-## XML-RPC @ XMPP 
+## Safe and encypted XML-RPC @ XMPP 
 
 Enabling XML-RPC allows anyone on the Internet to control your XMPP server, which is far from what you want to achieve. If you want XML-RPC in Archipel you should encrypt all XML-RPC traffic. You should also allow only your hypervisors' IPs to interact with XML-RPC. However, ejabberd_xmlrpc module supports neither SSL nor IP whitelists, so we must use some 3rd party software as proxy. We will use nginx here.
 
