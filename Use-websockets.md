@@ -34,7 +34,7 @@ Then, you will need several NPM packages and stuff:
 
 ```bash
 yum install expat-devel
-npm install ltx underscore log4js eventpipe node-expat dns-srv tav ws
+npm install ltx underscore log4js eventpipe node-expat dns-srv tav ws node-lumberjack node-uuid ejs
 ```
 
 > if you have some errors, just read them carefully, you mostly miss some development packages
