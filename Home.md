@@ -40,6 +40,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Reset ejabberd database|Developer: Reset ejabberd database]]
 * [[Develop modules|Developer: Modules]] _(Deprecated)_
 * [[APIs|Developer: APIs]]
+* [[3rd party tools|Developer: 3rd party tools]] 
 
 ## Miscellaneous
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VMs
