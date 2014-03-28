@@ -20,6 +20,8 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * gcc (sometimes needed to install some eggs dependencies)
  * python-devel (sometimes needed to install some eggs dependencies)
 
+Mixing OS packaged versions of libraries with easy_install/pip can cause some installation problems (seen on Ubuntu), therefore it is recommended to try to not mix both methods when possible and use easy_install/pip.
+
 ## Installation 
 
 You can choose between these two installation procedure
