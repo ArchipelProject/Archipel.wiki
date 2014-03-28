@@ -46,6 +46,10 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
             {max_stanza_size, 65536000}
                ]},
 
+  %% if you notice some issues with the health monitoring, it is likely that you need to comment the lines
+  %% starttls and certfile or upgrade xmpppy from source to be able to use SECURE BOSH
+  %% more information at https://github.com/ArchipelProject/Archipel/wiki/Installation:-Agent
+
   {5269, ejabberd_s2s_in, [
             {max_stanza_size, 65536000}
                ]},
