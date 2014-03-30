@@ -70,7 +70,7 @@ If you just installed your Ejabberd server, you need to create the following pub
 
 > **NOTE**: Since May 7 2012, for Master code users, usage of `archipel-vmparkingnode` is no more required. The command has been removed. Parking is now using a shared sqlite3 for performance improvement.
 
-If you want to use the vmparking feature, you need to declare your hypervisors as publisher. To do so, please do, for each hypervisor:
+If you want to use the vmparking feature, you need to declare your hypervisors as publisher. To do so, please do, for each  hypervisor:
 
     # archipel-vmparkingnode --jid=admin@FQDN --password=YOURPASSWORD -a hypervisor_jid@FQDN
 
@@ -133,6 +133,25 @@ Just go to your repository clone and perform:
 ### HOWTO run archipel not as root
 [Here is a small HOWTO](https://github.com/ArchipelProject/Archipel/wiki/Installation-serviceuser) with steps how to run Archipel as a not-root user.
 
+### Performance
+
+In order for the agent's server to deliver proper VM performances, the machine must have a recent CPU which supports Intel VT-x or AMD-V hardware virtualization. You can check if it is the case with this command:
+
+    # egrep -c '(vmx|svm)' /proc/cpuinfo
+
+Then if "kvm" is not available as an option for your VM's "Domain type" check that your bios has Virtualization Technology (VT) enabled for your CPU. "qemu" will work but it is a software emulation of the hardware and is extremely slow.
+
+
+Here is an example for a machine which needs its BIOS settings changed :
+
+    # kvm-ok
+    INFO: /dev/kvm does not exist
+    HINT:   sudo modprobe kvm_intel
+    INFO: Your CPU supports KVM extensions
+    INFO: KVM (vmx) is disabled by your BIOS
+    HINT: Enter your BIOS setup and enable Virtualization Technology (VT),
+          and then hard poweroff/poweron your system
+    KVM acceleration can NOT be used
 ***
 > [[Back to Installation Manual|Installation manual]]
  
