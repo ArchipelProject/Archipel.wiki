@@ -135,7 +135,7 @@ Just go to your repository clone and perform:
 
 ### Performance
 
-In order for the agent's server to deliver proper VM performances, the machine must have a recent CPU which supports Intel VT-x or AMD-V hardware virtualization. You can check if it is the case with this command:
+In order for the agent's server to deliver proper VM performances, the machine must have a recent CPU which supports Intel VT-x or AMD-V hardware virtualization. You can check if it is the case with this command, any value greater than zero is fine.
 
     # egrep -c '(vmx|svm)' /proc/cpuinfo
 
