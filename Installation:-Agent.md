@@ -5,7 +5,7 @@ This part will guide you through the installation of the agent.
 ## Prerequisites
 
 The prerequisites of Archipel Agent are a little bit more complicated than the ones for Client. You'll need :
- 
+
  * a decent version of Linux with the KVM module (fedora 13+ is great and fully tested)
  * a decent version of qemu (0.12.5 is great, and included into fedora 13)
  * a decent version of libvirt (0.8.7+) or trunk version.
@@ -22,7 +22,7 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
 
 Mixing OS packaged versions of libraries with easy_install/pip can cause some installation problems (seen on Ubuntu), therefore it is recommended to try to not mix both methods when possible and use easy_install/pip.
 
-## Installation 
+## Installation
 
 You can choose between these two installation procedure
 
@@ -35,14 +35,12 @@ As root, run from your hypervisor:
 
 Assuming you have a clone of the repo:
 
-    # easy_install apscheduler xmpppy sqlalchemy numpy
+    # easy_install apscheduler sqlalchemy numpy
     # cd /path/to/clone/ArchipelAgent/
     # ./buildAgent -d
 
-> **NOTE 1**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler xmpppy sqlalchemy numpy  python-magic
+> **NOTE**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler sqlalchemy numpy  python-magic
 
-> **NOTE 2**: If you want to encrypt XMPP communication using SSL, you need a more recent version of xmpppy. To install it from source :
-    sudo pip install git+git://github.com/normanr/xmpppy.git
 
 ## Post install things
 
@@ -108,7 +106,7 @@ The script will perform 10 connection commands with your XMPP Server ( ejabberd 
 
 ![test3](http://dl.dropbox.com/u/75505198/archipel/agent-test3.jpg)
 
-Note : If you don't use ejabberd xmlrpc module, the last two tests will fail (xmlrpc and admin_extra). But 
+Note : If you don't use ejabberd xmlrpc module, the last two tests will fail (xmlrpc and admin_extra). But
 don't worry, you can continue the installation process.
 
 ## Update Archipel Agent
@@ -154,4 +152,3 @@ Here is an example for a machine which needs its BIOS settings changed :
     KVM acceleration can NOT be used
 ***
 > [[Back to Installation Manual|Installation manual]]
- 

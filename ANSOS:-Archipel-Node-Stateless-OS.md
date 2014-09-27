@@ -52,7 +52,7 @@ You need to configure it like the following:
 
 ```ini
 [DEFAULT]
-xmpp_server                                 = your.xmppserver.com 
+xmpp_server                                 = your.xmppserver.com
 archipel_folder_lib                         = /stateless/lib/
 archipel_general_uuid                       = cf1c9dca-3e19-4200-9be2-ac1ddbff8997
 archipel_folder_data                        = /vm/
