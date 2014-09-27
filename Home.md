@@ -22,6 +22,9 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Dealing with versions| General: Dealing with versions]]
 * [[Prerequisites|General: Prerequisites]]
 
+## Give a try !
+* [Your Archipel setup in 10 using vagrant/puppet](https://github.com/ArchipelProject/puppet-archipel)
+
 ## Manual
 * [[Architecture & Concepts]]
 * [[Installation Manual]]
