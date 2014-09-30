@@ -31,12 +31,23 @@ As root, run from your hypervisor:
 
     # easy_install archipel-agent
 
-### From the sources or nightlies
+### From the sources 
 
-Assuming you have a clone of the repo:
+    # git clone https://github.com/ArchipelProject/Archipel.git
+    # cd /path/to/clone/Archipel/
+    # ./pull.sh
+
+pull.sh will initialize every submodules needed by the agent
+
+### Fron the nightlies
+
+    # wget http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz
+    # tar xvf latest-archipel-agent.tar.gz -C /path/to/untar/
+
+Assuming you have complete one of the previous steps:
 
     # easy_install apscheduler sqlalchemy numpy
-    # cd /path/to/clone/ArchipelAgent/
+    # cd /path/ArchipelAgent/
     # ./buildAgent -d
 
 > **NOTE**: Dependencies checking is disabled by buildAgent -d and the latest versions of master sources needs to install some dependencies. To be sure you have everything installed, run at least one time: easy_install apscheduler sqlalchemy numpy  python-magic
