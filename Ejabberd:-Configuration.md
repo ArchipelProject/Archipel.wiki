@@ -10,6 +10,8 @@ This sample file contains the ejabberd configuration needed for Archipel. It is 
 
 WARNING: some file paths may need to be tweaked to match your ejabberd install.
 
+### ejabberd erlang configuration file
+
 ```erlang
 %%%
 %%%               ejabberd configuration file
@@ -180,6 +182,249 @@ WARNING: some file paths may need to be tweaked to match your ejabberd install.
   {mod_version,  []},
   {mod_admin_extra, []}
  ]}.
+```
+
+
+### ejabberd YAML configuration
+
+Latest ejabberd release can now deal with YAML configuration file.
+
+```yaml
+###
+###             ejabberd configuration file
+###         Archipel Sample default condiguration
+
+###     =========
+###     DEBUGGING
+
+loglevel: 3
+
+###     ================
+###     SERVED HOSTNAMES
+
+# Change it for you FQDN
+hosts:
+    - "FQDN"
+
+###     ===============
+###     LISTENING PORTS
+
+listen:
+
+## If you have compiled the ejabberd-xmlrpc, uncomment the following line
+
+    #-
+    #   #ip : 127.0.0.1
+    #   port: 4560
+    #   module: ejabberd_xmlrpc
+    #   #timeout: 30000
+    #   #maxsessions: 20
+    #   access_commands:
+    #         xmlrpcaccess:
+    #             all : []
+
+## ejabberd c2s
+    -
+        port: 5222
+        module: ejabberd_c2s
+        ##
+        ## If TLS is compiled in and you installed a SSL
+        ## certificate, specify the full path to the
+        ## file and uncomment this line:
+        ##
+        ## certfile: "/etc/ejabberd/ejabberd.pem"
+        ## starttls: true
+        max_stanza_size: 65536000
+        shaper: c2s_shaper
+        access: c2s
+
+## ejabbed s2s
+    -
+        port: 5269
+        module: ejabberd_s2s_in
+        max_stanza_size: 65536000
+
+## ejabberd http/s (BOSH)
+    -
+        port: 5280
+        module: ejabberd_http
+        ##
+        ## If TLS is compiled in and you installed a SSL
+        ## certificate, specify the full path to the
+        ## file and uncomment this line:
+        ##
+        ## certfile: "/etc/ejabberd/ejabberd.pem"
+        ## tls: true
+        web_admin: true
+        http_poll: true
+        http_bind: true
+
+
+
+###     ===
+###     S2S
+
+s2s_use_starttls: optional
+
+s2s_certifile: "/etc/ejabberd/ejabberd.pem"
+
+## domain_certfile: Specify a different certificate for each served hostname.
+##
+## host_config:
+##   "example.org":
+##     domain_certfile: "/path/to/example_org.pem"
+##   "example.com":
+##     domain_certfile: "/path/to/example_com.pem"
+
+s2s_policy: s2s_access
+
+###     ==============
+###     AUTHENTICATION
+
+auth_method: internal
+
+###     ===============
+###     TRAFFIC SHAPERS
+
+shaper:
+  ##
+  ## The "normal" shaper limits traffic speed to 1000 B/s
+  ##
+  normal: 1000
+
+  ##
+  ## The "fast" shaper limits traffic speed to 50000 B/s
+  ##
+  fast: 50000
+
+###     ====================
+###     ACCESS CONTROL LISTS
+
+acl:
+
+    admin:
+        user:
+            - "admin": "FQDN"
+
+    local:
+        user_regexp:
+            - []
+
+
+###     ============
+###     ACCESS RULES
+
+access:
+
+    max_user_sessions:
+        all: 10
+
+    local:
+        local: allow
+
+    c2s:
+        blocked: deny
+        all: allow
+
+    c2s_shaper:
+        admin: none
+        all: fast
+
+    s2s_shaper:
+        all: fast
+
+    announce:
+        admin: allow
+
+    configure:
+        admin: allow
+
+    muc_admin:
+        admin: allow
+
+    muc_create:
+        local: allow
+
+    muc:
+        all: allow
+
+    pubsub_createnode:
+        all: allow
+
+    register:
+        all: allow
+
+    xmlrpcaccess:
+        admin : allow
+
+### Frequency of account registration
+registration_timeout: infinity
+
+###     ================
+###     DEFAULT LANGUAGE
+
+language: "en"
+
+###     =======
+###     MODULES
+
+modules:
+
+    mod_adhoc: []
+
+    mod_announce:
+        access: announce
+
+    mod_caps: []
+
+    mod_configure: []
+
+    mod_disco: []
+
+    mod_http_bind:
+        max_inactivity: 400 # timeout valie for BOSH usefull for a large number of VM
+
+    mod_irc: []
+
+    mod_last: []
+
+    mod_muc:
+        access: muc
+        access_create: muc_create
+        access_persistent: muc_create
+        access_admin: muc_admin
+
+    mod_offline: []
+
+    mod_privacy: []
+
+    mod_private: []
+
+    mod_pubsub:
+        access_createnode: pubsub_createnode
+        ignore_pep_from_offline: true
+        last_item_cache: false
+        max_items_node: 1000
+        plugins:
+            - "flat"
+            - "hometree"
+            - "pep"
+
+    mod_register:
+        access: register
+
+    mod_roster: []
+
+    mod_shared_roster: []
+
+    mod_time: []
+
+    mod_vcard: []
+
+    mod_version: []
+
+    mod_admin_extra: []
+
 ```
 
 Note you have to replace all ```FQDN``` by your accessible fully qualified domain name manually or with:
