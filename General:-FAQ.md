@@ -88,3 +88,17 @@ Verify you have installed qemu-kvm for example...
 #### I granted 'all' permissions to hypervisor for a user but they still can't do anything
 
 Restart Archipel agent on the hypervisor. This bug happens sometimes after calling `archipel-xxxnode --create` commands.
+
+#### I only can use the chat tab from the UI for hypervisors or vms
+
+Two choices, either you screwed the vCard of the xmpp entity (check archipel.conf vCard section), or the version of ejabberd you are using has issue with vCards.
+
+To check the content of the vCard you can do from the ejabberd server
+
+```bash
+ejabberdctl get_vcard $USER `hostname` ROLE
+```
+
+Replace `$USER` with a proper user you find using `ejabberdctl registered_users`.
+
+Valid roles are `hypervisor`, `virtualmachine`, `user` or `central-agent`.
