@@ -1,17 +1,25 @@
-# Archipel Node Stateless OS
+# Archipel Node Stateless OS - Next Generation
 
 ![ANSOS](http://i.imgur.com/jLJSj.png)
 
-Archipel Node Stateless OS (ANSOS) is a Live OS based on oVirt-node. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is small and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is automatic.
+Archipel Node Stateless OS next generation (ANSOS-NG) is a Live OS acting as a stateless hypervisor. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is small and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is ~~automatic~~ magic.
 
 # Get the Archipel Node Stateless OS
 
-You can grab the ISO here:
+Build your own ISO ! This way you know what's inside and you will have the latest packages.
 
-* Download the Fedora version: [Click Here](http://updates.archipelproject.org/ansos/archipel-node-image-2.6.fc18.iso)
-* Download the CentOS version: [Click Here](http://updates.archipelproject.org/ansos/archipel-node-image-2.6.el6.iso)
+Use [Vagrant](https://www.vagrantup.com) to bring a build machine in not time using:
 
-Or you can [[Build it from source|ANSOS: Build]]
+``vagrant init "vStone/centos-7.x-puppet.3.x" && vagrant up``
+
+Install the dependencies according to [ANSOS-NG Readme](https://github.com/CyrilPeponnet/ANSOS-NG/blob/master/README.md#how-to-use)
+
+Then, just do
+
+```
+wget https://raw.githubusercontent.com/CyrilPeponnet/ANSOS-NG/master/docker/buildANSOS.py
+python buildANSOS.py -Bc
+```
 
 # Preparing your platform
 
@@ -106,7 +114,7 @@ xmpppy_debug                                = False
 
 [MODULES]
 action_scheduler                            = True
-geolocalization                             = True
+geolocalization                             = False
 hypervisor_health                           = True
 hypervisor_network                          = True
 hypervisor_vmcasts                          = True
@@ -117,7 +125,7 @@ storage                                     = True
 virtualmachine_appliance                    = True
 vnc                                         = True
 xmppserver                                  = True
-platformrequest                             = False
+platformrequest                             = True
 vmparking                                   = True
 
 [HEALTH]
@@ -131,15 +139,6 @@ iso_base_path                               = %(archipel_folder_data)s/iso
 use_metadata_preallocation                  = True
 qemu_img_bin_path                           = /usr/bin/qemu-img
 golden_drives_dir                           = %(archipel_folder_data)s/goldens
-
-[GEOLOCALIZATION]
-localization_mode                           = auto
-localization_latitude                       = 0.0
-localization_longitude                      = 0.0
-localization_service_url                    = ipinfodb.com
-localization_service_request                = /ip_query.php
-localization_service_method                 = GET
-localization_service_response_root_node     = Response
 
 [VMCASTING]
 vmcasting_database_path                     = %(archipel_folder_lib)s/@HOSTNAME@/vmcasting.sqlite3
@@ -156,9 +155,6 @@ own_vmcast_refresh_interval                 = 60
 disks_extensions                            = .qcow2;.qcow;.img;.iso
 should_gzip_drives                          = True
 ignore_user_gzip_choice                     = False
-
-[IPHONENOTIFICATION]
-credentials_key                             = YOUR CRED HERE
 
 [OOMKILLER]
 database                                    = %(archipel_folder_lib)s/@HOSTNAME@/oom.sqlite3
@@ -202,7 +198,6 @@ hypervisor_xmpp_password    = specific-password
 
 [MODULES]
 action_scheduler            = False
-geolocalization             = False
 ```
 
 > **NOTE:** Creating specific configuration files is optional, but encouraged.
@@ -233,7 +228,7 @@ Now you have a ready to use platform, boot your virtual machine with the ANSOS i
 You *MUST* append the following kernel parameters. Configure them as you like:
 
 ```
-BOOTIF=eth0 hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stateless ARCHIPEL_MOUNT_OPTIONS=user=user,password=password
+BOOTIF=enp2s0 hostname=YOUR_NODE_NAME ARCHIPEL_MOUNT_ADDRESS=//server/stateless ARCHIPEL_MOUNT_OPTIONS=user=user,password=password stateless=1 use_node_config
 ```
 
 The hypervisor will boot. You will feel some love.
@@ -254,25 +249,4 @@ ANSOS supports more kernel parameters to allow you to tune stuff:
 * `ARCHIPEL_SELINUX_MODE`: SELinux mode (Default: `Permissive`)
 * `ARCHIPEL_POST_SCRIPT`: The post script path (Default: `/ARCHIPEL_STATELESS_PATH/scripts/archipel-mount-post`)
 
-In addition, you can use all the standard oVirt parameters. You should only use what you understand:
-
-* `BOOTIF=link|eth*|<MAC>` (appended by pxelinux)
-* `storage_init=[usb|scsi[:serial#]|/dev/...]`
-* `storage_vol=BOOT_MB:SWAP_MB:ROOT_MB:CONFIG_MB:LOGGING_MB:DATA_MB`
-* `mem_overcommit=<overcommit_ratio>`
-* `upgrade`
-* `standalone`
-* `firstboot`
-* `ovirt_runtime_mode`
-* `rescue`
-* `ip=<client-ip>:<boot-server-ip>:<gw-ip>:<netmask>`
-* `ip=<client-ip> netmask=<netmask> gateway=<gw-ip>`
-* `ip=dhcp|off`
-* `ipv6=dhcp|auto`
-* `dns=server[,server]`
-* `ntp=server[,server]`
-* `vlan=id`
-* `ssh_pwauth=[0|1]`
-* `syslog=server[:port]`
-* `collectd=server[:port]`
-* `hostname=fqdn`
+In addition, you can use specific kernel parameters from see [here](https://github.com/CyrilPeponnet/ANSOS-NG/blob/master/README.md#kernel-boot-parameters)
