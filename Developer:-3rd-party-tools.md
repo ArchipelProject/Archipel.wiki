@@ -1,3 +1,8 @@
-### Ruby APIs
+### puppet class
 
-[archipel-api](https://bitbucket.org/stratushost/ruby-archipel-api) - a Ruby gem to talk to Archipel agents. 
+[puppet-archipel](https://github.com/ArchipelProject/puppet-archipel) - a set of class to setup Archipel environment using puppet.
+
+### Live CD generator
+
+[ANSOS-NG](https://github.com/CyrilPeponnet/ANSOS-NG) - a tool to create the almost perfect stateless Archipel hypervisor
+ 
