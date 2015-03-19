@@ -1,3 +1,27 @@
+# XMPP error codes
+
+This should happen sometimes. In case of error 501 please check agent log files and report. 
+
+```
+Legacy error code	Meaning	XMPP error condition	XMPP error type
+302	Redirect	<redirect/> (temporary) or <gone/> (permanent)	modify
+400	Bad Request	<bad-request/> [2]	modify
+401	Not Authorized	<not-authorized/> [3]	auth
+402	Payment Required	<payment-required/>	auth
+403	Forbidden	<forbidden/>	auth
+404	Not Found	<item-not-found/> [4]	cancel
+405	Not Allowed	<not-allowed/>	cancel
+406	Not Acceptable	<not-acceptable/> [5]	modify
+407	Registration Required	<registration-required/>	auth
+408	Request Timeout	<remote-server-timeout/>	wait
+409	Conflict	<conflict/>	cancel
+500	Internal Server Error	<internal-server-error/> [6]	wait
+501	Not Implemented	<feature-not-implemented/>	cancel
+502	Remote Server Error	<service-unavailable/>	wait
+503	Service Unavailable	<service-unavailable/>	cancel
+504	Remote Server Timeout	<remote-server-timeout/>	wait
+510	Disconnected	<service-unavailable/>
+```
 
 # Archipel Core
 
