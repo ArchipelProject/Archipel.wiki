@@ -1,4 +1,4 @@
-### puppet class
+### Puppet classes
 
 [puppet-archipel](https://github.com/ArchipelProject/puppet-archipel) - a set of class to setup Archipel environment using puppet.
 
