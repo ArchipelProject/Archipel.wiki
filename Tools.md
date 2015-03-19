@@ -38,67 +38,7 @@ This tool allow to create and configure the needed PubSub "/archipel/roles" node
         --delete, -d    : delete the node
         --help, -h      : shows this message
 
-You should use the admin account to create this node.
-
-## archipel-vmrequestnode
-
-> This tool is a future feature and works only with a [patched ejabberd](https://support.process-one.net/browse/EJAB-1347).
-
-This tool creates the needed pubsub node to handle "New VM" button in the UI.
-
-
-    Usage: archipel-vmrequestnode [options]
-
-    Options:
-      -h, --help            show this help message and exit
-      -j user@domain, --jid=user@domain
-                            set the JID to use
-      -p 123456, --password=123456
-                            set the password associated to the JID
-      -P pubsub.domain, --pubsubserver=pubsub.domain
-                            set the pubsubserver to use. if not given it will be
-                            pubsub.[jid.getDomain()]
-      -c, --create          create the node
-      -d, --delete          delete the node
-
-## archipel-vmparkingnode
-
-> This tool will be removed in the next release of Archipel and is already outdated in master source
-
-This tool creates the needed pubsub node to handle vmparking.
-
-    Usage: archipel-vmparkingnode [options]
-    
-    Options:
-      -h, --help            show this help message and exit
-      -j user@domain, --jid=user@domain
-                            set the JID to use
-      -p 123456, --password=123456
-                            set the password associated to the JID
-      -P pubsub.domain, --pubsubserver=pubsub.domain
-                            set the pubsubserver to use. if not given it will be
-                            pubsub.[jid.getDomain()]
-      -c, --create          create the node (default action)
-      -d, --delete          delete the node
-      -a user@domain, --authorize=user@domain
-                            authorize an hypervisor to handle the parking
-      -u user@domain, --unauthorize=user@domain
-                            unauthorize an hypervisor to handle the parking
-      -l, --list            List authorized accounts
-
-You should use the admin account to create this node.
-If you want your hypervisors to be able to park/unpark virtual machines, you need to declare them able to by doing:
-
-    # archipel-vmparkingnode --jid=admin@your.fqdn.com --password=yourpassword -a hypervisor_jid@your.fqdn.com
-
-To remove one:
-
-    # archipel-vmparkingnode --jid=admin@your.fqdn.com --password=yourpassword -u hypervisor_jid@your.fqdn.com
-
-And to list authorized ones:
-
-    # archipel-vmparkingnode --jid=admin@your.fqdn.com --password=yourpassword -l
-
+You should use the admin account to create this Node.
 
 ## archipel-adminaccounts
 This tools allow you to declare dynamically new Archipel administrators (all permissions, on everything). 
@@ -183,3 +123,14 @@ This tool allows you to send raw stanza to hypervisors and VM.  The stanza can b
          -t DEST_JID, --to=DEST_JID : the target **full** JID (i.e. entity@fqdn/resource)
          -r SEND_RAW, --raw=SEND_RAW:  the raw acp string to send. You do not need to set the  'from', 'to', and 'id' information
          -P, --nopretty  : use plain response
+
+##archipel-ejabberdadmin
+
+This tool allow you to add ejabberd admins from the command line without editing the `ejabberd.conf`. This is used when you will need to allow xml-rpc communication between an entity and ejabberd or deal with user management through XMPPServer Toolbar. 
+
+    Usage: archipel-ejabberdadmin [options]
+         -j user@domain, --jid=user@domain : set the JID to use **must** already be an ejabberd admin
+         -p 123456, --password=123456 : set the password associated to the JID
+         -a JID, --authorize JID : promote this JID (i.e. entity@fqdn) as ejabberd admin. 
+         -u JID, --unauthorize JID :  demote this JID (i.e. entity@fqdn) as ejabberd admin.
+         -l, --list: list the current ejabberd admins. 
