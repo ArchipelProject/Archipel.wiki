@@ -16,9 +16,9 @@ To boot your Servers by PXE with ANSOS you will need:
 
 * Configure a DHCP Server
 * Configure a TFTP Server
-* Define your ANSOS remote rootfs
+* Define your ANSOS-NG remote rootfs
 * Configure PXE Settings
-* Configure mount point to ANSOS per host settings ( host identification and VM Guests archives )
+* Configure mount point to ANSOS-NG per host settings ( host identification and VM Guests archives )
 
 ## Configurations
 
@@ -26,8 +26,8 @@ To boot your Servers by PXE with ANSOS you will need:
 
 ### Configure TFTP Server
 
-* initrd - initramfs-2.6.32-220.4.2.el6.x86_64.img (In newer ISO's it is initrd0.img)
-* Vmlinuz - vmlinuz-2.6.32-220.4.2.el6.x86_64 (In newer ISO's it is vmlinuz0)
+* initrd - initrd0.img
+* Vmlinuz - vmlinuz0
 
 ### Define your ANSOS remote rootfs
 
@@ -60,9 +60,8 @@ menu color unsel  	1;40;32	#ff00ff00 #00000000 none
 LABEL Archipel Boot PXE
 MENU  Archipel Boot PXE
 LINUX memdisk
-KERNEL vmlinuz-2.6.32-220.4.2.el6.x86_64
-APPEND append initrd=initramfs-2.6.32-220.4.2.el6.x86_64.img vmlinuz0 root=live:CDLABEL=archipel-node-image rootfstype=auto ro liveimg nomodeset check rootflags=ro crashkernel=512-2G:64M,2G-:128M elevator=deadline install quiet rd_NO_LVM stateless=1 rhgb rd_NO_LUKS rd_NO_MD rd_NO_DM BOOTIF=eth0 ip=dhcp hostname=node1 ARCHIPEL_MOUNT_ADDRESS=//ip_smb_server/stateless ARCHIPEL_MOUNT_OPTIONS=user=username,password=password 
-
+KERNEL vmlinuz0
+APPEND append initrd=initrd0.img vmlinuz0 rootfstype=iso9660 rootflags=loop root=live:/archipel-node-image-centos7.iso elevator=deadline rd_NO_LVM rhgb rd_NO_LUKS rd_NO_MD rd_NO_DM BOOTIF=enp2s0 ip=dhcp hostname=node1 ARCHIPEL_MOUNT_ADDRESS=//ip_smb_server/stateless ARCHIPEL_MOUNT_OPTIONS=user=username,password=password stateless=1 use_node_config
 
 LABEL local
         MENU LABEL Boot Disco Local
@@ -70,10 +69,3 @@ LABEL local
 
 
 ```
-
-### Configure mount point to ANSOS per host settings
-
-## Network shares
-In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share (NFS has some bugs preventing sqlite to work properly. But you may want to try). So first of all, create a folder on a server named `stateless`:
-
-Note: Page in progress. ( Want help ? Edit this file )
