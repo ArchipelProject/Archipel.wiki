@@ -17,6 +17,7 @@ The only prerequisites for building Archipel Client are:
  * a real web browser (forget IE, it forgets us).
  * unzip
  * python
+ * node.js (needed to build StropheCappuccino)
 
 ### Bootstrap
 
