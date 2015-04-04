@@ -29,3 +29,11 @@ This what will be installed on your Archipel hypervisors:
 This is how an Archipel agent works internally. The hypervisor runs in the main archipel process. Then each other entity is executed into a separate thread. Each entity has its own connection to the libvirt daemon and its own XMPP connection.
 
 [[https://dl.dropboxusercontent.com/u/2663552/Archipel%20-%20Production/Wiki/Architecture/thumbnails/agent.png]]
+
+## Central agent
+
+An XMPP entity called [[Central Agent]] keeps a global view of all hypervisors and Virtual Machines on the system.
+
+Central Agent is responsible for keeping track of hypervisor resources and lets you recover VMs when hypervisors fail. VMs that have no associated hypervisors are known by the system as "parked VMs".
+
+Central Agent functionality is kept to a minimum, by design, and the system will operate without it.

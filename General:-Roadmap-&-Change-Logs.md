@@ -3,8 +3,8 @@ This page describe the roadmap of the project
 # Version 1.0 _(in progress)_
 
 * Support Libvirt Storage API
-* Support for a new type of Agent to manage the whole platform (accounting, overall statistics, etc)
-* GUI Performances Optimization
+* Support platform-wide High Availability of VMs
+* GUI Performance Optimization
 * Code Refactoring on Agent and Client
 * ***[progress]*** Translations
 * ***[progress]*** Documentation
@@ -15,7 +15,7 @@ This page describe the roadmap of the project
 # Beta 6.0 (Apophis)
 
 ## XMPP Bus (StropheCappuccino)
-    NEW: Full support for websockets! (more info at https://github.com/ArchipelProject/Archipel/wiki/Use-websockets)
+    NEW: Full support for websockets! (more info at https://github.com/ArchipelProject/Archipel/wiki/Using-websockets)
     NEW: vCard is now a full Cappuccino object
 
 ## GUI Core

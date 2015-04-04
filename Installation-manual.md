@@ -17,9 +17,9 @@ You will need to add some modules for ejabberd (```mod_admin_extra```) that may 
 
 Then, follow [[these instructions|Ejabberd: Preparing-Ejabberd]]:
 
-### Central agent (nightlies only)
+### Central agent
 
-Optionally, install this small Python daemon to unlock some extra Archipel functionality, such as Platform Requests.
+Install this Python daemon on your ejabberd server to unlock some extra Archipel functionality, such as Platform Requests.
 
 [[Follow this link|Central agent]] for installation instructions.
 

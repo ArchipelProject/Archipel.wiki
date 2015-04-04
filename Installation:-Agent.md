@@ -2,6 +2,8 @@
 
 This part will guide you through the installation of the agent.
 
+Alternatively, consider using [ANSOS (Archipel Node Stateless OS)](ANSOS:-Archipel-Node-Stateless-OS), our ready-to-use Archipel hypervisor appliance based on CentOS 7.
+
 ## Prerequisites
 
 The prerequisites of Archipel Agent are a little bit more complicated than the ones for Client. You'll need :
@@ -24,7 +26,11 @@ Mixing OS packaged versions of libraries with easy_install/pip can cause some in
 
 ## Installation
 
-You can choose between these two installation procedure
+You can choose between the following installation procedures:
+
+### From Puppet
+
+Use the class `archipel::agent` from the [puppet-archipel module](https://github.com/ArchipelProject/puppet-archipel) .
 
 ### From published package on Pypi
 As root, run from your hypervisor:
@@ -37,14 +43,14 @@ As root, run from your hypervisor:
     # cd /path/to/clone/Archipel/
     # ./pull.sh
 
-pull.sh will initialize every submodules needed by the agent
+pull.sh will initialize every submodule needed by the agent.
 
-### Fron the nightlies
+### From the nightlies
 
     # wget http://nightlies.archipelproject.org/latest-archipel-agent.tar.gz
     # tar xvf latest-archipel-agent.tar.gz -C /path/to/untar/
 
-Assuming you have complete one of the previous steps:
+Assuming you have completed one of the previous steps:
 
     # easy_install apscheduler sqlalchemy numpy
     # cd /path/ArchipelAgent/

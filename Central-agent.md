@@ -9,13 +9,17 @@ For example :
 
 It is an autonomous entity which you can start anywhere you want (typically, in your ejabberd server).
 
-Archipel central agent is a new entity which must be considered as beta state for now.
-
 ## Installation
 
 It is recommended to install central agent on the same server that runs ejabberd. But it could be anywhere else (i.e. one of your hypervisors).
 
-### From published package on pypi (will be available when beta7 is out)
+### From Puppet
+
+The `archipel::central_server` class will install both ejabberd and the Central Agent on the same machine.
+
+[Follow this link](https://github.com/ArchipelProject/puppet-archipel) for detailed instructions.
+
+### From published package on pypi
 
 As root, run :
 
@@ -99,5 +103,3 @@ The central agent stores all the platform information in a sqlite file.
 # location of the central agent database. Must be readable by all central agent instances.
 database                   = %(archipel_folder_lib)s/central_db.sqlite3
 ```
-
-[TBC for shared storage db]

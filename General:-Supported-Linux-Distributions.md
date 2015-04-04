@@ -5,14 +5,14 @@ Archipel GUI is known to work with:
  * Safari / Webkit
  * Google Chrome / Chromium
  * Rekonq
- * Firefox 3.6 (very slow)
- * Firefox 4 (not as bad, but still slow)
- * Firefox 5 / 6 / ... / 22
+ * Firefox 37+
 
 
 ## Archipel Agent
 
-Archipel Agent is known to run well on:
+Archipel Agent and Central Agent are fully tested against CentOS/RHEL 6 and 7.
+
+The community has reported success with running Archipel on the following Linux distributions:
 (as long as you use python < 3)
 
  * Fedora

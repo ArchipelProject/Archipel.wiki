@@ -30,14 +30,17 @@ Due to major changes in latest ejabberd release, and prior to beta7 tagging
 * [[Prerequisites|General: Prerequisites]]
 
 ## Give a try !
-* [Your Archipel setup in 10 using vagrant/puppet](https://github.com/ArchipelProject/puppet-archipel)
+
+The easiest way to try out Archipel is to use Vagrant.
+
+* [Your Archipel sandbox in 10 minutes using vagrant/puppet](https://github.com/ArchipelProject/puppet-archipel)
 
 ## Manual
 * [[Architecture & Concepts]]
 * [[Installation Manual]]
 * [[Exploitation Manual]]
 * [[Security Concerns]]
-* [[Use WebSockets]]
+* [[Using WebSockets]]
 * [[User Manual]]
 * [[Archipel Node Stateless OS | ANSOS: Archipel Node Stateless OS]]
 
