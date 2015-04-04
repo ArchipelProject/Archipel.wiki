@@ -5,12 +5,12 @@ This tool allow to create and configure the needed PubSub "/archipel/tags" used 
 This tag *MUST* be created on the common pubsub server if you want tags to be shared all over the platform
 
     arch-tagnode (c) 2010 Antoine Mercadal
-    this tool allows to create a new tags node. 
+    this tool allows to create a new tags node.
     you should create this node using admin account (or a special dedicated account)
-    
+
     usage :
         arch-tagnode --jid aJid --password aPassword --pubsubserver pubsub.server [--create] [--delete]
-    
+
         --jid           : set the JID to use
         --password      : set the password associated to the JID
         --pubsubserver  : set the pubsubserver to use. if not given it will be pubsub.[jid.getDomain()]
@@ -25,12 +25,12 @@ You should use the admin account to create this node.
 This tool allow to create and configure the needed PubSub "/archipel/roles" node used to store roles (permissions templates)
 
     arch-rolesnode (c) 2010 Antoine Mercadal
-    this tool allows to create a new role node. 
+    this tool allows to create a new role node.
     you should create this node using admin account (or a special dedicated account)
-    
+
     usage :
         arch-rolesnode --jid aJid --password aPassword --pubsubserver pubsub.server [--create] [--delete]
-    
+
         --jid           : set the JID to use
         --password      : set the password associated to the JID
         --pubsubserver  : set the pubsubserver to use. if not given it will be pubsub.[jid.getDomain()]
@@ -41,7 +41,7 @@ This tool allow to create and configure the needed PubSub "/archipel/roles" node
 You should use the admin account to create this Node.
 
 ## archipel-adminaccounts
-This tools allow you to declare dynamically new Archipel administrators (all permissions, on everything). 
+This tools allow you to declare dynamically new Archipel administrators (all permissions, on everything).
 
     Usage: archipel-adminaccounts [options]
 
@@ -64,11 +64,11 @@ This tools allow you to declare dynamically new Archipel administrators (all per
 
 Once created, you can add an admin account
 
-    # archipel-adminaccounts --jid=admin@your.fqdn.com --password=yourpassword -a user_admin@your.fqdn.com 
+    # archipel-adminaccounts --jid=admin@your.fqdn.com --password=yourpassword -a user_admin@your.fqdn.com
 
 To remove one:
 
-    # archipel-adminaccounts --jid=admin@your.fqdn.com --password=yourpassword -a user_admin@your.fqdn.com 
+    # archipel-adminaccounts --jid=admin@your.fqdn.com --password=yourpassword -a user_admin@your.fqdn.com
 
 And to list them:
 
@@ -83,10 +83,10 @@ For example, if your domain was @olddomain you can use this tool to update to @n
 
     update_xmpp_domain (c) 2010 Antoine Mercadal
     This tool allows you to quicky change the domain of all virtual machines in a hypervisor database.
-    
-    usage: 
+
+    usage:
         update_xmpp_domain --file aFile --domain aDomain
-    
+
         --file      : the sqlite3 file of hypervisor
         --domain    : the new domain to use
         --help, -h  : displays this message
@@ -101,10 +101,10 @@ This tool allows you to import already existing virtual machine into your hyperv
     archipel-importvirtualmachine (c) 2010 Antoine Mercadal
     this tool allows to import already existing libvirt virtual machine into Archipel.
     Be sure to stop archipel agent before running this tool
-    
+
     usage :
         archipel-importvirtualmachine --file=sqlite3DB --uuid=aUUID --xmppserver=aServer --name=aName [--password=aPassword]
-        
+
         --file          : the sqlite3 file of hypervisor
         --uuid          : the UUID of the exting libvirt machine
         --xmppserver    : the current Archipel's XMPP server
@@ -126,11 +126,11 @@ This tool allows you to send raw stanza to hypervisors and VM.  The stanza can b
 
 ##archipel-ejabberdadmin
 
-This tool allow you to add ejabberd admins from the command line without editing the `ejabberd.conf`. This is used when you will need to allow xml-rpc communication between an entity and ejabberd or deal with user management through XMPPServer Toolbar. 
+This tool allow you to add ejabberd admins from the command line without editing the `ejabberd.yml`. This is used when you will need to allow xml-rpc communication between an entity and ejabberd or deal with user management through XMPPServer Toolbar.
 
     Usage: archipel-ejabberdadmin [options]
          -j user@domain, --jid=user@domain : set the JID to use **must** already be an ejabberd admin
          -p 123456, --password=123456 : set the password associated to the JID
-         -a JID, --authorize JID : promote this JID (i.e. entity@fqdn) as ejabberd admin. 
+         -a JID, --authorize JID : promote this JID (i.e. entity@fqdn) as ejabberd admin.
          -u JID, --unauthorize JID :  demote this JID (i.e. entity@fqdn) as ejabberd admin.
-         -l, --list: list the current ejabberd admins. 
+         -l, --list: list the current ejabberd admins.

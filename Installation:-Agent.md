@@ -31,7 +31,7 @@ As root, run from your hypervisor:
 
     # easy_install archipel-agent
 
-### From the sources 
+### From the sources
 
     # git clone https://github.com/ArchipelProject/Archipel.git
     # cd /path/to/clone/Archipel/
@@ -65,7 +65,7 @@ To finish the Archipel installation:
 ### Tune the configuration.
 The configuration file of Archipel agent can be found in ```/etc/archipel/archipel.conf```
 You must adapt some value to your system. To get information about this configuration file,
-you can look at [[Archipel Agent's configuration file|Installation: Archipel Agent's configuration file]].
+you can look at [[Archipel Agent's configuration file|Archipel Agent's configuration file]].
 
 ### Create the pubsub nodes
 
@@ -108,9 +108,6 @@ After sucessfull installation, you can run the ```archipel-testxmppserver``` scr
 The script will perform 10 connection commands with your XMPP Server ( ejabberd ):
 
 ![test3](http://dl.dropbox.com/u/75505198/archipel/agent-test3.jpg)
-
-Note : If you don't use ejabberd xmlrpc module, the last two tests will fail (xmlrpc and admin_extra). But
-don't worry, you can continue the installation process.
 
 ## Update Archipel Agent
 

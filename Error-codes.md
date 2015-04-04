@@ -1,6 +1,6 @@
 # XMPP error codes
 
-This should happen sometimes. In case of error 501 please check agent log files and report. 
+This should happen sometimes. In case of error 501 please check agent log files and report.
 
 ```
 Legacy error code	Meaning	XMPP error condition	XMPP error type
@@ -59,7 +59,7 @@ ARCHIPEL_ERROR_CODE_SET_TAGS                        = -7
 
 
 
-# Archipel Agent base 
+# Archipel Agent base
 
 ## Hypervisor error codes
 

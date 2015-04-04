@@ -9,20 +9,13 @@ Archipel requires some central services to be available. They do not have to be 
 
 ### ejabberd (XMPP server)
 
-You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at least version 2.1.6.
+You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at least version 2.1.6 but newer version are recommanded.
 At this time, Archipel only supports ejabberd as its XMPP server. If you want to integrate your setup into an existing XMPP environment, you can use S2S to connect to another kind of XMPP server.
-Use ejabberd 2.1.X (or you want to configure multi XMPP server 2.1.6+).
 
 #### Configure ejabberd
-You need to add some modules for ejabberd (```mod_admin_extra``` and (OPTIONAL now) ```ejabberd_xmlrpc```) that may or may not be included in your ejabberd distribution. Then, the default configuration of ejabberd needs some small adjustments and you can find a sample of ejabberd.cfg. It is strongly recommended that you use all the options listed here.
+You will need to add some modules for ejabberd (```mod_admin_extra```) that may or may not be included in your ejabberd distribution. Then, the default configuration of ejabberd needs some small adjustments and you can find a sample of ejabberd.yaml. It is strongly recommended that you use all the options listed here.
 
-Then, follow these instructions:
-
-* Fedora-like (Fedora, CentOS, RHEL): [[Follow this link|Ejabberd: Preparing-Ejabberd (Fedora-like)]]
-* Gentoo-like: [[Follow this link|Ejabberd: Preparing Ejabberd (Gentoo Like)]]
-* Debian-like (Debian, Ubuntu): [[Follow this link|Ejabberd: Preparing Ejabberd (Debian Like)]]
-* OpenSUSE-like (11.4, 12.1): [[Follow this link|https://github.com/ArchipelProject/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(OpenSuSe-12.1-Like)]]
-* Windows-like (XP,7,2000,2003,2008): [[Follow this link|https://github.com/primalmotion/Archipel/wiki/Ejabberd:-Preparing-Ejabberd-(Windows-Like)]]
+Then, follow [[these instructions|Ejabberd: Preparing-Ejabberd]]:
 
 ### Central agent (nightlies only)
 
@@ -32,7 +25,8 @@ Optionally, install this small Python daemon to unlock some extra Archipel funct
 
 ### Archipel Client hosting
 
-The client is a self-contained Web application. You can deliver it through your web server of choice, or you can skip this entirely and use [[our hosted version|http://app.archipelproject.org]].
+The client is a ***self-contained Web application***. You can deliver it through your web server of choice, or you can skip this entirely and use [[our hosted version|http://app.archipelproject.org]].
+You just have to be sure that you can reach your xmpp server / hypervisors (for VNC) from the machine running the UI (in your browser).
 
 ## Archipel installation
 

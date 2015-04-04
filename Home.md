@@ -13,6 +13,13 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * Website: <http://archipelproject.org/>
 * IRC Channel: <irc://irc.freenode.net/#archipel>
 
+# Important Note
+
+Due to major changes in latest ejabberd release, and prior to beta7 tagging
+
+* Archipel is now **only** certified for ejabberd 15.03 minimun
+* Default service for the UI is now using **websocket** (ws://). You can still use bosh if needed see [[here|Archipel GUI's property list file]]
+
 # Documentation
 
 ## General
@@ -43,7 +50,7 @@ Archipel uses XMPP for all communication. There is no webservice or custom proto
 * [[Reset ejabberd database|Developer: Reset ejabberd database]]
 * [[Develop modules|Developer: Modules]] _(Deprecated)_
 * [[APIs|Developer: APIs]]
-* [[3rd party tools|Developer: 3rd party tools]] 
+* [[3rd party tools|Developer: 3rd party tools]]
 
 ## Miscellaneous
 * [[Using external jabber servers|Usage: Externaljid]] to connect to Archipel and manage VMs
