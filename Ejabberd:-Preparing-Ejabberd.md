@@ -1,3 +1,5 @@
+[[https://static.process-one.net/bootstrap/img/logo/ejabberd.png]]
+
 Archipel needs ejabberd as XMPP server (only ejabberd supports sufficiently XMPP protocol for the needs of Archipel).
 
 Here are the steps to sucessfully install Ejabberd to running on most of linux distribuition.
