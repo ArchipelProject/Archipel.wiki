@@ -13,7 +13,7 @@ The relevant section in `ejabberd.yml` file is:
         # please be sure that the certificate belong
         # to a trusted AC in your browser
         # certfile: "/etc/ejabberd/ejabberd.pem"
-        # starttls: true
+        # tls: true
         web_admin: true
         http_bind: true
 
