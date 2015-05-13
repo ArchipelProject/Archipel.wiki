@@ -33,9 +33,8 @@ You can choose between the following installation procedures:
 Use the class `archipel::agent` from the [puppet-archipel module](https://github.com/ArchipelProject/puppet-archipel) .
 
 ### From published package on Pypi
-As root, run from your hypervisor:
 
-    # easy_install archipel-agent
+> **REMOVED**: The current package you can find on pypi are too old and are not working properly. They will be updated later for the beta7. So PLEASE don't use them.
 
 ### From the sources
 
