@@ -35,6 +35,8 @@ The easiest way to try out Archipel is to use Vagrant.
 
 * [Your Archipel sandbox in 10 minutes using vagrant/puppet](https://github.com/ArchipelProject/puppet-archipel)
 
+**NOTE:** This is currently broken due to lack of ejabberd package from epel. Working on it :)
+
 ## Manual
 * [[Architecture & Concepts]]
 * [[Installation Manual]]
