@@ -2,13 +2,13 @@
 
 ![ANSOS](http://i.imgur.com/jLJSj.png)
 
-Archipel Node Stateless OS next generation (ANSOS-NG) is a Live OS acting as a stateless hypervisor. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is small and contains everything you need. All the data are kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is ~~automatic~~ magic.
+Archipel Node Stateless OS next generation (ANSOS-NG) is a Live OS acting as a stateless hypervisor. It allows you to boot up a ready-to-use Archipel enabled hypervisor in no time. The image is small and contains everything you need. All the data is kept in a network mount of your choice. You only have to give a few kernel parameters when booting up the image, the rest is ~~automatic~~ magic.
 
 # Get the Archipel Node Stateless OS
 
 Build your own ISO ! This way you know what's inside and you will have the latest packages.
 
-Use [Vagrant](https://www.vagrantup.com) to bring a build machine in not time using:
+Use [Vagrant](https://www.vagrantup.com) to bring a build machine in no time using:
 
 ``vagrant init "vStone/centos-7.x-puppet.3.x" && vagrant up``
 
