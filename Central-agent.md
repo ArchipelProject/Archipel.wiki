@@ -37,6 +37,7 @@ Next clone the Archipel repository
     cd Archipel
 
 Run pull.sh to get submodules
+
     ./pull.sh
 
 Build the Central Agent in debug mode
