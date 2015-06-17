@@ -31,9 +31,16 @@ First install the dependencies witch easy_install
 
     easy_install sqlalchemy
 
-Next proceed to installation
+Next clone the Archipel repository
 
-    cd clone_of_archipel_repo/ArchipelAgent
+    git clone https://github.com/ArchipelProject/Archipel.git
+    cd Archipel
+
+Run pull.sh to get submodules
+    ./pull.sh
+
+Build the Central Agent in debug mode
+    cd Archipel/ArchipelAgent
     ./buildCentralAgent -d
 
 ### Create the pubsub node for central agent
