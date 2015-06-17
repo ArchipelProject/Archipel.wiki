@@ -40,6 +40,7 @@ Run pull.sh to get submodules
     ./pull.sh
 
 Build the Central Agent in debug mode
+
     cd Archipel/ArchipelAgent
     ./buildCentralAgent -d
 
