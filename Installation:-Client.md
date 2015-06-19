@@ -133,6 +133,8 @@ When you confirm, the build starts:
 
     * Continue ? [y/n] :
 
+```
+
 #### You are done with Archipel Client
 The built version of Archipel Client is available in your export path. Just put it in a
 HTTP served directory (or with Safari/WebKit nightlies, you can even launch it as ```file:///```) and you're ready to go.
