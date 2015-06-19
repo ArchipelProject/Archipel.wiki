@@ -68,7 +68,7 @@ archipel_folder_data                        = /vm/
 [GLOBAL]
 xmpp_pubsub_server                          = pubsub.%(xmpp_server)s
 archipel_root_admins                        = admin@%(xmpp_server)s
-machine_ip                                  = @HOSTNAME@
+machine_ip                                  = auto
 use_avatar                                  = True
 machine_avatar_directory                    = /var/lib/archipel/avatars
 libvirt_uri                                 = qemu:///system
