@@ -16,7 +16,7 @@ Steps to install:
 
 * Grab the binary according to your platform.
 * Create a user to run ejabberd as non privilegied user (`useradd -m -d /opt/ejabberd ejabberd`)
-* Install the binary **as** the ejabberd user (`chmod 755 /tmp/ejabberd-15.03-linux-x86_64-installer.run; sudo -u ejabberd /tmp/ejabberd-15.03-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/)
+* Install the binary **as** the ejabberd user (`chmod 755 /tmp/ejabberd-15.03-linux-x86_64-installer.run; sudo -u ejabberd /tmp/ejabberd-15.03-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/`)
 
 You are done you have a working installation of ejabberd.
 
