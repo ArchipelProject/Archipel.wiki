@@ -14,9 +14,9 @@ Starting from 15.03, you don't need to recompile needed modules your self and th
 
 Steps to install:
 
-* Grabb the binary according to your platform.
-* Create a user to run ejabberd as non privilegied user (`useradd -d /opt/ejabberd ejabberd`)
-* Install the binary **as** the ejabberd user (`sudo -u ejabberd /tmp/ejabberd-15.03-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/)
+* Grab the binary according to your platform.
+* Create a user to run ejabberd as non privilegied user (`useradd -m -d /opt/ejabberd ejabberd`)
+* Install the binary **as** the ejabberd user (`chmod 755 /tmp/ejabberd-15.03-linux-x86_64-installer.run; sudo -u ejabberd /tmp/ejabberd-15.03-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/)
 
 You are done you have a working installation of ejabberd.
 
