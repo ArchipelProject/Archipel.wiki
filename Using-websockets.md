@@ -1,4 +1,4 @@
-Since ejabberd 15.03 websockets are available without additionnal plugins. This is **blazing fast** and it became the default service URL for Archipel UI in 2015.
+Since ejabberd 15.04 websockets are available without additionnal plugins. This is **blazing fast** and it became the default service URL for Archipel UI in 2015.
 
 The relevant section in `ejabberd.yml` file is:
 

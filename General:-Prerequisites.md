@@ -1,7 +1,7 @@
 ## Software versions needed
 
-* libvirtd : 0.8.8 +
-* ejabberd : 15.03 +
+* libvirtd : 0.8.8 + (1.2.8 recommanded)
+* ejabberd : 15.04 + (15.07 recommanded)
 * See also [[Installation: Agent]] and [[Installation: Client]].
 
 ## Needed XEPs

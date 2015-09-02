@@ -240,7 +240,7 @@ You can check that ejabberd is started and working with (often run as root):
 ```bash
 ejabberdctl status
 > The node ejabberd@FQDN is started with status: started
->ejabberd 15.03 is running in that node
+>ejabberd 15.07 is running in that node
 ```
 
 ### Failed RPC connection troubles
