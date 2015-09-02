@@ -9,7 +9,7 @@ Archipel requires some central services to be available. They do not have to be 
 
 ### ejabberd (XMPP server)
 
-You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at least version 2.1.6 but newer version are recommanded.
+You can find a binary installer of ejabberd at [[http://www.process-one.net/en/ejabberd/downloads]], or just install it through your system's package manager. It must be at least version 15.03 but newer version are recommanded.
 At this time, Archipel only supports ejabberd as its XMPP server. If you want to integrate your setup into an existing XMPP environment, you can use S2S to connect to another kind of XMPP server.
 
 #### Configure ejabberd
