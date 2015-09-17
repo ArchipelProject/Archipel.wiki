@@ -27,7 +27,7 @@ python buildANSOS.py -Bc
 You need an ejabberd server up and running, configured for [[Archipel|installation-manual]].
 
 ## Network shares
-In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS based share ([NFS has some bugs preventing sqlite to work properly](https://www.sqlite.org/faq.html#q5). But you may want to try). So first of all, create a folder on a server named `stateless`:
+In order to store data, and be able to conserve information across reboot, ANSOS needs a network share. For now, we strongly suggest to use a CIFS or Glusterfs (both have been qualified) based share ([NFS has some bugs preventing sqlite to work properly](https://www.sqlite.org/faq.html#q5). But you may want to try). So first of all, create a folder on a server named `stateless`:
 
 ```bash
 mkdir -p /stateless/{config,logs,qemu,lib,scripts}
