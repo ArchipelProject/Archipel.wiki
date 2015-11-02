@@ -19,12 +19,6 @@ The `archipel::central_server` class will install both ejabberd and the Central 
 
 [Follow this link](https://github.com/ArchipelProject/puppet-archipel) for detailed instructions.
 
-### From published package on pypi
-
-As root, run :
-
-    easy_install archipel-central-agent
-
 ### From source :
 
 First install the dependencies witch easy_install
