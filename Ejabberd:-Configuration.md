@@ -38,7 +38,7 @@ listen:
     -
       #it's a good idea to put xmlrpc behing a reverse proxy
       #because you can't use tls directly, make it listen to localhost
-      #ip : 127.0.0.1
+      #ip : "127.0.0.1"
       # and read the Security section on the wiki
       port: 4560
       module: ejabberd_xmlrpc
