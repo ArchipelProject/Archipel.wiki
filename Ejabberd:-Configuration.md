@@ -84,7 +84,7 @@ listen:
 
 ###     ===
 ###     S2S
-s2s_policy: s2s_access
+s2s_access: Access
 s2s_use_starttls: optional
 #s2s_certfile: "/etc/ejabberd/ejabberd.pem"
 
