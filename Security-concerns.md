@@ -82,7 +82,7 @@ We tell ejabberd_xmlrpc to listen on localhost only in ejabberd.yaml:
 ```yaml
 listen:
     -
-      ip : 127.0.0.1
+      ip : "127.0.0.1"
       port: 4560
       module: ejabberd_xmlrpc
       access_commands:
