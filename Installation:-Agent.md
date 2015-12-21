@@ -13,7 +13,6 @@ The prerequisites of Archipel Agent are a little bit more complicated than the o
  * a decent version of libvirt (0.8.7+) or trunk version.
  * python 2.5, 2.6 or 2.7
  * a shared folder between hypervisors if you want to use live migration (drive migration isn't ready in libvirt)
- * qemu-img
  * python setuptools, in order to be able to run easy_install
  * python-imaging (PIL)
  * python-numeric (numpy)
@@ -51,7 +50,7 @@ pull.sh will initialize every submodule needed by the agent.
 
 Assuming you have completed one of the previous steps:
 
-    # easy_install apscheduler sqlalchemy numpy
+    # easy_install apscheduler==2.1.2 sqlalchemy numpy
     # cd /path/ArchipelAgent/
     # ./buildAgent -d
 
