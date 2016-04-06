@@ -19,7 +19,8 @@ Due to major changes in latest ejabberd release, and prior to beta7 tagging
 
 * Archipel is now **only** certified for ejabberd 15.04 minimun (16.03 recommended)
 * Default service for the UI is now using **websocket** (ws://). You can still use bosh if needed see [[here|Archipel GUI's property list file]]
-* The central-agent is now required for xmpp management and retrieve ejabberd users. 
+* The central-agent is now **required** for xmpp management and ejabberd users fetching (Like in permission tab).
+* The XMPP Server Management toolbar has been moved as central-agent module. 
 
 # Documentation
 
