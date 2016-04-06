@@ -3,7 +3,9 @@ Archipel central agent is a module which enables advanced features of Archipel w
 For instance:
 
 - Manage XMPP users and Shared Roster Group
-- Fetch ejabberd users to use the permission module on hypervisor and vms
+- Fetch ejabberd users to use the permission module on hypervisor and virtual machines.
+- Add virtual machines and hypervisors to shared groups automatically.
+- Use as a central database for vm definition (parking).
 - track the state of your hypervisors
 - when an hypervisor gets offline or becomes unavailable, start its VMs somewhere else
 - [TODO] high availability support
