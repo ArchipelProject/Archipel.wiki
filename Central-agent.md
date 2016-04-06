@@ -1,7 +1,9 @@
-Archipel central agent is an optional module which enables advanced features of Archipel which need central coordination.
+Archipel central agent is a module which enables advanced features of Archipel which need a central coordination.
 
-For example :
+For instance:
 
+- Manage XMPP users and Shared Roster Group
+- Fetch ejabberd users to use the permission module on hypervisor and vms
 - track the state of your hypervisors
 - when an hypervisor gets offline or becomes unavailable, start its VMs somewhere else
 - [TODO] high availability support
