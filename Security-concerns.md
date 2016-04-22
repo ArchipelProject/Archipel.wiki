@@ -1,6 +1,6 @@
 This page will document all security concerns related to Archipel. It's a must-read if Archipel is going to be used by more people than just you.
 
-This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own public IP and a real domain - no /etc/hosts hacking please. We assume XMPP server runs on a different machine.
+This tutorial assumes you are running Archipel in production environment. Thus, each Archipel agent has got its own public IP and a real domain - no `/etc/hosts` hacking please. We assume XMPP server runs on a different machine.
 
 ## "define" and "xmldesc" permissions on the virtual machine
 
@@ -33,8 +33,8 @@ All XMPP traffic on ports 5222, 5269 and 5280 should be encrypted.
 
 User needs to remember changing the BOSH/websocket proxy URL when accessing Archipel client for the first time:
 
-* Using bosh "https" should be used, not "http". (e.g. https://xmpp.example.com:5280/http-bind)
-* Using websocket "wss" should be used not "wss". (e.g. wss://xmpp.example.com:5280/xmpp)
+* Using bosh `https` should be used, NOT `http`. (e.g. https://xmpp.example.com:5280/http-bind)
+* Using websockets `wss` should be used, NOT `ws`. (e.g. wss://xmpp.example.com:5280/xmpp)
 
 Use this ejabberd config to encrypt all channels but XML-RPC.
 
