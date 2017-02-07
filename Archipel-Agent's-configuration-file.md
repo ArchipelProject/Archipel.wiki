@@ -7,7 +7,7 @@ When installing ArchipelAgent and running archipel-initinstall, the default conf
 
 * ```xmpp_server```: You must enter the hostname of you ejabberd server (don't use IP)
 * ```xmpp_pubsub_server```: You **MUST** leave the ```pubsub.``` prefix, **this does not need to be resolvable**
-* ```archipel_root_admins```: If you have more than one admin, you can add their JID, separated by comas
+* ```archipel_root_admins```: If you have more than one admin, you can add their JID, separated by spaces
 * ```machine_ip```: By default, this parameter is set to ```auto```. But most of the time, you should enter the IP of the hypervisor manually or the resolvable hostname (fqdn). If you leave auto, pay attention to your /etc/hosts to avoid 127.0.x.1 static resolution.
 * ```hypervisor_xmpp_jid```: This is the JID of the hypervisor. It must be unique over the platform.
 * ```qemu_img_bin_path```: The path of ```qemu-img``` binary. Check this is correct
