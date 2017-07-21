@@ -40,7 +40,7 @@ Run pull.sh to get submodules
 
 Build the Central Agent in debug mode
 
-    cd Archipel/ArchipelAgent
+    cd ArchipelAgent
     ./buildCentralAgent -d
 
 ### Create the pubsub node for central agent
