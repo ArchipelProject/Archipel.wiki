@@ -23,7 +23,7 @@ You are done you have a working installation of ejabberd.
 ## Starting ejabberd
 
 In `/opt/ejabberd/bin` directory you will find;
-* ejabberd.service for systemd
+* ejabberd.service for systemd (`cp /opt/ejabberd/bin/ejabberd.service /usr/lib/systemd/system/ && systemctl enable ejabberd`)
 * ejabberd.init for init.d
 
 Choose the one you want to use according to your distro or just ran `/opt/ejabberd/bin/ejabberdctl start` to start it right now.
