@@ -10,13 +10,13 @@ For more detail about architeture and concepts read [this](https://github.com/pr
 
 To be distro agnostic will use the binary installer provided by [Process One](https://www.process-one.net/en/ejabberd/downloads/)
 
-The release 15.07 is the recommended release but you can take the latest as well.
+The release 17.09 is the recommended release but you can take the latest as well.
 
 Steps to install:
 
 * Grab the binary according to your platform (or use the rpm)
 * Create a user to run ejabberd as non privilegied user (`useradd -m -d /opt/ejabberd ejabberd`)
-* Install the binary **as** the ejabberd user (`chmod 755 /tmp/ejabberd-15.07-linux-x86_64-installer.run; sudo -u ejabberd /tmp/ejabberd-15.07-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/`)
+* Install the binary **as** the ejabberd user (`chmod 755 /tmp/ejabberd-17.09-linux-x86_64-installer.run; sudo -u ejabberd /tmp/ejabberd-17.09-linux-x86_64-installer.run --mode unattended --adminpw admin --prefix /opt/ejabberd/`)
 
 You are done you have a working installation of ejabberd.
 
